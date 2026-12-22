@@ -375,6 +375,7 @@ class NowPlayingPage : public Page {
     gtk_box_pack_start(GTK_BOX(in), desc_, FALSE, FALSE, 0);
 
     GtkWidget* meters = hbox(16);
+    meters_ = meters;
     signal_ = makeLabel("Signal: none", nullptr, false);
     signalBar_ = meterBar("Signal bars", 5, true, 60);
     levelL_ = meterBar("Left channel level", 1, false, 180);
@@ -397,8 +398,22 @@ class NowPlayingPage : public Page {
   GtkWidget* firstFocus() override { return resumeVisible_ ? resumeBtn_ : playBtn_; }
 
   void onShow() override {
-    if (!meterTimer_) meterTimer_ = g_timeout_add(100, &NowPlayingPage::meterCb, this);
+    applyMeterSetting();
     refresh(app_.core.player().status(), true);
+  }
+
+  // Settings, "Show sound meters": when off, the meters and the signal line are gone from the page (not just
+  // hidden from screen readers) and nothing measures or updates them.
+  void applyMeterSetting() {
+    bool on = app_.core.library().settings.showMeters;
+    showWidget(meters_, on);
+    if (on && !meterTimer_) {
+      signalShown_ = false;
+      meterTimer_ = g_timeout_add(100, &NowPlayingPage::meterCb, this);
+    } else if (!on && meterTimer_) {
+      g_source_remove(meterTimer_);
+      meterTimer_ = 0;
+    }
   }
   void onHide() override {
     if (meterTimer_) g_source_remove(meterTimer_);
@@ -520,6 +535,7 @@ class NowPlayingPage : public Page {
   GtkWidget *recBtn_ = nullptr, *recStatus_ = nullptr;
   GtkWidget *volume_ = nullptr, *mute_ = nullptr, *original_ = nullptr, *strength_ = nullptr, *strengthHint_ = nullptr,
             *desc_ = nullptr;
+  GtkWidget* meters_ = nullptr;
   GtkWidget *signal_ = nullptr, *signalBar_ = nullptr, *levelL_ = nullptr, *levelR_ = nullptr;
   std::unique_ptr<RadioChooser> chooser_;
   bool resumeVisible_ = false, hasLast_ = false, signalShown_ = false;

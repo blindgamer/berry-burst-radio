@@ -92,6 +92,7 @@ bool Library::load(const std::string& dir, std::string& err) {
   s.playableOnly = sj["playableOnly"].boolean(d.playableOnly);
   s.theme = std::max(0, std::min(2, sj["theme"].integer(0)));
   s.speakAloud = sj["speakAloud"].boolean(d.speakAloud);
+  s.showMeters = sj["showMeters"].boolean(d.showMeters);
   s.windowFrame = sj["windowFrame"].str();
   s.lastPage = sj["lastPage"].str();
   touch();
@@ -145,6 +146,7 @@ bool Library::save() {
   sj.set("playableOnly", s.playableOnly);
   sj.set("theme", s.theme);
   sj.set("speakAloud", s.speakAloud);
+  sj.set("showMeters", s.showMeters);
   sj.set("windowFrame", s.windowFrame);
   sj.set("lastPage", s.lastPage);
   j.set("settings", sj);

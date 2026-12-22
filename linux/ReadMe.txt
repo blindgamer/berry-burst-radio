@@ -9,6 +9,9 @@ Screen readers
 Every control has a name that Linda, Orca and other screen readers read. Song titles and connection changes are announced through the screen reader.
 Without a screen reader, open Settings and turn on "Also speak announcements with Speech Dispatcher" to hear announcements in your Speech Dispatcher voice.
 
+Sound meters
+Now Playing shows signal bars, a signal line and left and right sound levels. They never make Linda beep. To remove them completely, open Settings and turn off "Show sound meters".
+
 Keys
 F6 and Shift+F6 move between the sidebar, the page and the player bar.
 Ctrl+1 to Ctrl+9 open the pages. Ctrl+F is Search, Ctrl+comma is Settings.

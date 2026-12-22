@@ -198,6 +198,9 @@ std::string helpTextLinux() {
        "has a name that Linda, Orca and other screen readers read, and what Berry Burst Radio announces (song "
        "titles, connection changes) goes to the screen reader. Without a screen reader, turn on \"Also speak "
        "announcements with Speech Dispatcher\" in Settings to hear them in your Speech Dispatcher voice.\n\n");
+  swap("and how and where to record.\n\n",
+       "and how and where to record. Show sound meters, under Now Playing, removes the signal bars, the signal line "
+       "and the sound levels from Now Playing when you turn it off.\n\n");
   swap("%APPDATA%\\Berry Burst Radio\\library.json.\n", "~/.local/share/Berry Burst Radio/library.json.\n");
   return t;
 }

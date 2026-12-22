@@ -194,6 +194,53 @@ def main():
         if before == after:
             fail("Down did not change the combo box's choice")
         key("Up")
+    # Settings, "Show sound meters": off removes the meters and the signal line from Now Playing, and is saved.
+    def really_visible(o):
+        # GTK 3 keeps "visible" on a widget inside a hidden box: every container above it must be visible too.
+        while o is not None and o.get_role() != Atspi.Role.FRAME:
+            if not o.get_state_set().contains(Atspi.StateType.VISIBLE):
+                return False
+            o = o.get_parent()
+        return True
+
+    def meter_parts():
+        objs = every_object(win)
+        sig = [o for o in objs if (o.get_name() or "").startswith("Signal:") and really_visible(o)]
+        drawn = [o for o in objs if o.get_role() == Atspi.Role.REDUNDANT_OBJECT and really_visible(o)]
+        return len(sig), len(drawn)
+
+    key("ctrl+1")
+    pump(2)
+    print("meters shown (signal lines, drawn meters):", meter_parts(), flush=True)
+    if meter_parts() == (0, 0):
+        fail("Now Playing shows no sound meters while the setting is on")
+    key("ctrl+comma")
+    pump(2)
+    box = [o for o in every_object(win) if o.get_role() == Atspi.Role.CHECK_BOX and o.get_name() == "Show sound meters"]
+    if not box:
+        fail("Settings has no 'Show sound meters' check box")
+    else:
+        if not box[0].get_state_set().contains(Atspi.StateType.CHECKED):
+            fail("'Show sound meters' is not on by default")
+        box[0].get_action_iface().do_action(0)
+        pump(1)
+        key("ctrl+1")
+        pump(2)
+        print("meters with the setting off:", meter_parts(), flush=True)
+        if meter_parts() != (0, 0):
+            fail("Now Playing still shows sound meters with 'Show sound meters' off")
+        lib = open(os.path.join(os.environ["BBR_TEST_DIR"], "data", "Berry Burst Radio", "library.json")).read()
+        if '"showMeters": false' not in lib.replace('":false', '": false'):
+            fail("'Show sound meters' off was not saved")
+        key("ctrl+comma")
+        pump(2)
+        box[0].get_action_iface().do_action(0)
+        pump(1)
+        key("ctrl+1")
+        pump(2)
+        print("meters with the setting on again:", meter_parts(), flush=True)
+        if meter_parts() == (0, 0):
+            fail("the sound meters did not come back")
     # F6 cycle from a list page (sidebar, page, player bar)
     key("ctrl+2")
     focus_log.clear()

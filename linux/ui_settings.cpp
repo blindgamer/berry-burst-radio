@@ -37,6 +37,11 @@ class SettingsPage : public Page {
     speak_ = check("Also speak announcements with Speech Dispatcher", [this](bool on) { S().speakAloud = on; });
     add(makeLabel("For use without a screen reader. Linda and Orca already read announcements.", "dim-label"));
 
+    section("Now Playing");
+    meters_ = check("Show sound meters", [this](bool on) { S().showMeters = on; });
+    add(makeLabel("The signal bars, the signal line and the left and right sound levels on Now Playing. Turn this "
+                  "off to remove them completely.", "dim-label"));
+
     section("Playback");
     buffer_ = makeCombo("Buffer", [this](int i) {
       S().bufferMs = kBufferMs[std::max(0, std::min(3, i))];
@@ -182,6 +187,7 @@ class SettingsPage : public Page {
     setCheckSilently(titles_, s.announceTitles);
     setCheckSilently(status_, s.announceStatus);
     setCheckSilently(speak_, s.speakAloud);
+    setCheckSilently(meters_, s.showMeters);
     setCheckSilently(tuning_, s.tuningSounds);
     setCheckSilently(reconnect_, s.autoReconnect);
     setCheckSilently(checkFavs_, s.checkFavoritesAtStart);
@@ -284,7 +290,7 @@ class SettingsPage : public Page {
     setLabelText(footer_, t);
   }
 
-  GtkWidget *startup_ = nullptr, *titles_ = nullptr, *status_ = nullptr, *speak_ = nullptr;
+  GtkWidget *startup_ = nullptr, *titles_ = nullptr, *status_ = nullptr, *speak_ = nullptr, *meters_ = nullptr;
   GtkWidget *buffer_ = nullptr, *tuning_ = nullptr, *reconnect_ = nullptr, *checkFavs_ = nullptr;
   GtkWidget *recWhat_ = nullptr, *recFormat_ = nullptr, *recKbps_ = nullptr, *recFolder_ = nullptr,
             *recChoose_ = nullptr, *recOpen_ = nullptr, *recKeep_ = nullptr, *recSplit_ = nullptr;
