@@ -134,3 +134,10 @@ this zip. Without it the exe gets the standard Windows icon.
   client if present, otherwise UI Automation notifications.
 - `core/app_core.cpp`: the catalog behind the lists (`radioTypes`, `brandsOfType`, `modelsOf`) and what
   choosing does (`selectCategory`, `selectBrand`, `selectProfile`). The Mac shares it.
+
+## License
+
+Copyright (C) 2026 Jessy M.
+
+Berry Burst Radio is free software: you can share it and change it under the terms of the GNU General Public
+License, version 3 or (at your choice) any later version. It comes with no warranty. The full text is in `LICENSE`.
