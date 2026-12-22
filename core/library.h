@@ -46,6 +46,7 @@ struct Settings {
   bool recordKeepGoing = false; // after a station change, go on recording the new station in a new file
   bool recordSplitBySong = false;  // a file for each song, named after it, in a folder of the recording's own
   int theme = 0;                // Windows only: 0 follow Windows, 1 light, 2 dark
+  bool speakAloud = false;      // Linux only: also speak announcements with Speech Dispatcher (no screen reader)
   std::string windowFrame;      // platform-specific text
   std::string lastPage;         // page id to reopen
 };

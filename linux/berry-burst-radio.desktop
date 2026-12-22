@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Berry Burst Radio
+GenericName=Internet Radio
+Comment=Live radio stations from all over the world, with the sound of real radios
+Exec=berry-burst-radio
+Icon=berry-burst-radio
+Terminal=false
+Categories=AudioVideo;Audio;Player;GTK;
+Keywords=radio;stream;station;weather;scanner;
+StartupNotify=true

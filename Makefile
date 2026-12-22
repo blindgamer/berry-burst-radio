@@ -98,6 +98,7 @@ build/cli/wdcli: $(MAC_CORE_OBJ) $(CLI_OBJ)
 # ---------------- Windows (win.mk) and sound demo (dsp.mk) ----------------
 -include win.mk
 -include dsp.mk
+-include linux.mk
 
 clean:
 	rm -rf build/mac build/mac-arm64 build/mac-x86_64 build/mac-zip build/win build/cli build/dspdemo

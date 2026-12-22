@@ -5,10 +5,11 @@ a real radio: 3,991 radios from 314 brands, police scanners and weather radios a
 Type of radio, then Brand, then Model. It records what you listen to (AAC, FLAC or WAV, or the stream as
 sent, in one file or a file for each song), adds any stream by its address (your own internet radio
 station, say), and keeps a list of internet-only stations current by itself (the Internet Radio page).
-It has two native versions built from one shared C++17 core:
+It has three native versions built from one shared C++17 core:
 
 - **Mac** (`mac/`): AppKit, Objective-C++.
 - **Windows** (`win/`): Win32, C++. One statically linked .exe for Windows 10 and 11 (64-bit), no installer.
+- **Linux** (`linux/`): GTK 3, C++. Accessible with Linda, Orca and other AT-SPI screen readers.
 - **Shared core** (`core/`): stations, streams, player, radio sound engine, library, help text, self-test,
   and its own Ogg Vorbis decoder. MP3 and AAC are decoded by the Mac's and Windows' own decoders.
 
@@ -72,6 +73,24 @@ reached only through the relay. Broadcastify's feeds are left out (they are only
 SHOUTcast's directory: its terms forbid automated access and copying its directory into another app, and its API
 license forbids recording its stations and storing its directory. Nothing about the user is sent; the tool uses
 a generic User-Agent.
+
+## Building on Linux (GTK 3)
+
+The Linux version (`linux/`) is GTK 3, C++. It uses libcurl for https (as on the Mac), FFmpeg's libavcodec for
+MP3 and AAC decoding and AAC recording, PulseAudio for sound (PipeWire serves it too), and Speech Dispatcher
+for the optional spoken announcements. Accessibility: only standard GTK widgets, every control named, combo
+boxes named by their label through the labelled-by relation (GTK 3 names a combo box by its choice, which
+Linda and Orca read as its value), and announcements sent as ATK notifications, which reach screen readers as
+AT-SPI `object:announcement` (Linda and Orca speak them).
+
+- `nix-shell --run 'make linux'` builds `build/linux/berry-burst-radio`; `make linux-cli` builds `build/linux/wdcli`
+  (`wdcli selftest` checks the whole core).
+- `nix-build` builds the package (`default.nix`): the program, its desktop entry, icons and Read Me.
+  `nix profile add -f .` installs it for the user.
+- `nix-shell tests/shell.nix --run 'tests/run-private-display-test.sh tests/check_ui.py'` runs the app on a
+  private hidden display with its own D-Bus and accessibility bus (never the real desktop, so the running screen
+  reader is safe) and checks it through AT-SPI: every page by its key, names, Tab, F6, combo boxes, the radio
+  lists and announcements. Set `BBR_DEBUG_FOCUS=1` to log focus changes and keys to the app's log.
 
 ## Building on Windows
 

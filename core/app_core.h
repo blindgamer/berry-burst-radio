@@ -42,6 +42,7 @@ struct KeyCommand {
 };
 const std::vector<KeyCommand>& keyCommands();
 std::string helpText(bool forMac);  // plain text, headings on their own lines
+std::string helpTextLinux();        // the same for the Linux version (Ctrl keys, F6, Linda and Orca)
 
 class AppCore {
  public:

@@ -187,6 +187,21 @@ std::string helpText(bool forMac) {
   return t;
 }
 
+std::string helpTextLinux() {
+  std::string t = helpText(false);
+  auto swap = [&t](const std::string& from, const std::string& to) {
+    size_t p = t.find(from);
+    if (p != std::string::npos) t.replace(p, from.size(), to);
+  };
+  swap("Press F6 to move between the sidebar, the page and the player bar.\n\n",
+       "Press F6 to move between the sidebar, the page and the player bar, and Shift+F6 to go back. Every control "
+       "has a name that Linda, Orca and other screen readers read, and what Berry Burst Radio announces (song "
+       "titles, connection changes) goes to the screen reader. Without a screen reader, turn on \"Also speak "
+       "announcements with Speech Dispatcher\" in Settings to hear them in your Speech Dispatcher voice.\n\n");
+  swap("%APPDATA%\\Berry Burst Radio\\library.json.\n", "~/.local/share/Berry Burst Radio/library.json.\n");
+  return t;
+}
+
 // ---------------------------------------------------------------------------------------------
 
 AppCore::AppCore() {}
