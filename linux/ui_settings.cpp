@@ -39,8 +39,8 @@ class SettingsPage : public Page {
 
     section("Now Playing");
     meters_ = check("Show sound meters", [this](bool on) { S().showMeters = on; });
-    add(makeLabel("The signal bars, the signal line and the left and right sound levels on Now Playing. Turn this "
-                  "off to remove them completely.", "dim-label"));
+    add(makeLabel("Signal bars, a signal line and left and right sound levels on Now Playing. Off unless you turn "
+                  "it on.", "dim-label"));
 
     section("Playback");
     buffer_ = makeCombo("Buffer", [this](int i) {

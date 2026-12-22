@@ -211,36 +211,36 @@ def main():
 
     key("ctrl+1")
     pump(2)
-    print("meters shown (signal lines, drawn meters):", meter_parts(), flush=True)
-    if meter_parts() == (0, 0):
-        fail("Now Playing shows no sound meters while the setting is on")
+    print("meters by default (signal lines, drawn meters):", meter_parts(), flush=True)
+    if meter_parts() != (0, 0):
+        fail("Now Playing shows sound meters by default; they should be off unless turned on")
     key("ctrl+comma")
     pump(2)
     box = [o for o in every_object(win) if o.get_role() == Atspi.Role.CHECK_BOX and o.get_name() == "Show sound meters"]
     if not box:
         fail("Settings has no 'Show sound meters' check box")
     else:
-        if not box[0].get_state_set().contains(Atspi.StateType.CHECKED):
-            fail("'Show sound meters' is not on by default")
+        if box[0].get_state_set().contains(Atspi.StateType.CHECKED):
+            fail("'Show sound meters' is on by default")
         box[0].get_action_iface().do_action(0)
         pump(1)
         key("ctrl+1")
         pump(2)
-        print("meters with the setting off:", meter_parts(), flush=True)
-        if meter_parts() != (0, 0):
-            fail("Now Playing still shows sound meters with 'Show sound meters' off")
+        print("meters turned on:", meter_parts(), flush=True)
+        if meter_parts() == (0, 0):
+            fail("turning on 'Show sound meters' showed no meters")
         lib = open(os.path.join(os.environ["BBR_TEST_DIR"], "data", "Berry Burst Radio", "library.json")).read()
-        if '"showMeters": false' not in lib.replace('":false', '": false'):
-            fail("'Show sound meters' off was not saved")
+        if '"showMeters": true' not in lib.replace('":true', '": true'):
+            fail("'Show sound meters' on was not saved")
         key("ctrl+comma")
         pump(2)
         box[0].get_action_iface().do_action(0)
         pump(1)
         key("ctrl+1")
         pump(2)
-        print("meters with the setting on again:", meter_parts(), flush=True)
-        if meter_parts() == (0, 0):
-            fail("the sound meters did not come back")
+        print("meters turned off again:", meter_parts(), flush=True)
+        if meter_parts() != (0, 0):
+            fail("the sound meters stayed after turning them off")
     # F6 cycle from a list page (sidebar, page, player bar)
     key("ctrl+2")
     focus_log.clear()

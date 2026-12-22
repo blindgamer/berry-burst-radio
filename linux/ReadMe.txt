@@ -10,7 +10,7 @@ Every control has a name that Linda, Orca and other screen readers read. Song ti
 Without a screen reader, open Settings and turn on "Also speak announcements with Speech Dispatcher" to hear announcements in your Speech Dispatcher voice.
 
 Sound meters
-Now Playing shows signal bars, a signal line and left and right sound levels. They never make Linda beep. To remove them completely, open Settings and turn off "Show sound meters".
+Now Playing can show signal bars, a signal line and left and right sound levels. They are off unless you want them: open Settings and turn on "Show sound meters". They never make Linda beep.
 
 Keys
 F6 and Shift+F6 move between the sidebar, the page and the player bar.

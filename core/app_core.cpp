@@ -199,8 +199,8 @@ std::string helpTextLinux() {
        "titles, connection changes) goes to the screen reader. Without a screen reader, turn on \"Also speak "
        "announcements with Speech Dispatcher\" in Settings to hear them in your Speech Dispatcher voice.\n\n");
   swap("and how and where to record.\n\n",
-       "and how and where to record. Show sound meters, under Now Playing, removes the signal bars, the signal line "
-       "and the sound levels from Now Playing when you turn it off.\n\n");
+       "and how and where to record. Show sound meters, under Now Playing, adds signal bars, a signal line and "
+       "sound levels to Now Playing; it is off unless you turn it on.\n\n");
   swap("%APPDATA%\\Berry Burst Radio\\library.json.\n", "~/.local/share/Berry Burst Radio/library.json.\n");
   return t;
 }
