@@ -1,0 +1,2073 @@
+[
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "7G605",
+  "family": "Trans-Oceanic",
+  "year": "1941",
+  "power": "AC, DC or dry-cell battery",
+  "circuit": "7 tubes",
+  "features": [
+   "portable",
+   "nicknamed Clipper",
+   "early units have a sailboat grille, later a bomber grille"
+  ],
+  "soundNotes": "The first Trans-Oceanic, a 7-tube portable that runs on mains or batteries.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "8G005Y",
+  "family": "Trans-Oceanic",
+  "year": "1946",
+  "power": "AC, DC or battery",
+  "circuit": "8 tubes",
+  "features": [
+   "portable",
+   "designed by Robert Davol Budlong"
+  ],
+  "soundNotes": "Post-war 8-tube Trans-Oceanic portable, made 1946 to 1949.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "G500",
+  "family": "Trans-Oceanic",
+  "year": "1949",
+  "circuit": "5 tubes (3V4, 1U5, two 1U4, 1L6)",
+  "features": [
+   "portable",
+   "changeover model that looks like the 8G005Y"
+  ],
+  "soundNotes": "5-tube Trans-Oceanic made from late 1949 to mid 1951.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "H500",
+  "family": "Trans-Oceanic",
+  "year": "1951",
+  "circuit": "5 tubes (3V4, 1U5, two 1U4, 1L6)",
+  "features": [
+   "portable",
+   "sold as the Super Trans-Oceanic",
+   "redesigned bands"
+  ],
+  "soundNotes": "The 1951 Super Trans-Oceanic, a 5-tube battery-tube portable.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "B600",
+  "family": "Trans-Oceanic 600 series",
+  "year": "1959",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "stereo": false,
+  "circuit": "tubes (article text says 6, photo captions say 5)",
+  "features": [
+   "portable",
+   "no FM",
+   "slide-rule dial",
+   "mains cord on a spring-loaded reel",
+   "A/B battery"
+  ],
+  "soundNotes": "Last of the tube Trans-Oceanics, made 1959 to 1962.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal 1000",
+  "family": "Trans-Oceanic",
+  "year": "1957",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "stereo": false,
+  "power": "battery, 8 D cells",
+  "circuit": "9 transistors",
+  "features": [
+   "all-metal cabinet",
+   "flip-down front cover",
+   "cylinder dial",
+   "adds the 13-meter band"
+  ],
+  "soundNotes": "The first transistor Trans-Oceanic, battery only.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal 3000",
+  "family": "Trans-Oceanic",
+  "year": "1962",
+  "bands": [
+   "AM",
+   "FM",
+   "SW"
+  ],
+  "stereo": false,
+  "power": "battery (3000-1 adds external power)",
+  "circuit": "transistors",
+  "features": [
+   "adds FM",
+   "drops the 13-meter band",
+   "bulging back cover"
+  ],
+  "soundNotes": "Transistor Trans-Oceanic with FM added; the article dates it 1962 in one place and 1963 in another.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal 7000",
+  "family": "Trans-Oceanic",
+  "year": "1968",
+  "stereo": false,
+  "circuit": "silicon NPN transistors, point-to-point wiring on a steel chassis",
+  "features": [
+   "BFO",
+   "wide/narrow filter switch",
+   "VHF weather band",
+   "13-meter band",
+   "1620 to 2000 kHz"
+  ],
+  "soundNotes": "Wikipedia says its sound quality was much improved over earlier transistor models.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "R7000",
+  "family": "Trans-Oceanic",
+  "year": "1979",
+  "stereo": false,
+  "circuit": "transistors on modular circuit boards",
+  "features": [
+   "150 kHz to 30 MHz",
+   "air band",
+   "VHF 144 to 175 MHz",
+   "dual tuning meters",
+   "squelch"
+  ],
+  "soundNotes": "The last Trans-Oceanic, built in Chicago for its first year and Taiwan after.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2880",
+  "family": "Superadio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "1 speaker",
+  "features": [
+   "squarish cabinet",
+   "heavier, better built than the Superadio III"
+  ],
+  "soundNotes": "The original Superadio, a single-speaker AM/FM portable.",
+  "source": "https://groups.google.com/g/rec.radio.shortwave/c/A0ewRugNmH0/m/Lifbhg9-cLgJ",
+  "power": "AC or battery",
+  "source2": "https://stevenjohnson.com/antiqueradioschematics/ge-superadio.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2885",
+  "family": "Superadio II",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "2: 5 in woofer and 1 in tweeter",
+  "features": [
+   "squarish cabinet"
+  ],
+  "soundNotes": "Superadio II adds a separate woofer and tweeter.",
+  "source": "https://groups.google.com/g/rec.radio.shortwave/c/A0ewRugNmH0/m/Lifbhg9-cLgJ",
+  "power": "AC or battery",
+  "source2": "https://stevenjohnson.com/antiqueradioschematics/ge-superadio.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2887A",
+  "family": "Superadio III",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "2: woofer and tweeter",
+  "features": [
+   "rounded cabinet",
+   "labeled Super Radio",
+   "lighter build than the I and II"
+  ],
+  "soundNotes": "Superadio III with woofer and tweeter in a rounded, lighter cabinet.",
+  "source": "https://groups.google.com/g/rec.radio.shortwave/c/A0ewRugNmH0/m/Lifbhg9-cLgJ"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2882",
+  "family": "Superadio Digital",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "keypad and digital display instead of a tuning knob",
+   "not labeled Superadio"
+  ],
+  "soundNotes": "Digital-tuning relative of the Superadio.",
+  "source": "https://groups.google.com/g/rec.radio.shortwave/c/A0ewRugNmH0/m/Lifbhg9-cLgJ"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sharp",
+  "model": "GF-9494",
+  "year": "1980",
+  "features": [
+   "pictured as a Ghetto Blaster"
+  ],
+  "soundNotes": "Large 1980 Sharp boombox shown in the Wikipedia article.",
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sharp",
+  "model": "GF-777",
+  "features": [
+   "called a boombox king"
+  ],
+  "soundNotes": "Wikipedia calls it one of the boombox kings that could drown out others in music battles.",
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sharp",
+  "model": "GF-7600",
+  "year": "1989",
+  "soundNotes": "The boombox John Cusack holds overhead in Say Anything.",
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "boombox",
+  "brand": "JVC",
+  "model": "RC-M90",
+  "features": [
+   "called a boombox king",
+   "Super ANRS noise reduction",
+   "6 shortwave bands",
+   "5-memory music search (TPS)"
+  ],
+  "soundNotes": "Wikipedia calls it one of the boombox kings, used in music battles.",
+  "source": "https://en.wikipedia.org/wiki/Boombox",
+  "year": "1981",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM",
+   "SW"
+  ],
+  "amplifierWatts": "20 W per channel (40 W total)",
+  "source2": "https://www.pocketcalculatorshow.com/boombox/cool/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Conion",
+  "model": "C-100F",
+  "year": "1984",
+  "features": [
+   "Conion was an off-brand of Onkyo",
+   "dual cassette",
+   "burglar alarm",
+   "also sold as C-100FL, Clairtone 7980, Helix HX-4635"
+  ],
+  "soundNotes": "Large Conion boombox seen at a Chicago parade around 1985.",
+  "source": "https://en.wikipedia.org/wiki/Boombox",
+  "stereo": true,
+  "amplifierWatts": "22.5 W per channel (45 W total)",
+  "source2": "https://www.pocketcalculatorshow.com/boombox/cool/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "TPR-101",
+  "features": [
+   "exported from Japan"
+  ],
+  "soundNotes": "One of the first Japanese boomboxes.",
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "boombox",
+  "brand": "Crown",
+  "model": "CRC-9100F",
+  "soundNotes": "Named in a Wikipedia reference as the first domestically produced Japanese boombox.",
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-S35CP",
+  "year": "2005",
+  "features": [
+   "CD and cassette"
+  ],
+  "soundNotes": "Compact 2005 Sony CD and cassette boombox.",
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "ZS-PS50",
+  "features": [
+   "CD",
+   "plays MP3 from USB drive"
+  ],
+  "soundNotes": "Modern Sony boombox with CD and USB MP3 playback.",
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2880B",
+  "family": "Superadio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "1 speaker",
+  "power": "AC or battery",
+  "features": [
+   "revision B of the original Superadio"
+  ],
+  "soundNotes": "Later revision of the original single-speaker Superadio.",
+  "source": "https://stevenjohnson.com/antiqueradioschematics/ge-superadio.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2885D",
+  "family": "Superadio II",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "2: 5 in woofer and 1 in tweeter",
+  "power": "AC or battery",
+  "features": [
+   "revision D of the Superadio II"
+  ],
+  "soundNotes": "Later revision of the two-speaker Superadio II.",
+  "source": "https://stevenjohnson.com/antiqueradioschematics/ge-superadio.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2885F",
+  "family": "Superadio II",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "2: 5 in woofer and 1 in tweeter",
+  "power": "AC or battery",
+  "features": [
+   "revision F of the Superadio II"
+  ],
+  "soundNotes": "Late revision of the two-speaker Superadio II.",
+  "source": "https://stevenjohnson.com/antiqueradioschematics/ge-superadio.htm"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sanyo",
+  "model": "MR-X20",
+  "family": "Big Ben",
+  "year": "1980s",
+  "stereo": true,
+  "amplifierWatts": "22.5 W per channel (45 W total)",
+  "features": [
+   "subwoofer",
+   "removable speaker grille",
+   "feather-touch controls"
+  ],
+  "soundNotes": "Big Sanyo boombox with a built-in subwoofer.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/cool/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-7000",
+  "year": "1981",
+  "stereo": true,
+  "amplifierWatts": "7.5 W per channel (15 W total)",
+  "features": [
+   "sold as National in Japan",
+   "Dolby B noise reduction",
+   "3-memory music search (TPS)"
+  ],
+  "soundNotes": "Upscale 1981 Panasonic boombox with Dolby B tape.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/cool/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sharp",
+  "model": "MR-990",
+  "family": "Melody Searcher",
+  "year": "1985",
+  "stereo": true,
+  "amplifierWatts": "6 W per channel (12 W total)",
+  "features": [
+   "twin cassette",
+   "5-band equalizer",
+   "detachable speakers"
+  ],
+  "soundNotes": "Sharp twin-tape boombox with detachable speakers and a 5-band equalizer.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/cool/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Breakdancer",
+  "model": "BD-8000",
+  "year": "1986",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM",
+   "SW"
+  ],
+  "amplifierWatts": "30 W music power total",
+  "features": [
+   "twin cassette",
+   "7-band equalizer",
+   "10-segment VU meter",
+   "LEDs over the speaker area"
+  ],
+  "soundNotes": "Light-up twin-tape boombox with AM, FM and two shortwave bands.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/cool/"
+ },
+ {
+  "type": "boombox",
+  "brand": "JVC",
+  "model": "RC-550",
+  "stereo": false,
+  "speakers": "10 in woofer",
+  "features": [
+   "directional microphone",
+   "fine tuning knob",
+   "five radio bands",
+   "records and plays in mono only"
+  ],
+  "soundNotes": "One of the few boomboxes with a 10 inch woofer; mono only.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/golden-years/jimmys-rc-550/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "400-3",
+  "family": "Patriot",
+  "year": "1940",
+  "features": [
+   "Catalin cabinet"
+  ],
+  "soundNotes": "Catalin plastic tabletop radio from 1940.",
+  "source": "https://en.wikipedia.org/wiki/Catalin"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "PT-44",
+  "bands": [
+   "AM"
+  ],
+  "stereo": false,
+  "power": "AC/DC transformerless",
+  "circuit": "All American Five style 5-tube superheterodyne with an octode mixer",
+  "soundNotes": "Philco take on the All American Five table radio.",
+  "source": "https://en.wikipedia.org/wiki/All_American_Five"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "90",
+  "family": "90",
+  "year": "1931",
+  "circuit": "9 tubes (80, 24, 27, 24, 24, 24, 27, 45, 45), superheterodyne",
+  "features": [
+   "cathedral cabinet with fluted columns and Gothic arch",
+   "two-position treble/bass tone control",
+   "Local/Distant switch",
+   "early version: push-pull 45 output tubes, no AVC",
+   "later version (Oct 1931): single 47 output tube with AVC"
+  ],
+  "soundNotes": "Early version gives loud, high-quality push-pull audio but volume jumps between strong and weak stations with no AVC.",
+  "source": "https://www.antiqueradio.org/philco90.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "60B",
+  "family": "60",
+  "year": "1935",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "power": "mains AC, 60 W",
+  "circuit": "5 tubes (6A7, 78, 75, 42, 80), superheterodyne, 460 kc IF",
+  "features": [
+   "wooden cathedral cabinet",
+   "530 to 4000 kc, broadcast plus police and amateur",
+   "two-position tone switch",
+   "no AVC"
+  ],
+  "soundNotes": "Owner calls it an excellent-sounding radio with good fidelity and plenty of volume to fill a room.",
+  "source": "https://www.antiqueradio.org/philc08.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA Victor",
+  "model": "Radiola III",
+  "family": "Radiola",
+  "year": "1924",
+  "bands": [
+   "AM"
+  ],
+  "stereo": false,
+  "speakers": "headphones (Radiola III-A could drive a loudspeaker)",
+  "power": "battery: A 1.5 V, B 90 V, C 4.5 V",
+  "circuit": "2 tubes (WD-11), regenerative",
+  "features": [
+   "solid mahogany cabinet",
+   "Bakelite faceplate",
+   "470 to 1540 kHz",
+   "no AVC"
+  ],
+  "soundNotes": "Regenerative headphone set; distorts if amplification is pushed and can squeal from microphonics.",
+  "source": "https://www.antiqueradio.org/radiola3.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Stromberg-Carlson",
+  "model": "440M",
+  "year": "1939",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "power": "mains AC with power transformer",
+  "circuit": "10 tubes (6A8, 6J5, 6K7, 6H6, two 6SQ7, push-pull 6V6, 6AF6G magic eye, 80)",
+  "features": [
+   "console cabinet in walnut veneer",
+   "Acoustical Labyrinth speaker enclosure for bass",
+   "separate bass and tone controls",
+   "3 bands, 550 kHz to 22.5 MHz"
+  ],
+  "soundNotes": "Console with nice fidelity and enough volume to shake the rafters; the labyrinth enclosure helps the bass.",
+  "source": "https://www.antiqueradio.org/StrombergCarlson440M.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "12-S-471",
+  "year": "1940",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "speakers": "1 x 12 in",
+  "power": "mains AC",
+  "circuit": "12 tubes, superheterodyne, push-pull 6V6GT output, 6U5 magic eye, chassis 1207",
+  "features": [
+   "walnut console cabinet",
+   "robot shutter dial",
+   "Radiorgan tone buttons: Voice, Normal, Treble, Alto, Bass, Lo Bass",
+   "Wavemagnet antenna",
+   "8 tuning pushbuttons",
+   "0.55 to 18 MHz in 3 bands"
+  ],
+  "soundNotes": "Big console with strong sensitivity and powerful audio through a 12 inch speaker.",
+  "source": "https://www.antiqueradio.org/zen30.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Silvertone",
+  "model": "6050",
+  "year": "1947",
+  "circuit": "6 tubes (35L6GT, 12SQ7GT, two 12SK7GT, 12SA7GT, 35Z5GT), All American Five style",
+  "features": [
+   "wooden tabletop cabinet with fluted edges"
+  ],
+  "soundNotes": "Sears wooden tabletop set built on All American Five lines.",
+  "source": "https://www.antiqueradio.org/silv06.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "6-J-230",
+  "year": "1938",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "power": "mains AC or 6 V DC battery through a vibrator supply",
+  "circuit": "6 tubes (6D8, 6S7, 6T7, 6L5, 1J6, 6ZY5), superheterodyne with power transformer",
+  "features": [
+   "tombstone cabinet with wood-grain decal",
+   "six-inch round dial",
+   "tone control",
+   "shortwave 5.6 to 18 MHz"
+  ],
+  "soundNotes": "Tombstone set that sounds good on broadcast and shortwave once restored.",
+  "source": "https://www.antiqueradio.org/zen29.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Telefunken",
+  "model": "Gavotte 9",
+  "family": "Gavotte",
+  "year": "1958",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "3: centre speaker plus 2 small electrostatic side speakers",
+  "circuit": "5 tubes (ECC85, ECH81, EF89, EABC80, EL84) plus EM80 tuning eye",
+  "features": [
+   "tabletop cabinet",
+   "separate AM and FM tuners",
+   "four tone pushbuttons",
+   "phono and tape inputs"
+  ],
+  "soundNotes": "Owner calls the sound truly awesome thanks to three speakers and four tone switches.",
+  "source": "https://www.antiqueradio.org/tele01.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "6T06-4A1",
+  "year": "1946",
+  "power": "battery, 90 V and 1.5 V A-B pack",
+  "circuit": "4 tubes (1A7, 1N5, 1H5, 3Q5)",
+  "features": [
+   "large tabletop cabinet",
+   "battery set for homes without mains"
+  ],
+  "soundNotes": "Four-tube battery tabletop radio.",
+  "source": "https://www.antiqueradio.org/admi03.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "Q236",
+  "family": "Snow White",
+  "year": "1939",
+  "circuit": "4 octal tubes, TRF",
+  "features": [
+   "painted wooden cube cabinet licensed from Disney"
+  ],
+  "soundNotes": "Simple 4-tube TRF set; the owner says it pulls in strong local stations well, but that's about it.",
+  "source": "https://www.antiqueradio.org/EmersonSnowWhiteQ236Radio.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "General Electric",
+  "model": "F-63",
+  "year": "1937",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "circuit": "tubes include 80, 6K7, 6H6, 6F5, 41; superheterodyne",
+  "speakers": "1 electrodynamic speaker",
+  "features": [
+   "Art Deco streamlined tabletop cabinet with waterfall side",
+   "4-position tone: Normal, Bass, Foreign, Speech",
+   "shortwave 2.2 to 7 MHz"
+  ],
+  "soundNotes": "Receives many stations and produces good audio with no hum after restoration.",
+  "source": "https://www.antiqueradio.org/GE_F-63_Radio.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "10T28M",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "2 speakers",
+  "circuit": "8 tubes (6BE6, two 6BA6, 6AU6, 6AL5, 6AV6, 6AQ5, 6X4) plus EM81 tuning eye",
+  "features": [
+   "solid mahogany cabinet"
+  ],
+  "soundNotes": "High-quality AM/FM table set; the owner credits its good tone to the dual speakers.",
+  "source": "https://www.antiqueradio.org/mot08.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Crosley",
+  "model": "517",
+  "family": "Fiver",
+  "year": "1940",
+  "features": [
+   "copper-finish metal case",
+   "Bakelite front grille"
+  ],
+  "soundNotes": "Small 1940 Crosley tabletop in a metal case with a Bakelite front.",
+  "source": "https://www.antiqueradio.org/cros01.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "511",
+  "family": "Moderne",
+  "year": "1946",
+  "features": [
+   "Bakelite cabinet",
+   "illuminated ivory dial block"
+  ],
+  "soundNotes": "Post-war Emerson Bakelite tabletop.",
+  "source": "https://www.antiqueradio.org/emer511.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Grundig",
+  "model": "940W",
+  "year": "c. 1950 (page marks the date uncertain)",
+  "bands": [
+   "AM",
+   "LW",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "1 large speaker",
+  "power": "mains, 120 V or 220 V",
+  "circuit": "4 miniature tubes (ECH81, EF41, EBC41, EL41)",
+  "features": [
+   "upright shallow cabinet",
+   "tone control"
+  ],
+  "soundNotes": "Good fidelity and plenty of volume, but the owner finds the tone too bass-heavy.",
+  "source": "https://www.antiqueradio.org/grundig940w.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philips",
+  "model": "BX135U",
+  "year": "1954",
+  "bands": [
+   "AM"
+  ],
+  "circuit": "5 all-glass tubes with UY41 rectifier",
+  "features": [
+   "Bakelite cabinet",
+   "broadcast band only"
+  ],
+  "soundNotes": "Simple 1950s Philips Bakelite broadcast-band set.",
+  "source": "https://www.antiqueradio.org/philipsbx135u.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Truetone",
+  "model": "D2017",
+  "family": "Boomerang",
+  "year": "1950",
+  "bands": [
+   "AM"
+  ],
+  "circuit": "6 tubes (12BE6, two 12BA6, 12AV6, 35C5, 35W4)",
+  "features": [
+   "Bakelite cabinet",
+   "ivory painted version was D2018"
+  ],
+  "soundNotes": "Western Auto Bakelite set with good reception that plays well.",
+  "source": "https://www.antiqueradio.org/true01.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "444",
+  "family": "People's Set",
+  "year": "1936",
+  "bands": [
+   "AM",
+   "LW"
+  ],
+  "power": "mains AC, 120 or 220 V",
+  "circuit": "4 tubes (80, 6A7, 78E, PENDD61) superheterodyne",
+  "speakers": "1 electromagnetic speaker with field coil",
+  "features": [
+   "Bakelite cabinet",
+   "British Philco set",
+   "MW 500 to 1500 kc and LW 150 to 300 kc"
+  ],
+  "soundNotes": "British Philco budget Bakelite set with medium and long wave.",
+  "source": "https://www.antiqueradio.org/Philco444.htm"
+ },
+ {
+  "type": "home",
+  "brand": "Marantz",
+  "model": "2270",
+  "year": "1971",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "70 W per channel into 8 ohms",
+  "circuit": "solid-state receiver",
+  "features": [
+   "bass, midrange and treble controls",
+   "loudness button",
+   "FM quieting -40 dB at 2.5 microvolts, -48 dB at 50 microvolts"
+  ],
+  "soundNotes": "Classic early-70s Marantz receiver with a fine-stepped midrange tone control.",
+  "source": "https://classicreceivers.com/marantz-2270/"
+ },
+ {
+  "type": "home",
+  "brand": "Marantz",
+  "model": "2325",
+  "year": "1974",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "125 W per channel into 8 ohms",
+  "circuit": "solid-state, direct-coupled output, 5-gang tuning capacitor, PLL multiplex",
+  "features": [
+   "bass, midrange and treble with selectable turnover",
+   "loudness contour",
+   "low and high filters",
+   "FM high blend",
+   "built-in Dolby decoding",
+   "built-in AM loop antenna"
+  ],
+  "soundNotes": "Reviewers describe warm power, a spacious sound stage and strong bass; FM flat to about 15 kHz.",
+  "source": "https://classicreceivers.com/marantz-2325"
+ },
+ {
+  "type": "home",
+  "brand": "Pioneer",
+  "model": "SX-1250",
+  "year": "1976",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "160 W per channel into 8 ohms",
+  "circuit": "direct-coupled DC amplifier, dual-mono supply with toroidal transformer, dual-gate MOSFET FM front end, 5-gang tuning capacitor, PLL multiplex",
+  "features": [
+   "bass, midrange and treble, each plus or minus 10 dB",
+   "switchable FM de-emphasis",
+   "sold in Europe as SX-5590"
+  ],
+  "soundNotes": "Clean, full-bodied sound; owners call it warmer than the SX-1010.",
+  "source": "https://classicreceivers.com/pioneer-sx-1250"
+ },
+ {
+  "type": "home",
+  "brand": "Pioneer",
+  "model": "SX-1980",
+  "year": "1978",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "270 W per channel into 8 ohms",
+  "circuit": "DC power amplifier with 6 output transistors per channel, toroidal transformer, 2-stage RF amp and 5-gang FM tuning capacitor; 12 FETs, 11 ICs, 130 transistors",
+  "features": [
+   "dual bass and treble controls",
+   "loudness",
+   "filters",
+   "quartz-locked FM tuning"
+  ],
+  "soundNotes": "Huge power and an excellent FM tuner; some find it less musical than the SX-1250 or SX-1280.",
+  "source": "https://classicreceivers.com/pioneer-sx-1980"
+ },
+ {
+  "type": "home",
+  "brand": "Sansui",
+  "model": "9090",
+  "year": "1975",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "110 W per channel into 8 ohms",
+  "circuit": "direct-coupled power amp on a dual-polarity supply, dual-gate MOSFET RF amp, 4-section tuning capacitor, 3 IF stages with ceramic filters, PLL multiplex",
+  "features": [
+   "bass, mid and treble with click stops",
+   "selectable bass and treble turnover",
+   "loudness",
+   "low-cut and high-cut filters"
+  ],
+  "soundNotes": "Sansui's mid-70s flagship receiver; a 1976 review measured about 140 W per channel.",
+  "source": "https://classicreceivers.com/sansui-9090"
+ },
+ {
+  "type": "home",
+  "brand": "Kenwood",
+  "model": "KR-9600",
+  "year": "1976",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "160 W per channel into 8 ohms",
+  "circuit": "direct-coupled, fully complementary output stage with dual supplies, MOS-FET FM front end, 4-gang tuning capacitor, PLL demodulator",
+  "features": [
+   "bass, mid and treble",
+   "2-position loudness",
+   "high and low filters",
+   "tone defeat",
+   "FM sensitivity 1.9 microvolts IHF",
+   "microphone mixing (Sound Injection)"
+  ],
+  "soundNotes": "Owners describe clean, transparent sound with deep bass; the tuner is praised as one of the best.",
+  "source": "https://classicreceivers.com/kenwood-kr-9600"
+ },
+ {
+  "type": "home",
+  "brand": "Technics",
+  "model": "SA-1000",
+  "year": "1977",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "330 W per channel",
+  "circuit": "triple push-pull Darlington power amp, 8-gang tuning capacitor, MOSFET FM RF and mixer, PLL stereo decoder",
+  "features": [
+   "Baxandall bass, midrange and treble",
+   "variable midrange centre 250 Hz to 5 kHz",
+   "steep high-cut and low-cut filters",
+   "26-step attenuator volume"
+  ],
+  "soundNotes": "Technics' giant late-70s receiver built for power and very low distortion.",
+  "source": "https://classicreceivers.com/technics-sa-1000"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-2000",
+  "year": "1977",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "75 W per channel",
+  "circuit": "dual-gate MOSFET FM front end, PLL FM, tuned AM RF stage",
+  "features": [
+   "dual concentric bass and treble",
+   "loudness",
+   "Hi multiplex filter",
+   "FM muting",
+   "dual power meters",
+   "STA-2000D (1979) adds Dolby"
+  ],
+  "soundNotes": "Realistic's most powerful receiver of its day; some listeners find it a little heavy on the bass.",
+  "source": "https://classicreceivers.com/realistic-sta-2000"
+ },
+ {
+  "type": "home",
+  "brand": "Yamaha",
+  "model": "CR-1020",
+  "year": "1977",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "70 W per channel",
+  "circuit": "4-gang tuning capacitor, dual-gate MOSFET FM input, PLL multiplex with pilot cancellation",
+  "features": [
+   "bass, treble and midrange presence control",
+   "continuously variable loudness",
+   "high and low filters",
+   "multipath meter"
+  ],
+  "soundNotes": "Excellent FM tuner and an amp owners call beautiful, clear and powerful.",
+  "source": "https://classicreceivers.com/yamaha-cr-1020"
+ },
+ {
+  "type": "home",
+  "brand": "Harman Kardon",
+  "model": "930",
+  "year": "1972",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "45 W per channel into 8 ohms (conservative)",
+  "circuit": "Twin Powered: separate supply and transformer per channel; 53 transistors, 3 ICs, 1 FET; wide-band response below 4 Hz to above 70 kHz",
+  "features": [
+   "dual-concentric tone knobs",
+   "Contour (loudness) switch",
+   "FM muting",
+   "MPX filter"
+  ],
+  "soundNotes": "Warm, robust sound with good imaging; FM is good but not its strong point.",
+  "source": "https://classicreceivers.com/harman-kardon-930"
+ },
+ {
+  "type": "home",
+  "brand": "NAD",
+  "model": "7020",
+  "year": "1979",
+  "stereo": true,
+  "amplifierWatts": "20 W per channel, about 40 W peaks into 8 ohms",
+  "circuit": "JFET FM front end, 3 ceramic IF filters, PLL multiplex, Soft Clipping output",
+  "features": [
+   "bass and treble only",
+   "MM and MC phono"
+  ],
+  "soundNotes": "Modest-power receiver known for musicality, dynamic headroom and a warm low-mid bloom.",
+  "source": "https://classicreceivers.com/nad-7020"
+ },
+ {
+  "type": "home",
+  "brand": "McIntosh",
+  "model": "MAC 1900",
+  "family": "1900",
+  "year": "1971",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "55 W RMS into 4 or 8 ohms",
+  "circuit": "solid-state",
+  "features": [
+   "black and gold front panel",
+   "damping factor 59",
+   "front panel and manual read MAC rather than McIntosh"
+  ],
+  "soundNotes": "Owners report strong distant FM stereo reception and excellent sound into 4 ohm speakers.",
+  "source": "https://classicreceivers.com/mcintosh-1900"
+ },
+ {
+  "type": "home",
+  "brand": "Fisher",
+  "model": "500-C",
+  "year": "1964",
+  "bands": [
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "33 W per channel into 8 ohms",
+  "circuit": "tubes, four 7591 output tubes, selenium rectifiers; Golden Cascode FM front end on early units, 6CW4 nuvistor Golden Synchrode later",
+  "features": [
+   "FM multiplex stereo tuner",
+   "FM sensitivity 1.8 microvolts IHF",
+   "over 100,000 sold"
+  ],
+  "soundNotes": "Classic tube receiver; earlier Golden Cascode units are said to sound more open than later nuvistor ones.",
+  "source": "https://classicreceivers.com/fisher-500c"
+ },
+ {
+  "type": "home",
+  "brand": "Fisher",
+  "model": "800-C",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "circuit": "tubes, same as the 500-C plus an AM tuner",
+  "soundNotes": "The 500-C tube receiver with an AM tuner added.",
+  "source": "https://classicreceivers.com/fisher-500c"
+ },
+ {
+  "type": "home",
+  "brand": "Tandberg",
+  "model": "TR-2075",
+  "year": "1975",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "75 W per channel into 8 ohms",
+  "circuit": "solid-state with toroidal transformer",
+  "features": [
+   "mid tone control",
+   "2 phono and 2 tape sections",
+   "3 speaker outputs"
+  ],
+  "soundNotes": "Norwegian receiver with great FM tuning sections; its phono stage is a little weak.",
+  "source": "https://classicreceivers.com/tandberg-tr-2075"
+ },
+ {
+  "type": "home",
+  "brand": "Sony",
+  "model": "STR-6045",
+  "year": "1971",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifierWatts": "20 W per channel into 8 ohms",
+  "circuit": "direct-coupled amplifier with dual power supply, FET FM front end",
+  "features": [
+   "bass and treble",
+   "loudness switch",
+   "high filter",
+   "FM sensitivity 2.6 microvolts"
+  ],
+  "soundNotes": "Low-distortion early-70s Sony receiver with a flat, well-matched FM tuner.",
+  "source": "https://classicreceivers.com/sony-str-6045"
+ },
+ {
+  "type": "home",
+  "brand": "Onkyo",
+  "model": "TX-8500",
+  "stereo": true,
+  "amplifierWatts": "150 W per channel into 4 ohms",
+  "soundNotes": "Onkyo's top receiver of its time.",
+  "source": "https://classicreceivers.com/category/receivers/onkyo"
+ },
+ {
+  "type": "home",
+  "brand": "Onkyo",
+  "model": "TX-4500 MKII",
+  "year": "1979",
+  "stereo": true,
+  "soundNotes": "Mid-range Onkyo receiver from 1979.",
+  "source": "https://classicreceivers.com/category/receivers/onkyo"
+ },
+ {
+  "type": "home",
+  "brand": "Marantz",
+  "model": "2600",
+  "stereo": true,
+  "amplifierWatts": "300 W per channel",
+  "soundNotes": "One of the most powerful vintage receivers, 300 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Marantz",
+  "model": "2500",
+  "stereo": true,
+  "amplifierWatts": "250 W per channel",
+  "soundNotes": "High-power Marantz receiver, 250 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Marantz",
+  "model": "2385",
+  "stereo": true,
+  "amplifierWatts": "185 W per channel",
+  "soundNotes": "High-power Marantz receiver.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Sansui",
+  "model": "G-33000",
+  "stereo": true,
+  "amplifierWatts": "300 W per channel",
+  "soundNotes": "High-power Sansui receiver, 300 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Sansui",
+  "model": "G-22000",
+  "stereo": true,
+  "amplifierWatts": "220 W per channel",
+  "soundNotes": "High-power Sansui receiver, 220 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Pioneer",
+  "model": "SX-1280",
+  "stereo": true,
+  "amplifierWatts": "185 W per channel",
+  "soundNotes": "High-power Pioneer receiver, 185 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Kenwood",
+  "model": "KR-9050",
+  "stereo": true,
+  "amplifierWatts": "200 W per channel",
+  "soundNotes": "High-power Kenwood receiver, 200 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Hitachi",
+  "model": "SR-2004",
+  "stereo": true,
+  "amplifierWatts": "200 W per channel",
+  "soundNotes": "High-power Hitachi receiver, 200 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Rotel",
+  "model": "RX-1603",
+  "stereo": true,
+  "amplifierWatts": "180 W per channel",
+  "soundNotes": "High-power Rotel receiver, 180 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Nikko",
+  "model": "NR-1415",
+  "stereo": true,
+  "amplifierWatts": "175 W per channel",
+  "soundNotes": "High-power Nikko receiver, 175 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Fisher",
+  "model": "RS-1080",
+  "stereo": true,
+  "amplifierWatts": "170 W per channel",
+  "soundNotes": "High-power Fisher receiver, 170 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Yamaha",
+  "model": "CR-3020",
+  "stereo": true,
+  "amplifierWatts": "160 W per channel",
+  "soundNotes": "High-power Yamaha receiver, 160 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Sony",
+  "model": "STR-V7",
+  "stereo": true,
+  "amplifierWatts": "150 W per channel",
+  "soundNotes": "Sony monster receiver, 150 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "home",
+  "brand": "Technics",
+  "model": "SA-5770",
+  "stereo": true,
+  "amplifierWatts": "185 W per channel",
+  "soundNotes": "High-power Technics receiver, 185 W per channel.",
+  "source": "https://classicreceivers.com/the-most-powerful-vintage-receivers-of-all-time"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-7250W",
+  "year": "1973",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "4 C cells or built-in AC supply",
+  "features": [
+   "Super Sensitive AM",
+   "good AGC on fluttery signals"
+  ],
+  "soundNotes": "Richer-sounding than most radios its size, though not boombox-like; strong on weak AM stations.",
+  "source": "https://radiojayallen.com/sony-tfm-7250w-super-sensitive-am-fm-radio/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-665",
+  "year": "1976",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "circuit": "same circuit and board layout as the Sony TFM-7250W",
+  "features": [
+   "sold as Super Selective",
+   "slider volume and tone controls",
+   "weather-band version is 12-653"
+  ],
+  "soundNotes": "Radio Shack clone of the Sony TFM-7250W, sold 1976 to 1981, with identical performance.",
+  "source": "https://radiojayallen.com/realistic-12-665-am-fm-portable-radio-sony-tfm-7250w-clone/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-625",
+  "year": "1985",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "1 x 4 in",
+  "power": "4 C cells or AC",
+  "circuit": "simple analog AM/FM with audio amp IC, 4 in ferrite rod",
+  "features": [
+   "variable tone control"
+  ],
+  "soundNotes": "Nice sound and good AM reception; FM sensitivity and selectivity only mediocre.",
+  "source": "https://radiojayallen.com/radio-shack-12-625-12-639-am-fm-portables/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-639",
+  "year": "1994",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "4 C cells or AC",
+  "circuit": "simple analog AM/FM, updated audio amp IC",
+  "features": [
+   "variable tone control",
+   "expanded AM band to 1710 kHz"
+  ],
+  "soundNotes": "Replacement for the 12-625 that sounds the same side by side.",
+  "source": "https://radiojayallen.com/radio-shack-12-625-12-639-am-fm-portables/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-726",
+  "year": "1994",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "batteries or built-in AC supply",
+  "circuit": "IC radio, 3.25 in ferrite rod, dial-string analog tuning",
+  "features": [
+   "two-position Hi/Lo tone switch",
+   "also sold as Optimus 12-726",
+   "lunchbox-sized"
+  ],
+  "soundNotes": "High tone is clear and natural; Low tone tames noisy stations. Good AM, poor FM selectivity.",
+  "source": "https://radiojayallen.com/radio-shack-optimus-realistic-12-726-am-fm-portable/"
+ },
+ {
+  "type": "portable",
+  "brand": "Sangean",
+  "model": "ATS-909X2",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM",
+   "Air"
+  ],
+  "stereo": false,
+  "power": "4 AA cells or 9 V AC adapter",
+  "circuit": "FM DSP tuner; AM, LW and SW PLL dual conversion",
+  "features": [
+   "three-position tone switch",
+   "selectable bandwidth",
+   "SSB with 10 Hz steps",
+   "external AM antenna jack"
+  ],
+  "soundNotes": "AM sounds slightly cleaner and more open, with better high-frequency clarity than the older ATS-909X.",
+  "source": "https://radiojayallen.com/sangean-ats-909x2-am-lw-fm-sw-air-radio/"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-2002",
+  "year": "1983",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "6 AA cells",
+  "circuit": "digital PLL tuning, dual conversion",
+  "features": [
+   "SSB with fine-tuning wheel",
+   "Music/News tone switch",
+   "153 to 29995 kHz",
+   "grouped with the ICF-7600D"
+  ],
+  "soundNotes": "Slightly mellower tone than later 7600 models, perhaps from a narrower IF filter.",
+  "source": "https://radiojayallen.com/sony-7600-series/"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-7601",
+  "year": "1988",
+  "bands": [
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "circuit": "fully analog, dual conversion",
+  "features": [
+   "Music/News tone switch",
+   "9-position shortwave band selector"
+  ],
+  "soundNotes": "Analog shortwave portable whose sound falls between the other 7600 models.",
+  "source": "https://radiojayallen.com/sony-7600-series/"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-SW7600GR",
+  "year": "2001",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "circuit": "PLL tuning with synchronous detection",
+  "features": [
+   "150 to 29999 kHz",
+   "SSB",
+   "tone switch",
+   "FM stereo on the earphone jack only"
+  ],
+  "soundNotes": "The brightest-sounding of Sony's 7600 series.",
+  "source": "https://radiojayallen.com/sony-7600-series/"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2875A",
+  "family": "Baby SR (The Performer)",
+  "year": "late 1970s",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "1 x 5 in",
+  "power": "6 C cells or built-in AC supply",
+  "circuit": "analog, mostly discrete parts with a T900 BI-K IC, 4 in ferrite rod, ceramic varicap AM tuning",
+  "features": [
+   "separate bass and treble controls",
+   "switchable AFC"
+  ],
+  "soundNotes": "Very good sound, though not as full or rich as a Superadio; sensitive and selective on AM.",
+  "source": "https://radiojayallen.com/ge-7-2875a-am-fm-radio-baby-sr/"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "P-990A",
+  "family": "World Monitor",
+  "year": "1964",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "1 x 4 in",
+  "power": "6 D cells or external 9 V",
+  "circuit": "17 discrete transistors, no ICs",
+  "features": [
+   "variable tone control",
+   "58 in whip antenna",
+   "two shortwave bands 1.8 to 18 MHz"
+  ],
+  "soundNotes": "Well balanced, powerful sound; the large speaker box can fill a room.",
+  "source": "https://radiojayallen.com/ge-p-990a-world-monitor/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-390",
+  "year": "1992",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "4 D cells or 6 V DC",
+  "circuit": "dual conversion; rebadged Sangean ATS-818",
+  "features": [
+   "tone control",
+   "SSB with BFO",
+   "RF gain",
+   "wide/narrow bandwidth switch",
+   "FM stereo on headphones"
+  ],
+  "soundNotes": "Mellow sound with a roughly 4 kHz wide filter; FM audio rather ordinary.",
+  "source": "https://radiojayallen.com/radio-shack-realistic-dx-390-sangean-ats-818/"
+ },
+ {
+  "type": "portable",
+  "brand": "Sangean",
+  "model": "ATS-818",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "4 D cells or 6 V DC",
+  "circuit": "dual conversion",
+  "features": [
+   "tone control",
+   "SSB with BFO",
+   "wide/narrow bandwidth",
+   "also sold as Roberts R827 and Realistic DX-390"
+  ],
+  "soundNotes": "Mellow, listenable sound on noisy signals; very sensitive on shortwave.",
+  "source": "https://radiojayallen.com/radio-shack-realistic-dx-390-sangean-ats-818/"
+ },
+ {
+  "type": "portable",
+  "brand": "Sangean",
+  "model": "U7HD",
+  "family": "jobsite",
+  "bands": [
+   "AM",
+   "FM",
+   "HD Radio"
+  ],
+  "stereo": false,
+  "speakers": "1 x 6.5 in full-range",
+  "power": "AC (7 W class AB) or 6 D cells (4 W)",
+  "circuit": "HD Radio tuner with Bluetooth 5.0",
+  "features": [
+   "rugged jobsite case",
+   "bass and treble",
+   "switchable loudness",
+   "pairs with a second U7HD for stereo"
+  ],
+  "soundNotes": "Powerful audio far beyond typical portables, with strong outdoor bass and clear treble.",
+  "source": "https://radiojayallen.com/sangean-u7hd-am-fm-rds-hd-rugged-jobsite-radio/"
+ },
+ {
+  "type": "portable",
+  "brand": "C. Crane",
+  "model": "Skywave 2",
+  "year": "2023",
+  "bands": [
+   "AM",
+   "FM",
+   "SW",
+   "Weather",
+   "Air"
+  ],
+  "stereo": false,
+  "circuit": "Silicon Labs SI4734 and SI4736 DSP tuner chips",
+  "features": [
+   "external shortwave antenna jack",
+   "upgraded audio circuit and speaker"
+  ],
+  "soundNotes": "Pocket DSP travel radio; reviewer says performance rivals larger radios.",
+  "source": "https://radiojayallen.com/c-crane-skywave-2/"
+ },
+ {
+  "type": "portable",
+  "brand": "Regency",
+  "model": "TR-1",
+  "year": "1954",
+  "bands": [
+   "AM"
+  ],
+  "stereo": false,
+  "power": "22.5 V battery",
+  "circuit": "4 NPN germanium transistors plus a diode, 262 kHz IF",
+  "speakers": "1 small Jensen speaker via audio transformer",
+  "features": [
+   "first commercial transistor radio",
+   "pocket-size plastic case",
+   "CONELRAD marks at 640 and 1240 kHz"
+  ],
+  "soundNotes": "Consumer Reports found speech adequate but music unacceptable, with low audio output.",
+  "source": "https://en.wikipedia.org/wiki/Regency_TR-1"
+ },
+ {
+  "type": "portable",
+  "brand": "Tivoli Audio",
+  "model": "Model One",
+  "year": "2000",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "tabletop radio",
+   "designed to pull in weak and distant FM in crowded cities"
+  ],
+  "soundNotes": "Henry Kloss-era table radio built for FM reception in cities.",
+  "source": "https://en.wikipedia.org/wiki/Tivoli_Audio"
+ },
+ {
+  "type": "portable",
+  "brand": "Tivoli Audio",
+  "model": "Model Two",
+  "year": "2001",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "features": [
+   "stereo",
+   "subwoofer",
+   "CD player"
+  ],
+  "soundNotes": "Stereo Tivoli system with a subwoofer.",
+  "source": "https://en.wikipedia.org/wiki/Tivoli_Audio"
+ },
+ {
+  "type": "portable",
+  "brand": "Tivoli Audio",
+  "model": "PAL",
+  "year": "2002",
+  "features": [
+   "Portable Audio Laboratory"
+  ],
+  "soundNotes": "Portable version of the Tivoli table radio.",
+  "source": "https://en.wikipedia.org/wiki/Tivoli_Audio"
+ },
+ {
+  "type": "portable",
+  "brand": "Bose",
+  "model": "AWR1-1W",
+  "family": "Wave Radio",
+  "year": "1993",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "2 x 2.5 in drivers; left one full-range on a tapered waveguide, right one mids and highs only",
+  "features": [
+   "acoustic waveguide for bass (iFixit says 34 in long; encyclopedia.pub says 66 cm)",
+   "two alarms"
+  ],
+  "soundNotes": "Small tabletop radio whose folded waveguide gives deeper bass than its size suggests.",
+  "source": "https://www.ifixit.com/Device/Bose_Wave_Radio_AWR1-1W",
+  "source2": "https://encyclopedia.pub/entry/history/show/72139"
+ },
+ {
+  "type": "portable",
+  "brand": "Bose",
+  "model": "AW-1",
+  "family": "Acoustic Wave Music System",
+  "year": "1984",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "2 x 2 in tweeters and 1 x 4 in woofer on a waveguide",
+  "features": [
+   "cassette player at launch"
+  ],
+  "soundNotes": "Bose's first tabletop radio, with a waveguide-loaded woofer.",
+  "source": "https://encyclopedia.pub/entry/history/show/72139"
+ },
+ {
+  "type": "portable",
+  "brand": "Bose",
+  "model": "Wave Music System",
+  "year": "2004",
+  "features": [
+   "CD and MP3 CD player",
+   "66 cm tapered waveguide per speaker",
+   "revised drivers"
+  ],
+  "soundNotes": "Wave radio with CD player and a waveguide behind each speaker.",
+  "source": "https://encyclopedia.pub/entry/history/show/72139"
+ },
+ {
+  "type": "portable",
+  "brand": "Bose",
+  "model": "Wave Radio II",
+  "year": "2005",
+  "features": [
+   "dual tapered waveguide",
+   "revised drivers",
+   "no CD"
+  ],
+  "soundNotes": "Radio-only Wave model with a dual waveguide.",
+  "source": "https://encyclopedia.pub/entry/history/show/72139"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TR-55",
+  "year": "1955",
+  "stereo": false,
+  "circuit": "5 transistors, all miniature components made by Sony",
+  "soundNotes": "Sony's first transistor radio.",
+  "source": "https://en.wikipedia.org/wiki/Sony_TR-63"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TR-63",
+  "year": "1957",
+  "stereo": false,
+  "power": "9 V battery",
+  "circuit": "transistors",
+  "features": [
+   "shirt-pocket size, smaller than the Regency TR-1"
+  ],
+  "soundNotes": "Pocket transistor radio that made the 9 volt battery standard.",
+  "source": "https://en.wikipedia.org/wiki/Sony_TR-63"
+ },
+ {
+  "type": "portable",
+  "brand": "Milwaukee",
+  "model": "2890-20",
+  "family": "M18 Jobsite Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "2 speakers with passive radiators",
+  "power": "M18 battery or AC",
+  "circuit": "digital AM/FM tuner with digital processor",
+  "features": [
+   "jobsite case",
+   "10 presets",
+   "3.5 mm aux in"
+  ],
+  "soundNotes": "Milwaukee promises loud, clear sound with deep bass from passive radiators.",
+  "source": "https://www.milwaukeetool.com/products/2890-20"
+ },
+ {
+  "type": "vintage",
+  "brand": "Atwater Kent",
+  "model": "10",
+  "year": "1923",
+  "soundNotes": "Early Atwater Kent set introduced for Christmas 1923.",
+  "source": "https://en.wikipedia.org/wiki/Atwater_Kent"
+ },
+ {
+  "type": "vintage",
+  "brand": "Atwater Kent",
+  "model": "57",
+  "year": "late 1920s",
+  "circuit": "7 tubes",
+  "features": [
+   "metal cabinet"
+  ],
+  "soundNotes": "Seven-tube Atwater Kent in a metal cabinet.",
+  "source": "https://en.wikipedia.org/wiki/Atwater_Kent"
+ },
+ {
+  "type": "vintage",
+  "brand": "Atwater Kent",
+  "model": "60",
+  "year": "late 1920s",
+  "circuit": "8 tubes",
+  "features": [
+   "wooden cabinet"
+  ],
+  "soundNotes": "Eight-tube Atwater Kent in a wooden cabinet.",
+  "source": "https://en.wikipedia.org/wiki/Atwater_Kent"
+ },
+ {
+  "type": "vintage",
+  "brand": "Fada",
+  "model": "1000",
+  "features": [
+   "plastic cabinet"
+  ],
+  "soundNotes": "Fada radio in a plastic cabinet.",
+  "source": "https://www.antiqueradio.org/plastics.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR",
+  "features": [
+   "plastic cabinet"
+  ],
+  "soundNotes": "Montgomery Ward Airline radio in a plastic cabinet.",
+  "source": "https://www.antiqueradio.org/plastics.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA Victor",
+  "model": "66-X-11",
+  "features": [
+   "Bakelite cabinet"
+  ],
+  "soundNotes": "RCA radio in a Bakelite cabinet.",
+  "source": "https://www.antiqueradio.org/bakelites.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "46-420",
+  "features": [
+   "Bakelite cabinet"
+  ],
+  "soundNotes": "Philco radio in a Bakelite cabinet.",
+  "source": "https://www.antiqueradio.org/bakelites.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "5E22",
+  "features": [
+   "Bakelite cabinet"
+  ],
+  "soundNotes": "Admiral radio in a Bakelite cabinet.",
+  "source": "https://www.antiqueradio.org/bakelites.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5R1",
+  "features": [
+   "Bakelite cabinet"
+  ],
+  "soundNotes": "Motorola radio in a Bakelite cabinet.",
+  "source": "https://www.antiqueradio.org/bakelites.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Silvertone",
+  "model": "6012",
+  "features": [
+   "Bakelite cabinet"
+  ],
+  "soundNotes": "Sears Silvertone radio in a Bakelite cabinet.",
+  "source": "https://www.antiqueradio.org/bakelites.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "General Electric",
+  "model": "50",
+  "features": [
+   "Bakelite cabinet"
+  ],
+  "soundNotes": "GE radio in a Bakelite cabinet.",
+  "source": "https://www.antiqueradio.org/bakelites.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Zenith",
+  "model": "H723",
+  "features": [
+   "Bakelite cabinet"
+  ],
+  "soundNotes": "Zenith radio in a Bakelite cabinet.",
+  "source": "https://www.antiqueradio.org/bakelites.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Crosley",
+  "model": "11-105U",
+  "features": [
+   "plastic cabinet"
+  ],
+  "soundNotes": "Crosley radio in a plastic cabinet.",
+  "source": "https://www.antiqueradio.org/plastics.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "706",
+  "features": [
+   "plastic cabinet"
+  ],
+  "soundNotes": "Emerson radio in a plastic cabinet.",
+  "source": "https://www.antiqueradio.org/plastics.htm"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "41-221",
+  "features": [
+   "wooden cabinet"
+  ],
+  "soundNotes": "Philco radio in a wooden cabinet.",
+  "source": "https://www.antiqueradio.org/wooden.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "Roberts",
+  "model": "R200",
+  "features": [
+   "transistor portable"
+  ],
+  "soundNotes": "British Roberts transistor portable.",
+  "source": "https://www.antiqueradio.org/transistors.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal 500",
+  "features": [
+   "transistor portable"
+  ],
+  "soundNotes": "Zenith transistor radio.",
+  "source": "https://www.antiqueradio.org/transistors.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "P-808J",
+  "features": [
+   "transistor portable"
+  ],
+  "soundNotes": "GE transistor portable.",
+  "source": "https://www.antiqueradio.org/transistors.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "888",
+  "features": [
+   "transistor portable"
+  ],
+  "soundNotes": "Emerson transistor portable.",
+  "source": "https://www.antiqueradio.org/transistors.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "DeWalt",
+  "model": "DCR025",
+  "family": "Jobsite Radio Charger",
+  "stereo": true,
+  "amplifierWatts": "20 W per channel",
+  "speakers": "woofers and tweeters with air ports",
+  "power": "20V MAX or FLEXVOLT battery, or AC",
+  "features": [
+   "Bluetooth up to 100 ft",
+   "charges tool batteries on AC"
+  ],
+  "soundNotes": "DeWalt promises clear, rich sound at all volume levels.",
+  "source": "https://www.dewalt.com/product/dcr025/jobsite-radio-charger-bluetooth"
+ },
+ {
+  "type": "boombox",
+  "brand": "Lasonic",
+  "model": "TRC-931",
+  "year": "1985",
+  "soundNotes": "Lasonic boombox dated 1985 or 1986; reissued as TRC-931 Retro 1 in 1995.",
+  "source": "https://en.wikipedia.org/wiki/Lasonic"
+ },
+ {
+  "type": "boombox",
+  "brand": "Lasonic",
+  "model": "TRC-975",
+  "family": "Jumbo",
+  "year": "1988",
+  "soundNotes": "Lasonic's Jumbo boombox from 1988.",
+  "source": "https://en.wikipedia.org/wiki/Lasonic"
+ },
+ {
+  "type": "boombox",
+  "brand": "Lasonic",
+  "model": "i931",
+  "year": "2008",
+  "features": [
+   "iPod dock",
+   "USB and flash memory playback"
+  ],
+  "soundNotes": "Modern remake of the TRC-931 that plays iPods and USB drives.",
+  "source": "https://en.wikipedia.org/wiki/Lasonic"
+ },
+ {
+  "type": "boombox",
+  "brand": "Marantz",
+  "model": "CRS-4000",
+  "soundNotes": "Marantz boombox a collector carries to the beach.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/golden-years/caspers-beach-boombox/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Radio Shack (Realistic)",
+  "model": "SCR-8",
+  "soundNotes": "Realistic boombox from the golden era.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/golden-years/caspers-beach-boombox/"
+ },
+ {
+  "type": "boombox",
+  "brand": "JVC",
+  "model": "RC-656",
+  "soundNotes": "JVC boombox from the golden era.",
+  "source": "https://www.pocketcalculatorshow.com/boombox/golden-years/caspers-beach-boombox/"
+ },
+ {
+  "type": "home",
+  "brand": "Magnavox",
+  "model": "1RP637",
+  "family": "Astro-Sonic 20 (The Romana)",
+  "year": "c. 1966",
+  "stereo": true,
+  "amplifierWatts": "20 W undistorted music power total",
+  "speakers": "12 in high-efficiency woofers and 1000-cycle exponential treble horns",
+  "circuit": "solid-state radio/amp chassis",
+  "features": [
+   "console stereo",
+   "walnut or pecan cabinet"
+  ],
+  "soundNotes": "Solid-state Astro-Sonic console with 12 inch woofers and horn tweeters; dated by owners to about 1966-67.",
+  "source": "https://phonoland.lima-city.de/www.phonoland.com/viewtopicdd54.html?p=497"
+ },
+ {
+  "type": "home",
+  "brand": "Magnavox",
+  "model": "3713",
+  "family": "Astro-Sonic 300 series",
+  "year": "late 1960s",
+  "stereo": true,
+  "features": [
+   "console stereo with record changer"
+  ],
+  "soundNotes": "Owner says it sounded wonderful when playing.",
+  "source": "https://automaticwasher.org/threads/35544"
+ }
+]

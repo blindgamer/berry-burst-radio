@@ -1,0 +1,3161 @@
+[
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4305",
+  "name": "Digital Clock Radio",
+  "source": "https://www.manualslib.com/brand/ge/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4880",
+  "name": "Programmable Clock Radio",
+  "source": "https://www.manualslib.com/brand/ge/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4990",
+  "name": "FM Stereo/FM/AM Electronic Digital Clock Radio/Cassette Recorder",
+  "bands": [
+   "AM",
+   "FM",
+   "FM stereo"
+  ],
+  "features": [
+   "cassette recorder"
+  ],
+  "source": "https://www.manualslib.com/brand/ge/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2880A",
+  "name": "Superadio",
+  "family": "Superadio",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2885A",
+  "name": "FM/AM Portable Radio",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2885B",
+  "name": "FM/AM Portable Radio",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2885C",
+  "name": "FM/AM Portable Radio",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2867",
+  "name": "Superadio High Performance, Long Range AM/FM Portable Radio",
+  "family": "Superadio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2887",
+  "name": "Superadio High Performance/Long Range AM/FM Portable Radio",
+  "family": "Superadio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.universal-radio.com/catalog/spcialty/0547.html",
+  "speakers": "6.5-inch woofer and 2-inch tweeter",
+  "power": "120 VAC or six D cells",
+  "features": [
+   "tuned RF on AM and FM",
+   "AM wide/normal selectivity switch",
+   "FM AFC",
+   "separate bass and treble controls",
+   "7 7/8-inch ferrite rod AM antenna",
+   "external antenna terminals",
+   "mono earphone jack"
+  ],
+  "circuit": "TDA1083 IC, varactor tuning (Superadio III)",
+  "soundNotes": "AM wide setting extends highs above 10 kHz; reviewers complain of mediocre sensitivity and dial calibration on Superadio III"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2990A",
+  "name": "6 Band Portable Radio with Digital Counter",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "ESI70",
+  "name": "Portable Transistor Radio",
+  "circuit": "transistor",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "General Electric",
+  "model": "35809",
+  "name": "14-Channel Family Radio System",
+  "family": "FRS",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "General Electric",
+  "model": "35873",
+  "name": "Sedona Two-Way Family Radio",
+  "family": "FRS",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "General Electric",
+  "model": "35877",
+  "name": "Sedona Two-Way Family Radio",
+  "family": "FRS",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "General Electric",
+  "model": "35880",
+  "name": "Family Radio Service",
+  "family": "FRS",
+  "source": "https://www.manualslib.com/brand/ge/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5818",
+  "name": "Portable Radio & Cassette Player",
+  "source": "https://www.manualslib.com/brand/ge/cassette-player.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "M8530",
+  "name": "FM/AM Radio Cassette Tape Recorder",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/ge/cassette-player.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-4287",
+  "name": "Spacemaker 7-4287 Stereo radio/cassette player with counter light",
+  "family": "Spacemaker",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/ge/cassette-player.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "General Electric",
+  "model": "3-7035",
+  "name": "Compact Stereo Disc Player/Radio/Cassette Recorder",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/ge/cd-player.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-5350",
+  "name": "Spacemaker Undercabinet Stereo CD Player",
+  "family": "Spacemaker",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/ge/cd-player.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-5400",
+  "name": "Spacemaker 7-5400 undercabinet stereo CD player, AM/FM CD/MP3",
+  "family": "Spacemaker",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/ge/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "General Electric",
+  "model": "SC 7300",
+  "name": "Free-standing stereo component system",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/ge/stereo-system.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-4222",
+  "name": "Spacemaker",
+  "family": "Spacemaker",
+  "source": "https://www.manualslib.com/brand/ge/radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP4801",
+  "name": "Clock Radio with CD player",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3703",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP5610",
+  "name": "Clock Radio with CD player",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RC142",
+  "name": "Dual Wake Clock Radio with USB Charging",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3740",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP-3751",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP4897",
+  "name": "CD Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP5435R",
+  "name": "CD/Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3710",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3715",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3712",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3722",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP5605",
+  "name": "RP CD Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RC205",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RC140",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "519A",
+  "name": "Clock Radio with iPod Dock",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RC46",
+  "name": "AM/FM Alarm Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3757",
+  "name": "CD Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP-3761",
+  "name": "Digital CD Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3730",
+  "name": "Clock Radio with CD player",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3753",
+  "name": "Digital CD Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP4010",
+  "name": "Clock Radio with CD player",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP4803",
+  "name": "AM/FM Clock Radio with Large LED Display",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP5400",
+  "name": "Clock Radio with CD Player",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP5420",
+  "name": "Projection Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP5430",
+  "name": "Dual Wake 2 Band AM FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP5440",
+  "name": "Projection clock radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RC9002",
+  "name": "Clock Radio with iPod Dock",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RC85i",
+  "name": "Photo Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RCPJ100A1",
+  "name": "Projection Alarm Clock",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RPC100",
+  "name": "Clock Radio",
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola Super-VIII",
+  "name": "Radiola Super-VIII",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola 28",
+  "name": "Radiola 28",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola 16",
+  "name": "Radiola 16",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola 17",
+  "name": "Radiola 17",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola 20",
+  "name": "Radiola 20",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola 21",
+  "name": "Radiola 21",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola 22",
+  "name": "Radiola 22",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola 26",
+  "name": "Radiola 26",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola IV",
+  "name": "Radiola IV",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "RCA",
+  "model": "Radiola VII-B",
+  "name": "Radiola VII-B",
+  "family": "Radiola",
+  "circuit": "vacuum tube",
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "RCA",
+  "model": "RIR205",
+  "name": "Infinite Radio Tabletop Internet Radio",
+  "features": [
+   "internet radio"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "RCA",
+  "model": "5637",
+  "name": "Superadio High Performance, Long Range AM/FM Portable Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "family": "Superadio",
+  "source": "https://www.manualslib.com/brand/rca/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "RCA",
+  "model": "RP7887",
+  "name": "Superadio High Performance, Long Range AM/FM Portable Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "family": "Superadio",
+  "source": "https://www.universal-radio.com/catalog/spcialty/0547.html",
+  "speakers": "6.5-inch woofer and 2-inch tweeter",
+  "power": "120 VAC or six D cells",
+  "features": [
+   "tuned RF on AM and FM",
+   "AM wide/normal selectivity switch",
+   "FM AFC",
+   "separate bass and treble controls",
+   "7 7/8-inch ferrite rod AM antenna",
+   "external antenna terminals",
+   "mono earphone jack"
+  ],
+  "circuit": "TDA1083 IC, varactor tuning (Superadio III)",
+  "soundNotes": "AM wide setting extends highs above 10 kHz; reviewers complain of mediocre sensitivity and dial calibration on Superadio III"
+ },
+ {
+  "type": "portable",
+  "brand": "RCA",
+  "model": "RP7664",
+  "name": "AM/FM Portable Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "RCA",
+  "model": "RP312",
+  "name": "Armband Radio AM/FM Digital Tuner with LCD",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "RCA",
+  "model": "RCP268",
+  "name": "FM Radio cassette Player",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "RCA",
+  "model": "RPX4500",
+  "name": "RPX4500 Series P25 5 Watts, IP67 Submersible portable two-way radio",
+  "source": "https://www.manualslib.com/brand/rca/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "RCA",
+  "model": "RPX4600",
+  "name": "RPX4600 Series P25 5 Watts, IP67 Submersible portable two-way radio",
+  "source": "https://www.manualslib.com/brand/rca/portable-radio.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RP-9150",
+  "name": "30-Watt Micro Bookshelf System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RP-9316",
+  "name": "Stereo System with 3-CD Changer",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RP-9328",
+  "name": "60-Watt Stereo System with 3-CD Changer",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RP1241",
+  "name": "10-Watt Ultra-Mini Bookshelf System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2010",
+  "name": "Compact Audio System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2040",
+  "name": "Mini System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2052",
+  "name": "Compact Bookshelf System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2100",
+  "name": "Micro System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2128i",
+  "name": "Digital Music Studio (iPod dock)",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2130i",
+  "name": "Bookshelf System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2135i",
+  "name": "Compact Audio System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2302",
+  "name": "Neo-5 CD Shelf System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2620",
+  "name": "Shelf System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2867B",
+  "name": "5-Disc Audio System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS3965SB",
+  "name": "500W 5-CD Mini System with Bluetooth Receiver",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RP-8623",
+  "name": "Compact Stereo System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "portable",
+  "brand": "RCA",
+  "model": "RP-7983",
+  "name": "Portable Stereo System",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "portable",
+  "brand": "RCA",
+  "model": "SPS3200",
+  "name": "Undercabinet Radio with CD Player",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "portable",
+  "brand": "RCA",
+  "model": "SPS3600",
+  "name": "Undercabinet Radio with CD Player",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2605",
+  "name": "5CD MP3 Audio System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RS2653",
+  "name": "5CD Audio System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "RCA",
+  "model": "RP-9793",
+  "name": "Power Pact Audio System",
+  "source": "https://www.manualslib.com/brand/rca/stereo-system.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS1521",
+  "name": "SmartSet Clock Radio with Bluetooth",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS1800",
+  "name": "SmartSet Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS1900",
+  "name": "SmartSet Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS1850C",
+  "name": "Dual Alarm AM/FM Clock Radio with SmartSet",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKSW0555",
+  "name": "SmartSet Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS2237C",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS2288",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS3038S",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS3048",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS3518",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS5060B",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS9031",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS9051",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CK5027",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CK5048",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CK5238",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CK5446",
+  "name": "Dual Alarm AM/FM Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CK9902",
+  "name": "AM/FM Clock Radio with 0.9\" Display",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CK7330",
+  "name": "Digital Alarm Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "RET23",
+  "name": "Digital Alarm Clock Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "RET66BK",
+  "name": "AM/FM Stereo Clock Radio with CD Player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD1100",
+  "name": "Stereo Radio, CD-R/RW Player with Dual Alarm Clock",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD1612",
+  "name": "Under Cabinet CD Radio",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD2020",
+  "name": "AM/FM Radio, CD-R/RW Player with Dual Alarm Clock",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD2300",
+  "name": "AM/FM Stereo Clock Radio with Dual Alarms and CD Player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD3630",
+  "name": "AM/FM Clock Radio with CD Player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD3810",
+  "name": "CD Clock Radio with Dual Alarm",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD9905",
+  "name": "AM/FM Stereo Clock Radio with CD Player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD9917",
+  "name": "SmartSet Dual Alarm Clock Radio with CD Player",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD9918",
+  "name": "Dual Alarm Clock Radio with CD Player",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKA1100",
+  "name": "Jumbo Display Dual Alarm AM/FM Clock Radio with Atomic Clock",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKS2000N",
+  "name": "Dual Alarm AM/FM Clock Radio with SmartSet",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "iC172",
+  "name": "SmartSet Stereo Clock Radio with iPod Docking Station",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "CK5859",
+  "name": "AM/FM Shower/Beach Radio with Clock",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "CK5888",
+  "name": "AM/FM Shower Radio with Digital Clock",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Emerson",
+  "model": "RP6251",
+  "name": "Portable AM/FM Weather Band Radio with Digital Clock",
+  "bands": [
+   "AM",
+   "FM",
+   "weather"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "ER-7000",
+  "name": "Portable AM/FM Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "NR31",
+  "name": "AM/FM Stereo Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "NR51",
+  "name": "AM/FM Stereo Radio with Stereo CD Player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "NR52",
+  "name": "AM/FM Radio with CD Player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/radio.html"
+ },
+ {
+  "type": "home",
+  "brand": "Emerson",
+  "model": "NR101TTC",
+  "name": "AM/FM Stereo Radio and Full Size Stereo Phonograph",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/emerson/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Emerson",
+  "model": "RP6289",
+  "name": "AM/FM Radio/Flashlight",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "25",
+  "name": "Model 25 peewee (Universal Compact line)",
+  "year": "1932",
+  "circuit": "vacuum tube",
+  "source": "https://en.wikipedia.org/wiki/Emerson_Radio"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "Y600",
+  "name": "Super De Luxe Trans-Oceanic Portable Y600",
+  "family": "Trans-Oceanic",
+  "year": "1954-1962",
+  "bands": [
+   "AM",
+   "shortwave"
+  ],
+  "circuit": "vacuum tube",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "R600",
+  "name": "Super DeLuxe R600",
+  "family": "Trans-Oceanic",
+  "year": "1954-1962",
+  "bands": [
+   "AM",
+   "shortwave"
+  ],
+  "circuit": "vacuum tube",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "T600",
+  "name": "Trans-Oceanic T600",
+  "family": "Trans-Oceanic",
+  "year": "1954-1962",
+  "bands": [
+   "AM",
+   "shortwave"
+  ],
+  "circuit": "vacuum tube",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "A600",
+  "name": "Trans-Oceanic A600",
+  "family": "Trans-Oceanic",
+  "year": "1954-1962",
+  "bands": [
+   "AM",
+   "shortwave"
+  ],
+  "circuit": "vacuum tube",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "R-520/URR",
+  "name": "Military Trans-Oceanic H500 variant",
+  "family": "Trans-Oceanic",
+  "year": "1953-1954",
+  "circuit": "vacuum tube",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "Royal 1000-1",
+  "name": "Royal 1000-1",
+  "family": "Trans-Oceanic",
+  "power": "batteries plus external AC wall wart",
+  "circuit": "transistor",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "Royal 3000-1",
+  "name": "Royal 3000-1",
+  "family": "Trans-Oceanic",
+  "bands": [
+   "AM",
+   "FM",
+   "shortwave"
+  ],
+  "power": "batteries plus external AC supply",
+  "circuit": "transistor",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "transistor",
+  "brand": "Zenith",
+  "model": "Royal 2000",
+  "name": "Royal 2000 Trans-Symphony",
+  "year": "1960",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "transistor",
+  "features": [
+   "first AM/FM portable"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal D7000",
+  "name": "Royal D7000",
+  "source": "https://www.manualslib.com/brand/zenith/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal D7000-1",
+  "name": "Royal D7000-1",
+  "source": "https://www.manualslib.com/brand/zenith/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal D7000-2",
+  "name": "Royal D7000-2",
+  "source": "https://www.manualslib.com/brand/zenith/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Zenith",
+  "model": "Royal 645L",
+  "name": "Royal 645L",
+  "source": "https://www.manualslib.com/brand/zenith/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "500MDR70",
+  "name": "Transoceanic 500MDR70",
+  "family": "Trans-Oceanic",
+  "source": "https://www.manualslib.com/brand/zenith/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "116RX-SU",
+  "name": "Model 116RX-SU (also 39-116)",
+  "year": "1939-1941",
+  "features": [
+   "13 tubes",
+   "wireless Mystery Control remote"
+  ],
+  "circuit": "vacuum tube",
+  "source": "https://en.wikipedia.org/wiki/Philco"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "Mopar 914HR",
+  "name": "Mopar 914HR (Ch. C-5690HR)",
+  "year": "1955-1956",
+  "circuit": "all-transistor",
+  "features": [
+   "made with Chrysler for Chrysler and Imperial"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Philco"
+ },
+ {
+  "type": "portable",
+  "brand": "Magnavox",
+  "model": "CR-190",
+  "name": "CR-190",
+  "source": "https://www.manualslib.com/brand/magnavox/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Magnavox",
+  "model": "CR-190A",
+  "name": "CR-190A",
+  "source": "https://www.manualslib.com/brand/magnavox/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Magnavox",
+  "model": "CR-190B",
+  "name": "CR-190B",
+  "source": "https://www.manualslib.com/brand/magnavox/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Magnavox",
+  "model": "CR-226",
+  "name": "CR-226",
+  "source": "https://www.manualslib.com/brand/magnavox/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Magnavox",
+  "model": "MCR220BK",
+  "name": "MCR220BK",
+  "source": "https://www.manualslib.com/brand/magnavox/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Magnavox",
+  "model": "R-50-01AA",
+  "name": "R-50-01AA",
+  "source": "https://www.manualslib.com/brand/magnavox/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Magnavox",
+  "model": "AN/PRC-126",
+  "name": "AN/PRC-126",
+  "features": [
+   "military portable radio"
+  ],
+  "source": "https://www.manualslib.com/brand/magnavox/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "111",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "111-A",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "116",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "116B",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "118",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "121",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "122",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "124",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "1280",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "1280X",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Philco",
+  "model": "41-608",
+  "name": "Radio phonograph combination",
+  "features": [
+   "radio-phonograph combination"
+  ],
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "portable",
+  "brand": "Philco",
+  "model": "46-350",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "portable",
+  "brand": "Philco",
+  "model": "466",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "portable",
+  "brand": "Philco",
+  "model": "52-640",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "portable",
+  "brand": "Philco",
+  "model": "52-641",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "portable",
+  "brand": "Philco",
+  "model": "53-652",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Philco",
+  "model": "NT-913",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Philco",
+  "model": "NT601",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Philco",
+  "model": "NT602",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Philco",
+  "model": "NT802",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "clock",
+  "brand": "Philco",
+  "model": "50-527",
+  "name": "Philco clock radio",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "clock",
+  "brand": "Philco",
+  "model": "50-527-1",
+  "name": "Philco clock radio",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "clock",
+  "brand": "Philco",
+  "model": "53-701X",
+  "name": "Philco clock radio",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "C-5705",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "AG-266",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "810",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "817",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "920",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "926",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "927",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "937",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "car",
+  "brand": "Philco",
+  "model": "938K",
+  "name": "Philco car receiver",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "home",
+  "brand": "Philco",
+  "model": "RT-300",
+  "name": "Philco tuner",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "home",
+  "brand": "Philco",
+  "model": "76-2150",
+  "name": "Philco tuner",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "home",
+  "brand": "Philco",
+  "model": "L-1651",
+  "name": "Philco tuner",
+  "source": "https://www.manualslib.com/brand/philco/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Crosley",
+  "model": "10-135",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Crosley",
+  "model": "10-136E",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Crosley",
+  "model": "10-137",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Crosley",
+  "model": "10-138",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Crosley",
+  "model": "10-139",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "portable",
+  "brand": "Crosley",
+  "model": "56 PA",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "portable",
+  "brand": "Crosley",
+  "model": "56 PB",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "portable",
+  "brand": "Crosley",
+  "model": "CR3040A",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "portable",
+  "brand": "Crosley",
+  "model": "Rambler",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "portable",
+  "brand": "Crosley",
+  "model": "CR8006A",
+  "name": "Songbird",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR10",
+  "name": "Diner Jukebox AM/FM Radio with Cassette",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "cassette"
+  ],
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR11",
+  "name": "Jukebox radio with cassette player",
+  "features": [
+   "cassette"
+  ],
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR11CD",
+  "name": "Jukebox with CD",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR12-1",
+  "name": "Jukebox with CD",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR16",
+  "name": "Bubbler iJuke",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "WR18",
+  "name": "Mini Bubbler Jukebox",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "clock",
+  "brand": "Crosley",
+  "model": "CR3004A",
+  "name": "Crosley clock radio",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "clock",
+  "brand": "Crosley",
+  "model": "D-25BE",
+  "name": "Crosley clock radio",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "clock",
+  "brand": "Crosley",
+  "model": "D-25CE",
+  "name": "Crosley clock radio",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "clock",
+  "brand": "Crosley",
+  "model": "CR02-002A",
+  "name": "Radio dock clock radio",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR221",
+  "name": "Solo tabletop receiver",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR86",
+  "name": "Band Master 3-in-1 Entertainer",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR3502A",
+  "name": "Metro Radio CD Player",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR3504A",
+  "name": "Finn Radio CD Player",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "portable",
+  "brand": "Crosley",
+  "model": "CR3043A",
+  "name": "Milton Radio",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "portable",
+  "brand": "Crosley",
+  "model": "CR52",
+  "name": "AM/FM radio with cassette player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR87-S",
+  "name": "Queen Anne Console Stack-O-Matic",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR19CD",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "home",
+  "brand": "Crosley",
+  "model": "CR32",
+  "source": "https://www.manualslib.com/brand/crosley/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "TBM-11",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "1015X",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "1029X",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "1230X",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "255A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "420A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "465A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "512A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "521A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "527A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "535A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "61",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "622A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "813A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "823A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "837-A",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "914X",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "987-X",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "H-697P7",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "H-698P7",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "H-699P7",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "W-1516 X",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "W-535",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "W739P",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "W831",
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Westinghouse",
+  "model": "FM-894",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "home",
+  "brand": "Westinghouse",
+  "model": "W742GS",
+  "name": "Stereophonic radiogram",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/westinghouse/radio.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "1001X",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "1006X",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "1189X",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "12D1AX",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "2001X",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "2002X",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "2003X",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "2006X",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "221",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "vintage",
+  "brand": "Admiral",
+  "model": "227",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "clock",
+  "brand": "Admiral",
+  "model": "5D6EX",
+  "name": "Admiral clock radio",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "clock",
+  "brand": "Admiral",
+  "model": "Y3337X",
+  "name": "Admiral clock radio",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "clock",
+  "brand": "Admiral",
+  "model": "Y3553",
+  "name": "Admiral clock radio",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "clock",
+  "brand": "Admiral",
+  "model": "Y3554",
+  "name": "Admiral clock radio",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "clock",
+  "brand": "Admiral",
+  "model": "Y3557",
+  "name": "Admiral clock radio",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "clock",
+  "brand": "Admiral",
+  "model": "Y3559",
+  "name": "Admiral clock radio",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "home",
+  "brand": "Admiral",
+  "model": "RX600SP",
+  "source": "https://www.manualslib.com/brand/admiral/"
+ },
+ {
+  "type": "clock",
+  "brand": "Sylvania",
+  "model": "SCR2608",
+  "name": "Under Cabinet CD Clock Radio with Remote",
+  "source": "https://www.manualslib.com/brand/sylvania/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sylvania",
+  "model": "SRCD243",
+  "name": "Portable CD Radio",
+  "source": "https://www.manualslib.com/brand/sylvania/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sylvania",
+  "model": "SRCD3815",
+  "name": "Desktop AM/FM Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sylvania/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sylvania",
+  "model": "SRS36",
+  "name": "AM/FM Digital Tuning Radio with Stopwatch",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sylvania/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sylvania",
+  "model": "SRS63",
+  "name": "AM/FM Shower Radio with CD Player",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sylvania/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sylvania",
+  "model": "SCR1344",
+  "source": "https://www.manualslib.com/brand/sylvania/radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Zenith",
+  "model": "Z250",
+  "name": "Stereo/Dual Alarm CD Digital Clock Radio with Soothing Sound Therapy",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/zenith/clock-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Motorola",
+  "model": "Alpha CB PRO",
+  "name": "Alpha CB PRO",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/motorola/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2887B",
+  "name": "Superadio 7-2887B",
+  "family": "Superadio",
+  "source": "https://radiomuseum.org/r/general_el_superadio_7_2887b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "7-2870A",
+  "name": "general el 7 2870a",
+  "source": "https://radiomuseum.org/r/general_el_7_2870a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "General Electric",
+  "model": "7-2971",
+  "name": "10 Band Portable Radio 7-2971 or 7-2971A",
+  "source": "https://radiomuseum.org/r/general_el_10_band_portable_radio_7_2971_or_7_2971a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P807BP",
+  "name": "general el p807bp 807",
+  "source": "https://radiomuseum.org/r/general_el_p807bp_807.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P807GP",
+  "name": "general el p807gp 807",
+  "source": "https://radiomuseum.org/r/general_el_p807gp_807.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P807HP",
+  "name": "general el p807hp 807",
+  "source": "https://radiomuseum.org/r/general_el_p807hp_807.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-807C",
+  "name": "general el p 807c",
+  "source": "https://www.radiomuseum.org/r/general_el_p_807c.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-807G",
+  "name": "1963 GE P-807G AM Transistor Radio",
+  "year": "1963",
+  "source": "https://esrv.net/1967_ge_p807g.htm",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-805",
+  "name": "general el p805",
+  "source": "https://www.radiomuseum.org/r/general_el_p805.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-797",
+  "name": "All Transistor P-797",
+  "source": "https://www.radiomuseum.org/r/general_el_p797.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-795",
+  "name": "All Transistor P-795",
+  "source": "https://www.radiomuseum.org/r/general_el_p795.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-795E",
+  "name": "All Transistor P-795E",
+  "source": "https://www.radiomuseum.org/r/general_el_all_transistor_p_795e.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-809B",
+  "name": "general el p809b",
+  "source": "https://www.radiomuseum.org/r/general_el_p809b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-807",
+  "name": "GE P-807 5 Transistor Set",
+  "circuit": "5 transistors, class-A output, diode detector",
+  "source": "https://siliconchip.com.au/Issue/2015/November/The+General+Electric+P-807+5-Transistor+Set",
+  "year": "1960"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4800A",
+  "name": "Grad-U-Wake Alarm 7-4800A",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains",
+  "source": "https://www.radiomuseum.org/r/general_el_grad_u_wake_alarm_7_4800a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4612BKB",
+  "name": "Digital Clock Radio 7-4612BKB",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://radiomuseum.org/r/general_el_digital_clock_radio_7_4612bkb.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4813A",
+  "name": "FM/AM Clock Radio 7-4813A",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.radiomuseum.org/r/general_el_fmam_clock_radio_7_4813a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4610C",
+  "name": "AM/FM clock radio 7-4610C",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://radiomuseum.org/r/general_el_amfm_clock_radio_7_4610c.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4620D",
+  "name": "AM FM Alarm Clock Radio 7-4620D",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://radiomuseum.org/r/general_el_am_fm_alarm_clock_radio_7_4620d.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4817B",
+  "name": "general el 7 4817b",
+  "source": "https://www.radiomuseum.org/r/general_el_7_4817b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4634A",
+  "name": "FM/AM Clock Radio 7-4634A",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.radiomuseum.org/r/general_el_fmam_clock_radio_7_4634a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4624B",
+  "name": "Electronic Digital FM/AM Clock Radio 7-4624B \"Space Saver\"",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://radiomuseum.org/r/general_el_electronic_digital_fmam_clock_radio_7_4624b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4835B",
+  "name": "general el 7 4835b",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "120 VAC, 4 W",
+  "source": "https://www.radiomuseum.org/r/general_el_7_4835b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4630D",
+  "name": "AM FM Alarm Clock Radio 7-4630D",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://radiomuseum.org/r/general_el_am_fm_alarm_clock_radio_7_4630d.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4700",
+  "name": "Clock Radio Telephone",
+  "source": "https://radiomuseum.org/r/general_el_clock_radio_telephone_7_4.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "weather",
+  "brand": "General Electric",
+  "model": "7-2934A",
+  "name": "FM/AM-TV Sound-24 HR Weather 7-2934A",
+  "bands": [
+   "AM",
+   "FM",
+   "TV sound",
+   "weather"
+  ],
+  "source": "https://www.radiomuseum.org/r/general_el_fmam_tv_sound_24_hr_weat.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "weather",
+  "brand": "General Electric",
+  "model": "7-2840B",
+  "name": "Weather Mate 7-2840B",
+  "bands": [
+   "AM",
+   "FM",
+   "weather"
+  ],
+  "source": "https://radiomuseum.org/r/general_el_weather_mate_7_28407_2840.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "weather",
+  "brand": "General Electric",
+  "model": "7-2963A",
+  "name": "7 Band Instant Weather 7-2963A",
+  "year": "1976?",
+  "source": "https://www.radiomuseum.org/r/general_el_7_band_instant_weather_7_2963a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "weather",
+  "brand": "General Electric",
+  "model": "7-2945",
+  "name": "FM / AM / TV Sound Radio With Weather",
+  "source": "https://www.ebay.com/p/2101413311",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transceiver",
+  "brand": "General Electric",
+  "model": "7-2912A",
+  "name": "CB Monitor",
+  "source": "https://www.radiomuseum.org/r/general_el_7_2912a_cb_monitor.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "boombox",
+  "brand": "General Electric",
+  "model": "3-5265A",
+  "name": "GE 3 5265A \"Home n Go\"",
+  "year": "1981",
+  "speakers": "5-inch woofers with piezo tweeters",
+  "features": [
+   "line in",
+   "line out",
+   "phono"
+  ],
+  "source": "https://wikiboombox.com/GE 3-5265A",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "boombox",
+  "brand": "General Electric",
+  "model": "3-5661A",
+  "name": "Transportable AM/FM Stereo Cassette System 3-5661A",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "power": "AC or battery",
+  "features": [
+   "3 band graphic equalizer"
+  ],
+  "source": "https://www.radiomuseum.org/r/general_el_transportable_amfm_stereo_cassette_3_5661a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "boombox",
+  "brand": "General Electric",
+  "model": "3-5665A",
+  "name": "general el 3 5665a",
+  "stereo": true,
+  "source": "https://radiomuseum.org/r/general_el_3_5665a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5361A",
+  "name": "Battery Operated Cassette Recorder 3-5361A",
+  "source": "https://www.radiomuseum.org/r/general_el_battery_operated_cassette_recorder_3_5361a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5264A",
+  "name": "Radio Cassette 3-5264A",
+  "source": "https://www.radiomuseum.org/r/general_el_radio_cassette_3_5264a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5223A",
+  "name": "AM/FM Radio Cassette Recorder 3-5223A",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://radiomuseum.org/r/general_el_amfm_radio_cassette_recorder_3_5223a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5244B",
+  "name": "AM/FM Radio Cassette Recorder 3-5244B",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.radiomuseum.org/r/general_el_amfm_radio_cassette_recorder_3_5244b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5620A",
+  "name": "AM / FM Stereo Cassette Recorder 3-5620A",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.radiomuseum.org/r/general_el_am_fm_stereo_cassette_recorder_3_5620a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "boombox",
+  "brand": "General Electric",
+  "model": "3-5452A",
+  "name": "general electric model no 3 5452a boombox radio and cassette player",
+  "source": "https://retrospekt.com/products/general-electric-model-no-3-5452a-boombox-radio-and-cassette-player",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5260A",
+  "name": "GE 3-5260A Radio Cassette Boombox",
+  "source": "https://www.ebay.com/itm/GE-3-5260A-/273374122811",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "General Electric",
+  "model": "3-5470S",
+  "name": "GE AM/FM Stereo Cassette Player 3-5470S",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "source": "https://www.ebay.com/itm/276891013669",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "540",
+  "name": "Arvin 540",
+  "year": "1946",
+  "circuit": "4 tubes",
+  "bands": [
+   "AM"
+  ],
+  "features": [
+   "molded plastic case",
+   "540-1600 kc"
+  ],
+  "power": "mains",
+  "source": "https://radiomuseum.org/r/arvin_540.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "950T",
+  "name": "950T Ch RE391",
+  "year": "1956",
+  "bands": [
+   "AM"
+  ],
+  "circuit": "5-tube AC/DC superheterodyne",
+  "source": "https://radiomuseum.org/r/arvin_950t_950_t_chre_391_re_39.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "951T",
+  "name": "951T Ch RE391",
+  "year": "1956",
+  "bands": [
+   "AM"
+  ],
+  "circuit": "5 tubes",
+  "source": "https://radiomuseum.org/r/arvin_951t_chassis_re391.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "952-P",
+  "name": "952-P Ch RE389",
+  "source": "https://radiomuseum.org/r/arvin_952p952_ch_re389re_38.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "954-P",
+  "name": "954-P Ch RE389",
+  "source": "https://www.radiomuseum.org/r/arvin_954p954_ch_re389re_38.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "654-P",
+  "name": "654-P Ch RE292",
+  "source": "https://www.radiomuseum.org/r/arvin_re_292_654p.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "8565",
+  "name": "Arvin 8565",
+  "year": "1956",
+  "source": "https://radiomuseum.org/m/arvin_usa_en_7~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Arvin",
+  "model": "8573",
+  "name": "Arvin 8573",
+  "year": "1957",
+  "source": "https://radiomuseum.org/m/arvin_usa_en_7~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-1053A",
+  "name": "Airline 74BR-1053A Order 62 A 1153Y",
+  "year": "1947-1948",
+  "features": [
+   "4-tube portable"
+  ],
+  "source": "https://www.radiomuseum.org/r/montgomery_74br1053a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-1501B",
+  "name": "Airline 74BR-1501B walnut tabletop",
+  "source": "https://radiomuseum.org/r/montgomery_74br_1501b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-1502B",
+  "name": "Airline 74BR-1502B ivory",
+  "source": "https://radiomuseum.org/r/montgomery_74br_1502b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-1055A",
+  "name": "Airline 74BR-1055A",
+  "source": "https://www.radiomuseum.org/r/montgomery_74br1055a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-2001A",
+  "name": "Airline 74BR-2001A",
+  "source": "https://www.radiomuseum.org/r/montgomery_74br2001a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-2001B",
+  "name": "Airline 74BR-2001B",
+  "source": "https://radiomuseum.org/r/montgomery_airline_74br_2001b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-2702B",
+  "name": "Airline 74BR-2702B console",
+  "features": [
+   "console"
+  ],
+  "source": "https://www.radiomuseum.org/r/montgomery_74br2702b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-2708B",
+  "name": "Airline 74BR-2708B console",
+  "features": [
+   "console"
+  ],
+  "source": "https://www.radiomuseum.org/r/montgomery_74br2708b.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "74BR-2710A",
+  "name": "Airline 74BR-2710A",
+  "source": "https://www.radiomuseum.org/r/montgomery_74br2710a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "62-74",
+  "name": "Montgomery Ward/Airline 62-74",
+  "year": "1933",
+  "power": "117 V AC",
+  "source": "https://www.radiomuseum.org/r/montgomery_62_74.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "62-323",
+  "name": "Airline 62-323",
+  "bands": [
+   "AM",
+   "shortwave"
+  ],
+  "features": [
+   "540-1720 kHz",
+   "5.45-18.3 MHz shortwave",
+   "6 station pushbuttons"
+  ],
+  "source": "https://www.radiomuseum.org/r/montgomery_62_323.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Airline",
+  "model": "62-2654",
+  "name": "Airline 62-2654 Series A",
+  "power": "dry batteries",
+  "source": "https://www.radiomuseum.org/r/montgomery_62_2654.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "Philco",
+  "model": "T-7",
+  "name": "T-7 (T-7-124) Philco first transistor radio",
+  "year": "1956-1957",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/r/philco_philcos_first_transistor.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "Philco",
+  "model": "T-7X",
+  "name": "T-7X (Code 128)",
+  "circuit": "transistor",
+  "source": "https://philcoradio.com/gallery2/?p=925",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Philco",
+  "model": "T-9",
+  "name": "Trans-World Portable T-9",
+  "year": "1958",
+  "circuit": "9 transistors",
+  "power": "battery",
+  "bands": [
+   "AM",
+   "shortwave"
+  ],
+  "source": "https://radiomuseum.org/r/philco_trans_world_portable_t_9_code_unknown.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "999R",
+  "name": "Emerson 999R Ch 120433R",
+  "year": "1959",
+  "source": "https://radiomuseum.org/m/emerson_usa_en_1~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "577",
+  "name": "Emerson 577",
+  "year": "1948-1950",
+  "source": "https://radiomuseum.org/m/emerson_usa_en_1~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "584",
+  "name": "Emerson 584",
+  "year": "1950-1952",
+  "source": "https://radiomuseum.org/m/emerson_usa_en_1~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "581",
+  "name": "Emerson Model 581 Plaskon AM Vacuum Tube Radio",
+  "year": "1949",
+  "bands": [
+   "AM"
+  ],
+  "circuit": "vacuum tube",
+  "source": "https://www.1stdibs.com/buy/emerson-radio-vintage",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "AX-235",
+  "name": "Emerson AX-235 Catalin Bakelite Radio",
+  "year": "1938",
+  "circuit": "vacuum tube",
+  "source": "https://www.1stdibs.com/buy/emerson-radio-vintage",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "AU-190",
+  "name": "Emerson AU-190 Cathedral",
+  "year": "1937",
+  "circuit": "vacuum tube",
+  "source": "https://www.1stdibs.com/buy/emerson-radio-vintage",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "503",
+  "name": "Emerson 503",
+  "source": "https://radiomuseum.org/r/emerson_503.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Emerson",
+  "model": "T51",
+  "name": "Emerson T51",
+  "source": "https://radiomuseum.org/r/emerson_t51.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "clock",
+  "brand": "Motorola",
+  "model": "5C1",
+  "name": "5C1 Radio-Larm Ch=HS-228",
+  "year": "1950",
+  "circuit": "5-tube AC superheterodyne",
+  "features": [
+   "electric clock"
+  ],
+  "source": "https://radiomuseum.org/r/motorola_5c1_5_c_1_radio_larm_chhs.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5A1",
+  "name": "motorola 5a1 hs6",
+  "year": "1946",
+  "features": [
+   "portable"
+  ],
+  "source": "https://radiomuseum.org/r/motorola_5a1_hs6.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "53A",
+  "name": "motorola 53a",
+  "source": "https://www.radiomuseum.org/r/motorola_53a.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "53C",
+  "name": "motorola 53c",
+  "source": "https://www.radiomuseum.org/r/motorola_53c.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "53R6U",
+  "name": "53R6U Ch= HS-426",
+  "source": "https://www.radiomuseum.org/r/motorola_53r6u53_r_6_ch_hs_426hs4.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "53R6",
+  "name": "53R6 Ch= HS-384",
+  "source": "https://www.radiomuseum.org/r/motorola_53r653_r_ch_hs_384hs38.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "53R1",
+  "name": "53R1 Ch= HS-384",
+  "source": "https://www.radiomuseum.org/r/motorola_53r153_r_ch_hs_384hs38.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5R12A",
+  "name": "5R12A Ch= HS-280",
+  "source": "https://www.radiomuseum.org/r/motorola_5r12a_5_r_12_a_chhs_280_h.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5R12AU",
+  "name": "5R12AU Ch= HS-281",
+  "source": "https://www.radiomuseum.org/r/motorola_5r12au_5_r_12_au_chhs281.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5C21W",
+  "name": "motorola 5c21w",
+  "source": "https://www.radiomuseum.org/r/motorola_5c21w.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5C25",
+  "name": "5C25",
+  "source": "https://www.radiomuseum.org/r/motorola_5c25_gw_nw.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5T1",
+  "name": "motorola 5t1",
+  "source": "https://www.radiomuseum.org/r/motorola_5t1.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5C24CW",
+  "name": "motorola 5c24cw",
+  "source": "https://www.radiomuseum.org/r/motorola_5c24cw.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Motorola",
+  "model": "5A5",
+  "name": "motorola 5a5 hs15",
+  "source": "https://www.radiomuseum.org/r/motorola_5a5_hs15.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Silvertone",
+  "model": "6049",
+  "name": "Silvertone 6049 Ch=101.524-1",
+  "source": "https://radiomuseum.org/r/sears_roeb_6049.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Silvertone",
+  "model": "6052",
+  "name": "Silvertone Order=57K 6052 Ch=101.525",
+  "year": "1938-1939",
+  "power": "battery",
+  "source": "https://www.radiomuseum.org/r/sears_roeb_6052.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Silvertone",
+  "model": "220",
+  "name": "Silvertone 220 (222,223,224) Ch=528.173",
+  "year": "1950-1954",
+  "source": "https://radiomuseum.org/r/sears_roeb_528173_220.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Silvertone",
+  "model": "1403",
+  "name": "Silvertone 1403",
+  "source": "https://radiomuseum.org/r/sears_roeb_1403.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Silvertone",
+  "model": "1295",
+  "name": "Silvertone 1295",
+  "source": "https://radiomuseum.org/r/sears_roeb_1295.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "Silvertone",
+  "model": "4226",
+  "name": "Silvertone Medalist Twelve Transistor 4226",
+  "year": "1963",
+  "circuit": "12 transistors",
+  "source": "https://www.radiomuseum.org/m/sears-roeb_usa_en_52~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "Silvertone",
+  "model": "2001",
+  "name": "Silvertone 2001",
+  "year": "1968-1970",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/m/sears-roeb_usa_en_52~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "Silvertone",
+  "model": "2090",
+  "name": "Silvertone 2090",
+  "year": "1968-1970",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/m/sears-roeb_usa_en_52~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "Silvertone",
+  "model": "2091",
+  "name": "Silvertone 2091",
+  "year": "1968-1970",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/m/sears-roeb_usa_en_52~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "RCA",
+  "model": "TR-280",
+  "name": "All Transistor Power-Mite TR-280",
+  "year": "1958",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/r/rca_deluxe_transistor.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "RCA",
+  "model": "TR-610",
+  "name": "6 Transistor TR-610",
+  "year": "1961",
+  "circuit": "6 transistors",
+  "source": "https://radiomuseum.org/m/rca_usa_en_50~tube.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "RCA",
+  "model": "RGG-22A",
+  "name": "8 Transistor RGG-22A Ch RC-1219A",
+  "year": "1965",
+  "circuit": "8 transistors",
+  "source": "https://radiomuseum.org/m/rca_usa_en_50~tube.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "RCA",
+  "model": "RGH12A",
+  "name": "8 Transistor RGH12A",
+  "year": "1970",
+  "circuit": "8 transistors",
+  "source": "https://radiomuseum.org/m/rca_usa_en_50~tube.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "RCA",
+  "model": "RGC29W",
+  "name": "Victor Solid State RGC29W",
+  "year": "1965",
+  "circuit": "solid state",
+  "source": "https://radiomuseum.org/m/rca_usa_en_50~tube.html",
+  "evidence": "search-result title only"
+ }
+]

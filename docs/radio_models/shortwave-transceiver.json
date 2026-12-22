@@ -1,0 +1,4645 @@
+[
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "7G605",
+  "family": "Trans-ocean Clipper",
+  "year": "1942",
+  "stereo": false,
+  "power": "AC, DC or A and B batteries",
+  "circuit": "7 tubes",
+  "features": [
+   "first Trans-Oceanic"
+  ],
+  "soundNotes": "The original 1942 Trans-Oceanic tube portable, built for weather, marine and international shortwave.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "8G005Y",
+  "family": "Trans-Oceanic",
+  "year": "1946-1949",
+  "stereo": false,
+  "circuit": "8 tubes",
+  "soundNotes": "Post-war tube Trans-Oceanic designed by Robert Davol Budlong.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "H500",
+  "family": "Super Trans-Oceanic",
+  "year": "1951",
+  "stereo": false,
+  "circuit": "5 miniature tubes",
+  "soundNotes": "Five-tube Super Trans-Oceanic with a redesigned front.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "L600",
+  "family": "Trans-Oceanic 600 series (L600, R600, T600, Y600, A600, B600)",
+  "year": "1954",
+  "bands": [
+   "MW",
+   "SW"
+  ],
+  "stereo": false,
+  "power": "mains cord that coils into the set on a spring-loaded reel",
+  "circuit": "6 tubes (two 1U4, 1L6, 1L5, 3V4, 50A1)",
+  "features": [
+   "slide-rule dial"
+  ],
+  "soundNotes": "First model of the six-tube 600 series, made until 1962.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "Royal 1000",
+  "family": "Trans-Oceanic Royal 1000",
+  "year": "1957",
+  "bands": [
+   "MW",
+   "SW"
+  ],
+  "stereo": false,
+  "power": "battery only at first (8 D cells, over 500 hours)",
+  "circuit": "transistor",
+  "features": [
+   "all-metal cabinet",
+   "cylinder dial",
+   "adds 13-meter band"
+  ],
+  "soundNotes": "First transistor Trans-Oceanic.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "Royal 1000D",
+  "family": "Trans-Oceanic Royal 1000",
+  "year": "to 1962",
+  "bands": [
+   "LW",
+   "MW",
+   "SW"
+  ],
+  "stereo": false,
+  "circuit": "transistor",
+  "features": [
+   "adds longwave 150-405 kHz"
+  ],
+  "soundNotes": "Royal 1000 with longwave added.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "Royal 3000",
+  "family": "Trans-Oceanic Royal 3000",
+  "year": "1962 or 1963",
+  "bands": [
+   "MW",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "battery only at first",
+  "circuit": "transistor",
+  "features": [
+   "adds FM, drops 13-meter band"
+  ],
+  "soundNotes": "First Trans-Oceanic with FM.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "Royal 7000",
+  "family": "Royal 7000 series",
+  "year": "1968",
+  "bands": [
+   "MW",
+   "SW",
+   "FM",
+   "Weather"
+  ],
+  "stereo": false,
+  "circuit": "transistor (silicon NPN), point-to-point wiring",
+  "features": [
+   "BFO for SSB and CW",
+   "wide/narrow filter switch",
+   "13-meter band",
+   "1620-2000 kHz"
+  ],
+  "soundNotes": "Wikipedia says its sound quality was much improved.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Zenith",
+  "model": "R7000",
+  "family": "R7000 series",
+  "year": "1979",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 150 kHz-30 MHz",
+   "Air",
+   "VHF 144-175 MHz"
+  ],
+  "stereo": false,
+  "circuit": "transistor, modular circuit boards",
+  "features": [
+   "dual tuning meters",
+   "squelch"
+  ],
+  "soundNotes": "The last Trans-Oceanic.",
+  "source": "https://en.wikipedia.org/wiki/Zenith_Trans-Oceanic"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Collins",
+  "model": "R-390A",
+  "family": "R-390A/URR",
+  "year": "1955-about 1970",
+  "bands": [
+   "SW 0.5-32 MHz"
+  ],
+  "modes": [
+   "AM",
+   "CW",
+   "FSK"
+  ],
+  "stereo": false,
+  "power": "mains, 120 or 240 V",
+  "circuit": "23 tubes; double conversion above 8 MHz, triple below",
+  "features": [
+   "rack mount, 85 pounds",
+   "military receiver also built by Motorola, EAC, Stewart-Warner and others"
+  ],
+  "soundNotes": "Heavy military tube receiver built to replace the R-390.",
+  "source": "https://en.wikipedia.org/wiki/R-390A",
+  "speakers": "no internal speaker; external speaker such as LS-166/U, or 600 ohm headset",
+  "moreSources": [
+   "https://www.rigpix.com/collins/r390a.htm"
+  ]
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "R-4C",
+  "family": "R-4",
+  "year": "1973-1979",
+  "bands": [
+   "Ham 80-10 m",
+   "SW 1.5-30 MHz with extra crystals"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM 8 kHz",
+   "SSB 2.4 kHz",
+   "optional AM 6 and 4 kHz",
+   "optional CW 1.5 kHz, 500 Hz, 250 Hz"
+  ],
+  "stereo": false,
+  "speakers": "no internal speaker; external 3.2 ohm speaker (MS-4)",
+  "audioWatts": "2 W at 5% distortion",
+  "power": "mains, 120 or 240 VAC",
+  "circuit": "double conversion, 50 kHz second IF",
+  "features": [
+   "passband tuning",
+   "optional 4-NB noise blanker"
+  ],
+  "soundNotes": "Ham-band receiver that always used an external speaker.",
+  "source": "https://rigpix.com/drake/r4c.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "S-38",
+  "family": "S-38",
+  "year": "1946-1947",
+  "bands": [
+   "MW",
+   "SW 0.54-32 MHz"
+  ],
+  "stereo": false,
+  "circuit": "tubes",
+  "soundNotes": "Beginner receiver that introduced many people to shortwave listening.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters",
+  "modes": [
+   "AM",
+   "CW"
+  ],
+  "power": "AC or DC mains",
+  "moreSources": [
+   "https://www.rigpix.com/hallicrafters/s38.htm"
+  ]
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "S-38A",
+  "family": "S-38",
+  "year": "1948",
+  "bands": [
+   "MW",
+   "SW"
+  ],
+  "stereo": false,
+  "circuit": "tubes; regenerative IF doubles as the BFO",
+  "soundNotes": "Cost-reduced S-38 with no separate BFO tube.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-28",
+  "family": "Super Skyrider",
+  "year": "early 1940s",
+  "stereo": false,
+  "circuit": "tubes",
+  "soundNotes": "Its audio was reportedly better than many expensive home radios.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters",
+  "bands": [
+   "MW",
+   "SW 0.55-43 MHz"
+  ],
+  "modes": [
+   "AM",
+   "CW"
+  ],
+  "power": "mains",
+  "features": [
+   "34 kg tabletop receiver"
+  ],
+  "moreSources": [
+   "https://www.rigpix.com/hallicrafters/sx28.htm"
+  ]
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-42",
+  "family": "SX-42",
+  "year": "1948",
+  "bands": [
+   "MW",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "circuit": "tubes",
+  "soundNotes": "Large receiver that also covered the FM band.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-62",
+  "family": "SX-42",
+  "year": "1949",
+  "bands": [
+   "MW",
+   "SW",
+   "FM"
+  ],
+  "stereo": false,
+  "circuit": "tubes",
+  "soundNotes": "Updated SX-42 with improved circuits.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "S-85",
+  "family": "S-85",
+  "year": "1954-1955",
+  "bands": [
+   "SW 560 kHz-30 MHz"
+  ],
+  "stereo": false,
+  "circuit": "tubes, single conversion",
+  "features": [
+   "adjustable BFO",
+   "RF and audio gain"
+  ],
+  "soundNotes": "General-coverage set sold through Sears.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-96",
+  "family": "SX-96",
+  "year": "1954-1955",
+  "stereo": false,
+  "circuit": "tubes, double conversion",
+  "features": [
+   "crystal filter",
+   "S-meter",
+   "adjustable BFO"
+  ],
+  "soundNotes": "Double-conversion receiver with a crystal filter.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-101",
+  "family": "SX-101",
+  "year": "1956",
+  "bands": [
+   "Ham bands only"
+  ],
+  "stereo": false,
+  "soundNotes": "Ham-band-only receiver.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-117",
+  "family": "SX-117",
+  "year": "1965",
+  "bands": [
+   "Ham 80-10 m",
+   "WWV 10 MHz"
+  ],
+  "stereo": false,
+  "circuit": "triple conversion",
+  "soundNotes": "Triple-conversion ham receiver.",
+  "source": "https://en.wikipedia.org/wiki/Hallicrafters"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "Comet Pro",
+  "family": "Comet Pro",
+  "year": "1931",
+  "stereo": false,
+  "circuit": "tubes, superheterodyne",
+  "soundNotes": "Called the first commercial shortwave superheterodyne.",
+  "source": "https://en.wikipedia.org/wiki/Hammarlund"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "SP-600",
+  "family": "Super Pro",
+  "year": "1947",
+  "bands": [
+   "SW 540 kHz-54 MHz"
+  ],
+  "stereo": false,
+  "circuit": "tubes",
+  "features": [
+   "calibrated mechanical bandspread"
+  ],
+  "soundNotes": "Professional receiver that outperformed the earlier Super Pro.",
+  "source": "https://en.wikipedia.org/wiki/Hammarlund"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "SW-3",
+  "family": "SW-3",
+  "year": "early 1930s",
+  "stereo": false,
+  "circuit": "tubes, regenerative",
+  "soundNotes": "Regenerative receiver popular with early hams.",
+  "source": "https://en.wikipedia.org/wiki/National_Radio_Company"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "HRO",
+  "family": "HRO",
+  "year": "1935",
+  "stereo": false,
+  "circuit": "tubes, two RF stages",
+  "features": [
+   "crystal filter",
+   "micrometer-style dial"
+  ],
+  "soundNotes": "National's top receiver for over 20 years.",
+  "source": "https://en.wikipedia.org/wiki/National_Radio_Company"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "NC-173",
+  "family": "NC-173",
+  "year": "1947",
+  "stereo": false,
+  "circuit": "tubes",
+  "soundNotes": "Receiver carried on the Kon-Tiki expedition.",
+  "source": "https://en.wikipedia.org/wiki/National_Radio_Company"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "NC-300",
+  "family": "NC-300",
+  "year": "late 1950s",
+  "stereo": false,
+  "features": [
+   "30-35 MHz converter input"
+  ],
+  "soundNotes": "Ham receiver designed from QST readers' wishes.",
+  "source": "https://en.wikipedia.org/wiki/National_Radio_Company"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "NC-303",
+  "family": "NC-300",
+  "year": "late 1950s",
+  "stereo": false,
+  "soundNotes": "Successor to the NC-300.",
+  "source": "https://en.wikipedia.org/wiki/National_Radio_Company"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "HRO-500",
+  "family": "HRO",
+  "year": "1965",
+  "stereo": false,
+  "circuit": "solid state",
+  "features": [
+   "direct frequency readout"
+  ],
+  "soundNotes": "Solid-state HRO called possibly the best amateur receiver ever.",
+  "source": "https://en.wikipedia.org/wiki/National_Radio_Company"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-2001D",
+  "family": "ICF-2001D / ICF-2010",
+  "year": "1984-2003",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 76-108 MHz",
+   "Air 116-136 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM-Sync",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "380 mW at 10% distortion",
+  "power": "battery (3 D cells plus 2 AA) or 4.5 V adapter",
+  "circuit": "double conversion on AM/SSB/CW; single conversion on FM",
+  "features": [
+   "synchronous AM detector",
+   "attenuator",
+   "32 memories"
+  ],
+  "soundNotes": "Digital portable with sync AM; the international version of the ICF-2010.",
+  "source": "https://www.rigpix.com/sony/sony_icf2001d.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW7600GR",
+  "family": "ICF-7600",
+  "year": "2001-2018",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 76-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM-Sync",
+   "SSB",
+   "CW",
+   "FM stereo with headphones"
+  ],
+  "stereo": false,
+  "audioWatts": "380 mW at 10% distortion",
+  "power": "4 AA batteries or 6 V adapter",
+  "circuit": "double conversion on AM/SSB; single conversion on FM",
+  "features": [
+   "synchronous AM detector",
+   "line out",
+   "100 memories"
+  ],
+  "soundNotes": "Compact portable with sync AM; FM stereo only on headphones.",
+  "source": "https://www.rigpix.com/sony/sony_icfsw7600gr.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW77",
+  "family": "ICF-SW77",
+  "year": "1991",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "400 mW at 10% distortion",
+  "power": "4 AA batteries or 6 V adapter",
+  "circuit": "double conversion (55.845 MHz and 455 kHz IF) on AM/SSB",
+  "features": [
+   "world clock",
+   "125 memories"
+  ],
+  "soundNotes": "1990s portable with SSB and 125 memories.",
+  "source": "https://www.rigpix.com/sony/sony_sw77.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-7600D",
+  "family": "ICF-7600",
+  "year": "1983-1987",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.153-30 MHz",
+   "FM"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "4 AA batteries or 6 V adapter",
+  "features": [
+   "10 memories"
+  ],
+  "soundNotes": "Compact portable with SSB.",
+  "source": "https://www.rigpix.com/sony/sony_icf7600d.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Satellit 700",
+  "family": "Satellit",
+  "year": "1991-1996",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.14-30 MHz",
+   "FM 88-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM narrow",
+   "AM-sync",
+   "SSB",
+   "FM stereo"
+  ],
+  "bandwidths": [
+   "AM 6.8 kHz",
+   "AM narrow and SSB 3.8 kHz",
+   "FM 230 kHz"
+  ],
+  "stereo": true,
+  "audioWatts": "2 x 1.5 W",
+  "power": "4 D cells, 12 V DC or mains",
+  "circuit": "single conversion (450 kHz IF) on AM; double conversion on SSB",
+  "features": [
+   "synchronous AM detector",
+   "RDS",
+   "512 memories"
+  ],
+  "soundNotes": "Large portable with 2 x 1.5 W audio and sync AM.",
+  "source": "https://www.rigpix.com/grundig/satellit700.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Satellit 800",
+  "family": "Satellit",
+  "year": "2000-2004",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz",
+   "FM 87-108 MHz",
+   "Air 118-137 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM-sync",
+   "SSB",
+   "FM stereo"
+  ],
+  "bandwidths": [
+   "6 kHz",
+   "4 kHz",
+   "2.3 kHz"
+  ],
+  "power": "6 D cells (9 V) or mains",
+  "features": [
+   "synchronous AM detector",
+   "ANL noise limiter"
+  ],
+  "soundNotes": "Big tabletop-size portable with three selectable bandwidths.",
+  "source": "https://www.rigpix.com/grundig/satellit800.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Satellit 2000",
+  "family": "Satellit",
+  "year": "1973-1975",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 1.6-30 MHz",
+   "FM 87-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "optional BFO for SSB and CW"
+  ],
+  "stereo": false,
+  "circuit": "analog tuning",
+  "soundNotes": "Large West German analog portable, 6.3 kg.",
+  "source": "https://www.rigpix.com/grundig/satellit2000.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Tecsun",
+  "model": "PL-660",
+  "family": "PL",
+  "year": "2010",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz",
+   "FM 87-108 MHz",
+   "Air 118-137 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM stereo on headphones"
+  ],
+  "stereo": false,
+  "audioWatts": "450 mW",
+  "power": "4 AA batteries or 6 V adapter",
+  "circuit": "double conversion (55.845 MHz and 455 kHz IF)",
+  "features": [
+   "DX/Normal/Local switch",
+   "2000 memories"
+  ],
+  "soundNotes": "Compact portable with SSB, airband and a DX/Local switch.",
+  "source": "https://www.rigpix.com/tecsun/pl660.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Tecsun",
+  "model": "PL-880",
+  "family": "PL",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz",
+   "FM 64-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "two 18650 Li-ion cells or 5 V USB",
+  "circuit": "DSP",
+  "features": [
+   "Local/DX switch",
+   "3050 memories"
+  ],
+  "soundNotes": "Rechargeable DSP portable with SSB.",
+  "source": "https://www.rigpix.com/tecsun/pl880.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Tecsun",
+  "model": "S-8800",
+  "family": "S",
+  "year": "2017",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz",
+   "FM"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "bandwidths": [
+   "AM 2.3, 3.0, 4.0, 6.0 kHz",
+   "SSB 0.5, 1.2, 2.3, 3.0, 4.0 kHz"
+  ],
+  "stereo": false,
+  "audioWatts": "900 mW at 10% distortion",
+  "power": "two 18650 batteries with USB charging",
+  "circuit": "triple conversion with DSP last IF (45 kHz)",
+  "features": [
+   "DSP",
+   "remote control",
+   "DX/Local switch"
+  ],
+  "soundNotes": "Large DSP desktop-portable with many selectable bandwidths.",
+  "source": "https://www.rigpix.com/tecsun/s8800.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sangean",
+  "model": "ATS-909",
+  "family": "ATS-909",
+  "year": "1996",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.153-30 MHz",
+   "FM 87.5-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM stereo on headphones"
+  ],
+  "stereo": false,
+  "power": "4 AA batteries or 6 V adapter",
+  "features": [
+   "RDS",
+   "306 memories with names"
+  ],
+  "soundNotes": "1990s portable with SSB, RDS and named memories.",
+  "source": "https://www.rigpix.com/sangean/sangean_ats909.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sangean",
+  "model": "ATS-803A",
+  "family": "ATS-803",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 87.5-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM stereo on headphones"
+  ],
+  "stereo": false,
+  "power": "6 D cells (9 V)",
+  "features": [
+   "wide/narrow selectivity",
+   "RF gain",
+   "15 memories"
+  ],
+  "soundNotes": "Portable with a wide/narrow filter switch and RF gain.",
+  "source": "https://www.rigpix.com/sangean/sangean_ats803a.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Eton",
+  "model": "E1",
+  "family": "E1",
+  "year": "to 2010",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz",
+   "FM 87-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM-sync",
+   "SSB",
+   "FM stereo"
+  ],
+  "bandwidths": [
+   "7 kHz",
+   "4 kHz",
+   "2.3 kHz"
+  ],
+  "stereo": false,
+  "audioWatts": "1.25 W on battery, 3 W on external 9 V",
+  "speakers": "3.5 mm jack for 4-8 ohm external speaker",
+  "power": "4 D cells or 7-14 V DC",
+  "circuit": "double conversion on AM/SSB (45 MHz and 455 kHz IF)",
+  "features": [
+   "synchronous AM detector",
+   "passband tuning",
+   "three bandwidths"
+  ],
+  "soundNotes": "Portable with sync AM, passband tuning and three filters.",
+  "source": "https://www.rigpix.com/eton/e1.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-2200",
+  "family": "RF-2200 / DR22",
+  "year": "mid-1970s",
+  "bands": [
+   "MW",
+   "SW 3.9-28 MHz",
+   "FM 88-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "1 x 4 in front-mounted speaker",
+  "power": "4 D cells or 120 V mains",
+  "circuit": "analog; double conversion on AM/SSB/CW",
+  "features": [
+   "BFO for SSB",
+   "125/500 kHz crystal calibrator",
+   "rotating ferrite bar antenna"
+  ],
+  "soundNotes": "Analog portable with a big four-inch front speaker; the European version was the DR22.",
+  "source": "https://www.rigpix.com/nationalpanasonic/rf2200.htm",
+  "moreSources": [
+   "https://swling.com/blog/2020/02/a-look-back-memories-of-the-panasonic-rf-2200-and-its-sibling-the-national-panasonic-dr22"
+  ]
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-160",
+  "family": "DX-150/DX-160",
+  "year": "1975-1980",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "4 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "no internal speaker; external 8 ohm speaker jack",
+  "audioWatts": "700 mW at 10% distortion",
+  "power": "mains or 12 V DC; optional D-cell pack",
+  "circuit": "single conversion, 455 kHz IF",
+  "features": [
+   "bandspread for ham bands and CB"
+  ],
+  "soundNotes": "Tabletop receiver with ham and CB bandspread; listened to through an external speaker.",
+  "source": "https://rigpix.com/rs-realistic/realistic_dx160.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-300",
+  "family": "DX-300",
+  "year": "1978-1979",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 10 kHz-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "circuit": "Wadley loop, analog tuning with LED frequency display",
+  "features": [
+   "no effective noise blanker"
+  ],
+  "soundNotes": "Reviewers often called its audio harsh, and it drifts until warmed up.",
+  "source": "https://en.wikipedia.org/wiki/Realistic_DX-300"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-302",
+  "family": "DX-300",
+  "year": "1980",
+  "stereo": false,
+  "circuit": "Wadley loop",
+  "soundNotes": "Successor to the DX-300 with better selectivity and build.",
+  "source": "https://en.wikipedia.org/wiki/Realistic_DX-300"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Collins",
+  "model": "51J-4",
+  "family": "51J",
+  "year": "1954-1963",
+  "bands": [
+   "SW 0.54-30.5 MHz"
+  ],
+  "modes": [
+   "AM",
+   "CW",
+   "MCW"
+  ],
+  "bandwidths": [
+   "mechanical filters 800 Hz, 1.4 kHz, 3.1 kHz, 6 kHz",
+   "overall 100 Hz to 6.3 kHz"
+  ],
+  "stereo": false,
+  "speakers": "external only (270G-3 desk speaker)",
+  "audioWatts": "1.5 W at 15% distortion",
+  "power": "mains 115/230 VAC",
+  "circuit": "single, double or triple conversion depending on band, 500 kHz final IF",
+  "features": [
+   "mechanical filters",
+   "noise limiter",
+   "100 kHz calibrator"
+  ],
+  "soundNotes": "Commercial receiver with Collins mechanical filters and an external speaker.",
+  "source": "https://www.rigpix.com/collins/51j4.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Collins",
+  "model": "75A-4",
+  "family": "75A",
+  "year": "1955",
+  "bands": [
+   "Ham 160-10 m"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "mains",
+  "soundNotes": "Heavy 1950s ham-band receiver (16 kg).",
+  "source": "https://www.rigpix.com/collins/75a4.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "R-8B",
+  "family": "R-8",
+  "year": "1997-2005",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "Synchro-AM",
+   "FM",
+   "SSB",
+   "CW",
+   "RTTY"
+  ],
+  "bandwidths": [
+   "6 kHz",
+   "4 kHz",
+   "2.3 kHz",
+   "1.8 kHz",
+   "500 Hz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "1/4 in jack for 4-8 ohm external speaker; optional external 2.5 W speaker",
+  "audioWatts": "2.5 W at 5% distortion",
+  "power": "mains or 11-16 V DC",
+  "circuit": "double conversion (45 MHz and 50 kHz IF)",
+  "features": [
+   "synchronous AM detector",
+   "notch filter",
+   "five bandwidths"
+  ],
+  "soundNotes": "Tabletop receiver with sync AM, notch and five bandwidths.",
+  "source": "https://www.rigpix.com/drake/r8b.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "SPR-4",
+  "family": "SPR-4",
+  "year": "1970",
+  "bands": [
+   "SW 0.15-30 MHz in 500 kHz crystal ranges"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM 4.8 kHz",
+   "SSB 2.4 kHz",
+   "CW 400 Hz"
+  ],
+  "stereo": false,
+  "audioWatts": "3 W, 4 ohm",
+  "power": "mains 120/240 VAC or 12 V DC",
+  "circuit": "double conversion (5.645 MHz and 50 kHz IF)",
+  "features": [
+   "optional 5-NB noise blanker"
+  ],
+  "soundNotes": "General-coverage receiver with three built-in filters.",
+  "source": "https://www.rigpix.com/drake/spr4.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "2-B",
+  "family": "2-B",
+  "year": "1961-1964",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "mains",
+  "soundNotes": "Early-1960s Drake ham-band receiver.",
+  "source": "https://www.rigpix.com/drake/2b.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "JRC",
+  "model": "NRD-525",
+  "family": "NRD-525",
+  "year": "1986-1992",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.09-34 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "RTTY",
+   "FAX"
+  ],
+  "bandwidths": [
+   "AUX 12 kHz",
+   "Wide 4 kHz",
+   "Intermediate 2 kHz",
+   "Narrow 1 kHz (option)"
+  ],
+  "stereo": false,
+  "speakers": "external speaker (ST-3) via RCA jack",
+  "audioWatts": "500 mW at 10% distortion",
+  "power": "mains or 12-16 V DC",
+  "circuit": "double conversion (70.455 MHz and 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "notch filter",
+   "passband shift"
+  ],
+  "soundNotes": "Japanese tabletop receiver with notch, noise blanker and passband shift.",
+  "source": "https://www.rigpix.com/jrc/jrc_nrd525.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "JRC",
+  "model": "NRD-545",
+  "family": "NRD-545",
+  "year": "1998",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "RTTY"
+  ],
+  "bandwidths": [
+   "Wide 4.5 kHz",
+   "Intermediate 2.4 kHz",
+   "Narrow 1 kHz",
+   "variable DSP bandwidth"
+  ],
+  "stereo": false,
+  "speakers": "external speaker via RCA jack",
+  "audioWatts": "1 W at 10% distortion",
+  "power": "mains or 12-16 V DC",
+  "circuit": "triple conversion with DSP at the last IF (20.22 kHz)",
+  "features": [
+   "DSP",
+   "noise blanker",
+   "notch filter",
+   "passband shift"
+  ],
+  "soundNotes": "DSP tabletop receiver with variable bandwidths.",
+  "source": "https://www.rigpix.com/jrc/jrc_nrd545.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Collins",
+  "model": "KWM-2",
+  "family": "KWM-2",
+  "year": "1959",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "2.1 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "external speaker (312B-3 or 312B-4 station control)",
+  "audioWatts": "1 W, 4 ohm",
+  "power": "external AC supply (516F-2) or mobile supply",
+  "circuit": "double conversion (455 kHz second IF)",
+  "features": [
+   "optional 136B-2 noise blanker",
+   "about 100 W transmit",
+   "VOX"
+  ],
+  "soundNotes": "Collins SSB transceiver heard through an external speaker.",
+  "source": "https://www.rigpix.com/collins/kwm2.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Drake",
+  "model": "TR-7",
+  "family": "TR-7",
+  "year": "1977",
+  "bands": [
+   "Ham 160-10 m",
+   "receive 1.5-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "RTTY"
+  ],
+  "stereo": false,
+  "power": "13.8 V DC",
+  "features": [
+   "about 120 W transmit"
+  ],
+  "soundNotes": "Drake's HF transceiver with general-coverage receive.",
+  "source": "https://www.rigpix.com/drake/tr7.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kenwood",
+  "model": "R-1000",
+  "family": "R-1000",
+  "year": "1979-1985",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.2-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM wide 12 kHz",
+   "AM narrow 6 kHz",
+   "SSB/CW 2.7 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for external speaker (SP-100)",
+  "audioWatts": "1.5 W at 10% distortion, 8 ohm",
+  "power": "mains; 13.8 V DC option",
+  "circuit": "double conversion (48.055 MHz and 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "3-step attenuator"
+  ],
+  "soundNotes": "Tabletop receiver with a 12 kHz wide AM filter and noise blanker.",
+  "source": "https://www.rigpix.com/kenwood/r1000.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kenwood",
+  "model": "R-2000",
+  "family": "R-2000",
+  "year": "1982-1992",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "VHF 118-174 MHz option"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM wide 6 kHz",
+   "AM narrow 2.7 kHz",
+   "SSB/CW 2.7 kHz",
+   "FM 15 kHz",
+   "CW 500 Hz option"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for external speaker",
+  "audioWatts": "1.5 W at 10% distortion, 8 ohm",
+  "power": "mains; 13.8 V DC option",
+  "circuit": "triple conversion (45.9 MHz, 9.9 MHz, 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "slow/fast AGC",
+   "tone control",
+   "attenuator"
+  ],
+  "soundNotes": "Tabletop receiver with a tone control and slow/fast AGC.",
+  "source": "https://www.rigpix.com/kenwood/r2000.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kenwood",
+  "model": "R-5000",
+  "family": "R-5000",
+  "year": "1986-1996",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz",
+   "VHF 108-174 MHz option"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "FSK"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.4 kHz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8-16 ohm external speaker",
+  "audioWatts": "1.5 W at 10% distortion, 8 ohm",
+  "power": "mains; 13.8 V DC option",
+  "circuit": "double conversion (58.1125 MHz and 8.83 MHz IF)",
+  "features": [
+   "noise blanker",
+   "IF shift",
+   "attenuator"
+  ],
+  "soundNotes": "Tabletop receiver with IF shift and a noise blanker.",
+  "source": "https://www.rigpix.com/kenwood/r5000.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Icom",
+  "model": "IC-R71A",
+  "family": "IC-R71",
+  "year": "1984-1990",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "RTTY",
+   "FM option"
+  ],
+  "bandwidths": [
+   "AM 2.7-6 kHz",
+   "SSB 0.5-2.3 kHz",
+   "CW 500 Hz option",
+   "FM 15 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-8 ohm external speaker",
+  "audioWatts": "3 W, 8 ohm",
+  "power": "mains; 12-14 V DC option",
+  "circuit": "quadruple conversion on AM/SSB/CW",
+  "features": [
+   "passband tuning (early units)",
+   "notch filter",
+   "noise blanker",
+   "tone control",
+   "continuous bandwidth control"
+  ],
+  "soundNotes": "1980s tabletop receiver with notch filter and passband tuning.",
+  "source": "https://www.rigpix.com/icom/icr71a.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Icom",
+  "model": "IC-R75",
+  "family": "IC-R75",
+  "year": "1999",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.03-60 MHz"
+  ],
+  "modes": [
+   "AM",
+   "Synchro-AM",
+   "FM",
+   "SSB",
+   "CW",
+   "RTTY"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.1 kHz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "2 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "triple conversion; DSP standard on later units, optional on early",
+  "features": [
+   "synchronous AM (dropped on later units)",
+   "DSP"
+  ],
+  "soundNotes": "Tabletop receiver with optional DSP; early units had sync AM.",
+  "source": "https://www.rigpix.com/icom/icr75.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Icom",
+  "model": "IC-R8600",
+  "family": "IC-R8600",
+  "year": "2017",
+  "bands": [
+   "SW 0.01-30 MHz",
+   "VHF/UHF to 3000 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "WFM",
+   "SSB",
+   "CW",
+   "FSK",
+   "P25",
+   "D-Star",
+   "NXDN",
+   "dPMR"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.4 kHz",
+   "CW 500 Hz",
+   "FM 15 kHz",
+   "WFM 180 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker (SP-23 or SP-39AD)",
+  "audioWatts": "2 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "SDR, direct sampling below 30 MHz",
+  "features": [
+   "spectrum scope and waterfall",
+   "digital voice decoding"
+  ],
+  "soundNotes": "Modern SDR wideband receiver that also decodes digital voice.",
+  "source": "https://www.rigpix.com/icom/icr8600.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Yaesu",
+  "model": "FRG-7",
+  "family": "FRG-7",
+  "year": "1976-1980",
+  "bands": [
+   "MW",
+   "SW 0.5-29.9 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "6 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for external speaker",
+  "audioWatts": "2 W, 4 ohm",
+  "power": "mains, 13.5 V DC, or optional 8 D cells",
+  "circuit": "triple conversion",
+  "features": [
+   "ANL noise limiter",
+   "DX/Local switch",
+   "tone switch"
+  ],
+  "soundNotes": "1970s receiver with a single 6 kHz filter and a tone switch.",
+  "source": "https://www.rigpix.com/yaesu/frg7.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Yaesu",
+  "model": "FRG-7700",
+  "family": "FRG-7700",
+  "year": "1981-1984",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM wide 12 kHz",
+   "AM medium 6 kHz",
+   "AM narrow 2.7 kHz",
+   "SSB 2.7 kHz",
+   "FM 15 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-16 ohm external speaker",
+  "audioWatts": "1.5 W at 10% distortion, 8 ohm",
+  "power": "mains; 12 V DC option",
+  "circuit": "double conversion (48.055 MHz and 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "tone control",
+   "20 dB attenuator"
+  ],
+  "soundNotes": "Three AM bandwidths from very wide to narrow, plus a tone control.",
+  "source": "https://www.rigpix.com/yaesu/frg7700.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Yaesu",
+  "model": "FRG-100",
+  "family": "FRG-100",
+  "year": "1992-2000",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.05-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM option"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "AM narrow 4 kHz",
+   "SSB 2.4 kHz",
+   "CW 500 Hz option"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-8 ohm external speaker",
+  "audioWatts": "1.5 W at 10% distortion, 4 ohm",
+  "power": "11-14 V DC",
+  "circuit": "double conversion (47.21 MHz and 455 kHz IF)",
+  "features": [
+   "attenuator"
+  ],
+  "soundNotes": "Compact 1990s tabletop receiver.",
+  "source": "https://www.rigpix.com/yaesu/frg100.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "AOR",
+  "model": "AR-7030",
+  "family": "AR-7030",
+  "year": "1995",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0-32 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM-Sync",
+   "FM",
+   "SSB",
+   "CW",
+   "Data"
+  ],
+  "bandwidths": [
+   "AM 5.5 kHz",
+   "7 kHz selectable",
+   "SSB 2.3 kHz",
+   "FM 10 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "2.2 W, 8 ohm",
+  "power": "12-15 V DC",
+  "circuit": "double conversion (45 MHz and 455 kHz IF)",
+  "features": [
+   "synchronous AM detector",
+   "passband tuning",
+   "infrared remote"
+  ],
+  "soundNotes": "British-built tabletop receiver with sync AM and passband tuning.",
+  "source": "https://www.rigpix.com/aor/aor_ar7030.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Kenwood",
+  "model": "TS-520S",
+  "family": "TS-520",
+  "year": "1977",
+  "bands": [
+   "Ham 160-10 m",
+   "WWV 15 MHz receive"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "SSB 2.4 kHz",
+   "CW 500 Hz option"
+  ],
+  "stereo": false,
+  "speakers": "external speaker (SP-520, 8 ohm)",
+  "audioWatts": "1 W at 10% distortion, 8 ohm",
+  "power": "built-in mains supply or 13.8 V DC",
+  "circuit": "tube hybrid (12BY7A driver, two S2001A finals); double conversion",
+  "features": [
+   "noise blanker",
+   "VOX",
+   "about 100 W transmit"
+  ],
+  "soundNotes": "Hybrid tube-and-transistor 1970s ham transceiver.",
+  "source": "https://www.rigpix.com/kenwood/ts520s.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Kenwood",
+  "model": "TS-830S",
+  "family": "TS-830",
+  "year": "1980-1988",
+  "bands": [
+   "Ham 160-10 m plus WARC"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "SSB/CW 2.4 kHz",
+   "variable bandwidth tuning"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8-16 ohm external speaker",
+  "audioWatts": "1.5 W, 8 ohm",
+  "power": "mains",
+  "circuit": "tube hybrid (12BY7A driver, two 6146B finals); double conversion (8.83 MHz and 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "IF shift",
+   "variable bandwidth tuning (VBT)",
+   "tone control"
+  ],
+  "soundNotes": "Hybrid tube transceiver with IF shift, VBT and a tone control.",
+  "source": "https://www.rigpix.com/kenwood/ts830s.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Kenwood",
+  "model": "TS-940S",
+  "family": "TS-940",
+  "year": "1985",
+  "bands": [
+   "Ham 160-10 m plus WARC",
+   "receive 0.15-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "FSK"
+  ],
+  "bandwidths": [
+   "AM wide 6 kHz",
+   "AM narrow 2.4 kHz",
+   "SSB 2.4 kHz",
+   "FM 12 kHz",
+   "CW 500/250 Hz options"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "1.5 W at 10% distortion, 8 ohm",
+  "power": "mains, built in",
+  "circuit": "quadruple conversion on AM/SSB/CW",
+  "features": [
+   "dual noise blankers",
+   "notch filter",
+   "attenuator",
+   "about 100 W transmit"
+  ],
+  "soundNotes": "Heavy 1980s HF transceiver (18.5 kg) with dual noise blankers and notch.",
+  "source": "https://www.rigpix.com/kenwood/ts940s.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Kenwood",
+  "model": "TS-590S",
+  "family": "TS-590",
+  "year": "2010",
+  "bands": [
+   "Ham 160-6 m",
+   "receive 0.03-60 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "FSK"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.2 kHz",
+   "CW 500 Hz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "1.5 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "superheterodyne with 32-bit DSP (24 kHz last IF)",
+  "features": [
+   "32-bit DSP",
+   "USB audio",
+   "built-in antenna tuner"
+  ],
+  "soundNotes": "Modern DSP HF transceiver.",
+  "source": "https://www.rigpix.com/kenwood/ts590s.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Yaesu",
+  "model": "FT-101E",
+  "family": "FT-101",
+  "year": "1975",
+  "bands": [
+   "Ham 160-10 m",
+   "WWV/JJY receive"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM/SSB/CW 2.4 kHz",
+   "CW 600 Hz option"
+  ],
+  "stereo": false,
+  "speakers": "external 4 ohm speaker jack",
+  "audioWatts": "3 W",
+  "power": "mains or 11-14 V DC",
+  "circuit": "tube hybrid (12BY7A driver, two 6JS6C finals); double conversion",
+  "features": [
+   "noise blanker",
+   "VOX",
+   "crystal calibrator",
+   "about 100 W transmit"
+  ],
+  "soundNotes": "Hybrid tube transceiver; RigPix lists 2.4 kHz selectivity for AM, SSB and CW alike.",
+  "source": "https://www.rigpix.com/yaesu/ft101e.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Yaesu",
+  "model": "FT-817",
+  "family": "FT-817",
+  "year": "2000-2003",
+  "bands": [
+   "Ham 160 m-70 cm",
+   "receive 0.1-56, 76-154, 420-470 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "WFM receive",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.2 kHz",
+   "FM 15 kHz",
+   "FM narrow 9 kHz",
+   "optional Collins 2.3 kHz SSB and 500 Hz CW filters"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-16 ohm external speaker",
+  "audioWatts": "1 W, 8 ohm",
+  "power": "8 AA cells or 8-16 V DC",
+  "circuit": "double conversion (68.33 MHz and 455 kHz IF)",
+  "features": [
+   "5 W transmit",
+   "portable all-band"
+  ],
+  "soundNotes": "Tiny battery-powered all-band QRP transceiver.",
+  "source": "https://www.rigpix.com/yaesu/ft817.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Yaesu",
+  "model": "FT-991A",
+  "family": "FT-991",
+  "year": "2016",
+  "bands": [
+   "Ham 160 m-70 cm",
+   "receive 0.03-56, 118-164, 420-470 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "SSB",
+   "CW",
+   "RTTY",
+   "PSK",
+   "C4FM digital voice"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.4 kHz",
+   "CW 500 Hz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-16 ohm external speaker",
+  "audioWatts": "2.5 W at 10% distortion, 4 ohm",
+  "power": "13.8 V DC",
+  "circuit": "superheterodyne with 32-bit IF DSP",
+  "features": [
+   "IF DSP",
+   "spectrum scope",
+   "built-in antenna tuner"
+  ],
+  "soundNotes": "Modern all-band, all-mode DSP transceiver including C4FM digital voice.",
+  "source": "https://www.rigpix.com/yaesu/ft991a.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Icom",
+  "model": "IC-735",
+  "family": "IC-735",
+  "year": "1985",
+  "bands": [
+   "Ham 160-10 m plus WARC",
+   "receive 0.1-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB/CW 2.3 kHz",
+   "FM 15 kHz",
+   "CW 500/250 Hz options"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "3 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "triple conversion (70.45 MHz, 9.01 MHz, 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "passband tuning",
+   "about 100 W transmit"
+  ],
+  "soundNotes": "Compact 1980s HF transceiver with passband tuning.",
+  "source": "https://www.rigpix.com/icom/ic735.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Icom",
+  "model": "IC-706MKIIG",
+  "family": "IC-706",
+  "year": "1999-2009",
+  "bands": [
+   "Ham 160 m-70 cm",
+   "receive 0.03-200, 400-470 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "WFM receive",
+   "SSB",
+   "CW",
+   "RTTY"
+  ],
+  "bandwidths": [
+   "AM 8 kHz",
+   "SSB/CW 3 kHz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "2 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "double conversion (triple on FM); optional DSP unit",
+  "features": [
+   "noise blanker",
+   "IF shift",
+   "detachable front panel",
+   "100 W HF transmit"
+  ],
+  "soundNotes": "Small mobile all-band transceiver with a detachable front panel.",
+  "source": "https://www.rigpix.com/icom/ic706mkiig.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Icom",
+  "model": "IC-7300",
+  "family": "IC-7300",
+  "year": "2016-2025",
+  "bands": [
+   "Ham 160-6 m",
+   "receive 0.03-74.8 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "RTTY"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.4 kHz",
+   "CW 500 Hz",
+   "FM 15 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for external speaker",
+  "audioWatts": "2.5 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "direct sampling (SDR), 36 kHz IF",
+  "features": [
+   "real-time band scope",
+   "built-in antenna tuner",
+   "USB audio"
+  ],
+  "soundNotes": "Direct-sampling SDR HF transceiver with a real-time band scope.",
+  "source": "https://www.rigpix.com/icom/ic7300.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-2010",
+  "family": "ICF-2001D / ICF-2010",
+  "year": "1985-2003",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 150-29999 kHz",
+   "FM 76-108 MHz",
+   "Air 116-136 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM sync",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "bandwidths": [
+   "wide",
+   "narrow about 3 kHz"
+  ],
+  "stereo": false,
+  "power": "3 D cells plus 3 AA for memory, or 4.5 V adapter",
+  "circuit": "PLL, dual conversion",
+  "features": [
+   "synchronous AM detector",
+   "wide/narrow filter",
+   "3-position tone control",
+   "stereo headphone jack"
+  ],
+  "soundNotes": "Review says the wide filter is perhaps too wide but the narrow filter still gives very acceptable audio.",
+  "source": "https://mwcircle.org/legacy-receiver-reviews/receiver-review-sony-icf-2001d-icf-2010/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Cobra",
+  "model": "29",
+  "family": "29",
+  "year": "1970s",
+  "bands": [
+   "CB 23 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "bandwidths": [
+   "4 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "2.5 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC car",
+  "circuit": "double conversion (11.275 MHz and 455 kHz IF)",
+  "features": [
+   "ANL/NB",
+   "delta tune",
+   "PA"
+  ],
+  "soundNotes": "23-channel 1970s Cobra 29 by Dynascan.",
+  "source": "https://www.rigpix.com/cbfreeband/cobra_29.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Cobra",
+  "model": "29 LTD Classic",
+  "family": "29",
+  "year": "1980s-2000s",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "bandwidths": [
+   "7 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "3 W at 5% distortion, 8 ohm",
+  "power": "13.8 V DC car",
+  "circuit": "PLL, double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "ANL/NB",
+   "delta tune",
+   "SWR meter",
+   "PA"
+  ],
+  "soundNotes": "40-channel AM mobile CB with a 7 kHz filter.",
+  "source": "https://www.rigpix.com/cbfreeband/cobra_29ltd_classic_older.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Cobra",
+  "model": "29 LTD Nightwatch",
+  "family": "29",
+  "year": "2022",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "FM"
+  ],
+  "bandwidths": [
+   "7 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "3 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC car",
+  "circuit": "PLL, double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "ANL/NB",
+   "tone hi-cut",
+   "SWR meter"
+  ],
+  "soundNotes": "Current AM/FM version of the 29 LTD with a tone hi-cut switch.",
+  "source": "https://www.rigpix.com/cbfreeband/cobra_29ltdnightwatch.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Cobra",
+  "model": "138 XLR",
+  "family": "138/139 XLR",
+  "year": "1977-1978",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "4.2 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "3.5 W at 10% distortion, 8 ohm",
+  "power": "11.7-15.9 V DC car",
+  "circuit": "PLL, single conversion (7.8 MHz IF)",
+  "features": [
+   "ANL/NB",
+   "tone control",
+   "voice lock clarifier",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "Early 40-channel SSB mobile with a tone control.",
+  "source": "https://www.rigpix.com/cbfreeband/cobra_138xlr.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Cobra",
+  "model": "148 GTL",
+  "family": "148 GTL",
+  "year": "2002 (newer version)",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "AM 3 kHz",
+   "SSB 1.1 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-8 ohm external speaker",
+  "audioWatts": "4 W, 4 ohm",
+  "power": "11.7-15.9 V DC car",
+  "circuit": "double conversion on AM; single conversion (7.8 MHz IF) on SSB",
+  "features": [
+   "ANL/NB",
+   "voice lock clarifier",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "SSB mobile CB with narrow filters on both AM and SSB.",
+  "source": "https://www.rigpix.com/cbfreeband/cobra_148gtl_newer.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Cobra",
+  "model": "2000 GTL",
+  "family": "2000 GTL",
+  "year": "1978-1994",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "AM 3 kHz",
+   "SSB 1.1 kHz"
+  ],
+  "stereo": false,
+  "speakers": "no internal speaker; separate external speaker",
+  "audioWatts": "3 W at 10% distortion, 8 ohm",
+  "power": "120 V mains or 13.8 V DC",
+  "circuit": "PLL; double conversion on AM, single on SSB",
+  "features": [
+   "ANL/NB",
+   "tone control",
+   "frequency counter/clock"
+  ],
+  "soundNotes": "Big base-station CB with a separate speaker and tone control.",
+  "source": "https://www.rigpix.com/cbfreeband/cobra_2000gtl.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "PRO 520XL",
+  "family": "PRO 520",
+  "year": "1987",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "bandwidths": [
+   "7 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "4 W at 10% distortion, 16 ohm",
+  "power": "13.8 V DC car",
+  "circuit": "double conversion (10.695 MHz and 450 kHz IF, ceramic filter)",
+  "features": [
+   "ANL",
+   "PA",
+   "Channel 9 switch"
+  ],
+  "soundNotes": "40-channel AM mobile CB.",
+  "source": "https://www.rigpix.com/cbfreeband/uniden_pro520xl.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "PC-68XL",
+  "family": "PC68",
+  "year": "1990s",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "bandwidths": [
+   "7 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "4 W at 10% distortion, 16 ohm",
+  "power": "13.8 V DC car",
+  "features": [
+   "ANL/NB",
+   "dynamic squelch control",
+   "Channel 9 switch"
+  ],
+  "soundNotes": "Compact AM mobile CB.",
+  "source": "https://rigpix.com/cbfreeband/uniden_pc68xl.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "Grant XL",
+  "family": "Grant",
+  "year": "1991",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.2 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "4 W, 8 ohm",
+  "power": "11.7-15.9 V DC car",
+  "circuit": "double conversion on AM; single conversion (7.8 MHz IF) on SSB",
+  "features": [
+   "ANL/NB",
+   "tone hi-cut",
+   "SWR meter"
+  ],
+  "soundNotes": "SSB mobile CB with a tone hi-cut switch.",
+  "source": "https://www.rigpix.com/cbfreeband/uniden_grantxl.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "President",
+  "model": "McKinley",
+  "family": "McKinley",
+  "year": "1978",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "4.2 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "3 W at 10% distortion, 8 ohm",
+  "power": "11.7-15.9 V DC car",
+  "circuit": "PLL, single conversion (7.8 MHz IF)",
+  "features": [
+   "NB/ANL",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "Late-1970s SSB mobile CB.",
+  "source": "https://www.rigpix.com/cbfreeband/president_mckinley.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "President",
+  "model": "Lincoln",
+  "family": "Lincoln",
+  "year": "1980s-2004",
+  "bands": [
+   "26-30 MHz (10 m ham, CB)"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "speakers": "external 8 ohm speaker via accessory jack",
+  "audioWatts": "2.5 W at 10% distortion, 8 ohm",
+  "power": "13.2 V DC",
+  "circuit": "single conversion (10.695 MHz IF) on AM/SSB/CW",
+  "features": [
+   "noise blanker",
+   "RIT",
+   "Local/DX",
+   "21 W PEP SSB"
+  ],
+  "soundNotes": "10-meter ham and export CB transceiver with all modes.",
+  "source": "https://rigpix.com/cbfreeband/president_lincoln.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Galaxy",
+  "model": "DX-959",
+  "family": "DX-959",
+  "year": "1997",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-8 ohm external speaker",
+  "audioWatts": "2 W at 10% distortion",
+  "power": "13.8 V DC car",
+  "circuit": "double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "NB/ANL",
+   "SWR meter",
+   "roger beep",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "SSB mobile CB with roger beep.",
+  "source": "https://www.rigpix.com/cbfreeband/galaxy_dx959.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Galaxy",
+  "model": "DX-2547",
+  "family": "DX-2547",
+  "year": "1998",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "stereo": false,
+  "soundNotes": "40-channel AM/SSB CB.",
+  "source": "https://www.rigpix.com/cbfreeband/cbfreeband.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Johnson",
+  "model": "Messenger 123A",
+  "family": "Messenger 123",
+  "year": "1970s",
+  "bands": [
+   "CB 23 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "bandwidths": [
+   "6 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "audioWatts": "2.5 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "single conversion, 455 kHz IF",
+  "soundNotes": "23-channel AM mobile; about 705,000 were made.",
+  "source": "https://www.rigpix.com/cbfreeband/johnson_messenger123a.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Pace",
+  "model": "123",
+  "family": "123",
+  "year": "1973",
+  "bands": [
+   "CB 23 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "power": "13.8 V DC",
+  "circuit": "double conversion (455 kHz second IF), crystal-matrix channels",
+  "features": [
+   "PA",
+   "Local/DX switch"
+  ],
+  "soundNotes": "Early-1970s 23-channel AM mobile.",
+  "source": "https://www.rigpix.com/cbfreeband/pace_123.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Royce",
+  "model": "1-632",
+  "family": "1-632",
+  "year": "1977-1978",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "AM 5 kHz",
+   "SSB 2.2 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8-16 ohm external speaker",
+  "audioWatts": "4 W, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "PLL, double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "clarifier +/-1.5 kHz",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "Late-1970s SSB mobile CB.",
+  "source": "https://www.rigpix.com/cbfreeband/royce_1632.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-448",
+  "family": "TRC",
+  "year": "1977",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "3.5 W at 10% distortion",
+  "power": "13.8 V DC",
+  "circuit": "single conversion, 7.8 MHz IF",
+  "features": [
+   "noise blanker",
+   "PA",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "Radio Shack's late-1970s SSB mobile CB.",
+  "source": "https://www.rigpix.com/cbfreeband/realistic_trc448_211561.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Midland",
+  "model": "77-861",
+  "family": "77-861",
+  "year": "1977-1980",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "stereo": false,
+  "speakers": "no internal speaker; 3.5 mm external speaker jack",
+  "audioWatts": "2.8 W",
+  "power": "13.8 V DC mobile or 12 V portable battery pack",
+  "circuit": "double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "could be used as a portable in a leather case"
+  ],
+  "soundNotes": "Small 40-channel AM CB that worked mobile or as a portable.",
+  "source": "https://www.rigpix.com/cbfreeband/midland_77861.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Baofeng",
+  "model": "UV-5R",
+  "family": "UV-5R",
+  "year": "2012",
+  "bands": [
+   "VHF 136-174 MHz",
+   "UHF 400-520 MHz",
+   "FM broadcast 65-108 MHz receive"
+  ],
+  "modes": [
+   "FM",
+   "NFM",
+   "WFM broadcast receive"
+  ],
+  "stereo": false,
+  "power": "7.4 V Li-ion battery pack",
+  "features": [
+   "4 W transmit",
+   "voice prompts",
+   "CTCSS/DCS"
+  ],
+  "soundNotes": "Chinese dual-band FM handheld that also receives FM broadcast.",
+  "source": "https://en.wikipedia.org/wiki/Baofeng_UV-5R",
+  "moreSources": [
+   "https://www.rigpix.com/baofeng/uv5r.htm"
+  ],
+  "audioWatts": "1 W"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Baofeng",
+  "model": "UV-82L",
+  "family": "UV-82",
+  "year": "2013",
+  "bands": [
+   "VHF",
+   "UHF",
+   "FM broadcast 65-108 MHz receive"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "soundNotes": "Baofeng dual-band FM handheld.",
+  "source": "https://www.rigpix.com/baofeng/baofeng.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Baofeng",
+  "model": "UV-3R",
+  "family": "UV-3R",
+  "year": "2011",
+  "bands": [
+   "VHF",
+   "UHF",
+   "FM broadcast 65-108 MHz receive"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "soundNotes": "Baofeng FM handheld with FM broadcast receive.",
+  "source": "https://www.rigpix.com/baofeng/baofeng.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Kenwood",
+  "model": "TH-F6A",
+  "family": "TH-F6",
+  "year": "2001",
+  "bands": [
+   "2 m",
+   "1.25 m",
+   "70 cm",
+   "receive 0.1-1300 MHz"
+  ],
+  "modes": [
+   "FM",
+   "NFM",
+   "AM, SSB, CW and WFM receive"
+  ],
+  "stereo": false,
+  "audioWatts": "300 mW at 10% distortion, 8 ohm",
+  "power": "Li-ion battery pack or 12-16 V DC",
+  "circuit": "double conversion; ferrite bar antenna for 0.1-7 MHz",
+  "features": [
+   "twin receive",
+   "5 W transmit"
+  ],
+  "soundNotes": "Tri-band handheld that can also hear AM and SSB shortwave on a ferrite bar.",
+  "source": "https://www.rigpix.com/kenwood/thf6a.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Kenwood",
+  "model": "TR-2500",
+  "family": "TR-2500",
+  "year": "1981",
+  "bands": [
+   "2 m"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "400 mW at 10% distortion, 8 ohm",
+  "speakers": "2.5 mm external speaker jack",
+  "power": "6.3-10.5 V NiCd pack or AA case",
+  "circuit": "double conversion (10.7 MHz and 455 kHz IF)",
+  "features": [
+   "2.5 W transmit"
+  ],
+  "soundNotes": "Early-1980s Kenwood/Trio 2-meter FM handheld.",
+  "source": "https://www.rigpix.com/kenwood/tr2500.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Yaesu",
+  "model": "VX-7R",
+  "family": "VX-7",
+  "year": "2002",
+  "bands": [
+   "6 m",
+   "2 m",
+   "1.25 m (USA)",
+   "70 cm",
+   "receive 0.5-999 MHz"
+  ],
+  "modes": [
+   "FM",
+   "AM",
+   "WFM receive"
+  ],
+  "stereo": false,
+  "audioWatts": "200 mW at 10% distortion, 8 ohm",
+  "power": "7.4 V battery pack or 10-16 V DC",
+  "circuit": "double conversion (triple on WFM)",
+  "features": [
+   "waterproof/submersible",
+   "twin receive",
+   "5 W transmit"
+  ],
+  "soundNotes": "Rugged submersible multi-band handheld with a small 200 mW speaker amp.",
+  "source": "https://www.rigpix.com/yaesu/vx7r.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Yaesu",
+  "model": "FT-60R",
+  "family": "FT-60",
+  "year": "2004",
+  "bands": [
+   "2 m",
+   "70 cm",
+   "receive 108-520 and 700-999 MHz"
+  ],
+  "modes": [
+   "FM",
+   "NFM",
+   "AM receive"
+  ],
+  "stereo": false,
+  "audioWatts": "400 mW at 10% distortion, 8 ohm",
+  "power": "7.2 V battery pack or 6-16 V DC",
+  "circuit": "double conversion (47.25 MHz and 450 kHz IF)",
+  "features": [
+   "5 W transmit",
+   "CTCSS/DCS"
+  ],
+  "soundNotes": "Dual-band FM ham handheld.",
+  "source": "https://www.rigpix.com/yaesu/ft60r.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Icom",
+  "model": "IC-2AT",
+  "family": "IC-2A",
+  "year": "1980",
+  "bands": [
+   "2 m"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "300 mW, 8 ohm",
+  "speakers": "3.5 mm external speaker jack",
+  "power": "8.4 V BP-3 battery pack",
+  "circuit": "double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "DTMF keypad",
+   "1.5 W transmit"
+  ],
+  "soundNotes": "Early-1980s 2-meter FM handheld with a DTMF keypad.",
+  "source": "https://www.rigpix.com/icom/ic2at.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "HTX-202",
+  "family": "HTX",
+  "year": "1990s",
+  "bands": [
+   "2 m"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "500 mW at 10% distortion, 8 ohm",
+  "power": "6 AA cells or 7.2-13.8 V DC",
+  "circuit": "double conversion (21.4 MHz and 455 kHz IF)",
+  "features": [
+   "CTCSS",
+   "DTMF",
+   "up to 6 W transmit"
+  ],
+  "soundNotes": "Radio Shack 2-meter FM ham handheld.",
+  "source": "https://www.rigpix.com/rs-realistic/htx202.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Electra Bearcat",
+  "model": "Bearcat III",
+  "family": "Bearcat",
+  "year": "1975",
+  "bands": [
+   "VHF low 30-50 MHz",
+   "VHF high 146-174 MHz",
+   "UHF 450-512 MHz (one or two bands per version)"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "power": "117 V mains or 13.8 V DC",
+  "circuit": "crystal controlled, 8 channels",
+  "soundNotes": "Early 8-channel crystal scanner by Electra; receive only.",
+  "source": "https://www.rigpix.com/bearcat/bearcat_iii.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Electra Bearcat",
+  "model": "Bearcat 101",
+  "family": "Bearcat",
+  "year": "1976",
+  "bands": [
+   "30-50 MHz",
+   "146-174 MHz",
+   "416-512 MHz"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "power": "120 V mains",
+  "circuit": "16 channels, binary programming",
+  "soundNotes": "Early programmable 16-channel scanner by Electra; receive only.",
+  "source": "https://www.rigpix.com/bearcat/bearcat_101.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Electra Bearcat",
+  "model": "Bearcat 210",
+  "family": "Bearcat 210",
+  "year": "1977",
+  "bands": [
+   "32-50 MHz",
+   "146-174 MHz",
+   "416-512 MHz"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "power": "117 V mains or 13.8 V DC",
+  "circuit": "10 channels with battery-backed memory",
+  "soundNotes": "Late-1970s 10-channel tabletop scanner; receive only.",
+  "source": "https://www.rigpix.com/bearcat/bc210.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "BC-760XLT",
+  "family": "Bearcat XLT",
+  "year": "1988",
+  "bands": [
+   "29-54 MHz",
+   "118-174 MHz",
+   "406-512 MHz",
+   "806-956 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "13.8 V DC",
+  "circuit": "100 channels",
+  "soundNotes": "Late-1980s Bearcat mobile scanner with airband AM; receive only.",
+  "source": "https://www.rigpix.com/bearcat/bc760xlt.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "BC-895XLT",
+  "family": "Bearcat Trunktracker",
+  "year": "1997",
+  "bands": [
+   "29-54 MHz",
+   "108-174 MHz",
+   "225-512 MHz",
+   "806-956 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "13.8 V DC",
+  "circuit": "300 channels; trunk tracking of Motorola systems",
+  "features": [
+   "NOAA weather alert",
+   "CTCSS"
+  ],
+  "soundNotes": "Bearcat Trunktracker base scanner; receive only.",
+  "source": "https://www.rigpix.com/bearcat/bc895xlt.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "BCD-436HP",
+  "family": "Bearcat Trunktracker V",
+  "year": "2014",
+  "bands": [
+   "25-512 MHz",
+   "758-960 MHz",
+   "1240-1300 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "WFM",
+   "APCO P25 digital"
+  ],
+  "stereo": false,
+  "audioWatts": "360 mW, 24 ohm",
+  "power": "3 AA cells",
+  "features": [
+   "P25 Phase 1 and 2",
+   "analog and digital AGC",
+   "digital recording"
+  ],
+  "soundNotes": "Digital trunking handheld scanner that decodes P25 voice; receive only.",
+  "source": "https://www.rigpix.com/bearcat/bcd436hp.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "SDS-100",
+  "family": "Bearcat SDS",
+  "year": "2018",
+  "bands": [
+   "25-512 MHz",
+   "758-960 MHz",
+   "1240-1300 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "WFM",
+   "DMR",
+   "NXDN",
+   "P25 (trunk tracking)"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 32-64 ohm external speaker or headphones",
+  "power": "Li-ion battery or 5 V USB",
+  "circuit": "SDR",
+  "features": [
+   "digital voice decoding",
+   "recording"
+  ],
+  "soundNotes": "SDR digital handheld scanner; receive only.",
+  "source": "https://www.rigpix.com/bearcat/sds100.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "PRO-2004",
+  "family": "PRO-2004/2005/2006",
+  "year": "1986-1988",
+  "bands": [
+   "25-520 MHz",
+   "760-1300 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "WFM"
+  ],
+  "bandwidths": [
+   "AM/FM 18 kHz",
+   "WFM 300 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "1.8 W, 8 ohm",
+  "power": "120 V mains or 13.8 V DC",
+  "circuit": "triple conversion; made by GRE",
+  "features": [
+   "sound squelch",
+   "tape out",
+   "10 dB attenuator"
+  ],
+  "soundNotes": "Wideband 300-channel base scanner made by GRE; receive only.",
+  "source": "https://www.rigpix.com/rs-realistic/realistic_pro2004_20119.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "PRO-2006",
+  "family": "PRO-2004/2005/2006",
+  "year": "1990",
+  "bands": [
+   "25-520 MHz",
+   "760-1300 MHz (cellular gaps)"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "WFM"
+  ],
+  "bandwidths": [
+   "AM/FM 18 kHz",
+   "WFM 300 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "1.3 W at 10% distortion, 8 ohm",
+  "power": "120 V mains or 13.8 V DC",
+  "circuit": "triple conversion; made by GRE",
+  "features": [
+   "sound squelch",
+   "Hyperscan",
+   "tape out"
+  ],
+  "soundNotes": "400-channel wideband base scanner made by GRE; receive only.",
+  "source": "https://www.rigpix.com/rs-realistic/realistic_pro2006_20145a.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "PRO-43",
+  "family": "PRO-43",
+  "year": "1992",
+  "bands": [
+   "30-54 MHz",
+   "118-174 MHz",
+   "220-512 MHz",
+   "806-999 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM"
+  ],
+  "bandwidths": [
+   "20 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "power": "6 AA cells",
+  "circuit": "triple conversion; made by GRE",
+  "soundNotes": "200-channel handheld scanner made by GRE; receive only.",
+  "source": "https://www.rigpix.com/rs-realistic/realistic_pro43.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-129X",
+  "family": "HQ",
+  "year": "1946-1953",
+  "bands": [
+   "MW",
+   "SW 0.54-31 MHz"
+  ],
+  "modes": [
+   "AM",
+   "CW"
+  ],
+  "stereo": false,
+  "speakers": "sold with a speaker",
+  "power": "mains",
+  "soundNotes": "Post-war 21 kg general-coverage receiver, priced in 1947 with a speaker.",
+  "source": "https://www.rigpix.com/hammarlund/hq129x.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-180A",
+  "family": "HQ-180",
+  "year": "1959-1962",
+  "bands": [
+   "MW",
+   "SW 0.54-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "mains",
+  "soundNotes": "Late-1950s general-coverage receiver with SSB.",
+  "source": "https://www.rigpix.com/hammarlund/hq180a.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Hallicrafters",
+  "model": "SR-150",
+  "family": "SR-150",
+  "year": "1961-1963",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "separate supply, mains or 12 V DC",
+  "circuit": "19 tubes, 12DQ6B finals",
+  "features": [
+   "150 W PEP input"
+  ],
+  "soundNotes": "Early-1960s tube SSB transceiver.",
+  "source": "https://www.rigpix.com/hallicrafters/sr150.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Heathkit",
+  "model": "HW-101",
+  "family": "HW-100/101",
+  "year": "1970-1983",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "CW 400 Hz"
+  ],
+  "stereo": false,
+  "power": "separate supply (800 V plate supply)",
+  "features": [
+   "100 W PEP"
+  ],
+  "soundNotes": "SSB transceiver run from a separate high-voltage power supply.",
+  "source": "https://www.rigpix.com/heathkit/hw101.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Swan",
+  "model": "350",
+  "family": "350",
+  "year": "1964-1965",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "speakers": "optional AC power supply with built-in speaker",
+  "power": "separate supply, AC or 12 V DC",
+  "features": [
+   "about 200 W PEP"
+  ],
+  "soundNotes": "1960s SSB transceiver; its optional AC supply had a built-in speaker.",
+  "source": "https://www.rigpix.com/swan/350.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Ten-Tec",
+  "model": "Omni D",
+  "family": "Omni",
+  "year": "1978-1980",
+  "bands": [
+   "Ham 160-10 m"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "speakers": "dual speakers",
+  "audioWatts": "1.5 W at 2% distortion, 4 ohm",
+  "power": "12-14 V DC",
+  "circuit": "single conversion, 9 MHz IF",
+  "features": [
+   "optional noise blanker",
+   "digital readout",
+   "100 W"
+  ],
+  "soundNotes": "HF transceiver with dual speakers and low-distortion audio (1.5 W at 2%).",
+  "source": "https://www.rigpix.com/tentec/omnid.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Ten-Tec",
+  "model": "Orion",
+  "family": "Orion",
+  "year": "2002",
+  "bands": [
+   "Ham 160-10 m plus WARC and 60 m",
+   "receive 0.1-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "AFSK"
+  ],
+  "stereo": false,
+  "power": "13.8 V DC",
+  "circuit": "dual 32-bit IF DSP",
+  "features": [
+   "twin receivers for diversity",
+   "spectrum display"
+  ],
+  "soundNotes": "DSP transceiver with twin receivers.",
+  "source": "https://www.rigpix.com/tentec/orion.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Elecraft",
+  "model": "KX3",
+  "family": "KX3",
+  "year": "2011",
+  "bands": [
+   "Ham 160-6 m",
+   "receive 0.31-32, 44-54 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "Data"
+  ],
+  "stereo": false,
+  "audioWatts": "500 mW",
+  "power": "internal batteries or 9-15 V DC",
+  "circuit": "SDR, direct conversion, 32-bit DSP",
+  "features": [
+   "0-12 W transmit",
+   "built-in antenna tuner"
+  ],
+  "soundNotes": "Small battery-powered SDR transceiver.",
+  "source": "https://www.rigpix.com/elecraft/elecraft_kx3.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Elecraft",
+  "model": "K3/100",
+  "family": "K3",
+  "year": "2007",
+  "bands": [
+   "Ham 160-6 m",
+   "receive 0.49-30, 44-54 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW",
+   "Data"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "2.5 W at 10% distortion, 4 ohm",
+  "power": "11-15 V DC",
+  "circuit": "double conversion (8.2 MHz first IF) with IF DSP",
+  "features": [
+   "IF DSP",
+   "graphic equalizer",
+   "optional sub receiver"
+  ],
+  "soundNotes": "American DSP HF transceiver with a receive graphic equalizer.",
+  "source": "https://www.rigpix.com/elecraft/k3-100.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Lowe",
+  "model": "HF-150",
+  "family": "HF-150",
+  "year": "1992",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.03-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM sync",
+   "USB",
+   "LSB"
+  ],
+  "bandwidths": [
+   "7 kHz",
+   "2.9 kHz"
+  ],
+  "stereo": false,
+  "power": "external AC adapter or 8 AA cells",
+  "circuit": "dual conversion",
+  "features": [
+   "synchronous AM with sideband selection",
+   "no tone control, notch or noise blanker"
+  ],
+  "soundNotes": "Very low distortion and excellent AGC; a strong station sounds good through a hi-fi.",
+  "source": "https://mwcircle.org/?p=406"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Degen",
+  "model": "DE1103",
+  "family": "DE1103 / Kaito KA1103",
+  "bands": [
+   "MW",
+   "SW 1.711-29.99 MHz",
+   "FM 76-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "77 mm built-in speaker",
+  "power": "4 AA NiMH cells, charged by the AC adapter",
+  "circuit": "dual conversion",
+  "features": [
+   "SSB clarifier",
+   "super bass switch",
+   "music/news tone switch",
+   "line out"
+  ],
+  "soundNotes": "Compact portable with bass and tone switches; also sold as the Kaito KA1103.",
+  "source": "https://wiki.radioreference.com/index.php/Kaito_KA1103_Degen_DE1103"
+ },
+ {
+  "type": "shortwave",
+  "brand": "XHDATA",
+  "model": "D-808",
+  "family": "D-808",
+  "year": "2018",
+  "bands": [
+   "LW",
+   "MW",
+   "SW",
+   "FM 64-108 MHz",
+   "Air"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "bandwidths": [
+   "AM 1, 1.8, 2, 2.5, 3, 4, 6 kHz",
+   "SSB 0.5, 1, 1.2, 2.2, 3, 4 kHz"
+  ],
+  "stereo": false,
+  "power": "18650 Li-ion cell",
+  "circuit": "Si4735 DSP chip",
+  "features": [
+   "many DSP bandwidths",
+   "airband squelch",
+   "no sync detector"
+  ],
+  "soundNotes": "DSP portable with audible hiss; the reviewer preferred the Tecsun PL-660's speaker sound.",
+  "source": "https://swling.com/blog/2018/04/a-detailed-review-of-the-xhdata-d-808-and-comparison-with-the-tecsun-pl-660"
+ },
+ {
+  "type": "shortwave",
+  "brand": "C. Crane",
+  "model": "CCRadio-SW",
+  "family": "CCRadio",
+  "bands": [
+   "MW",
+   "SW 1.7-30 MHz",
+   "FM 70-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM stereo"
+  ],
+  "bandwidths": [
+   "wide",
+   "narrow"
+  ],
+  "stereo": false,
+  "speakers": "1 x 5 in, 8 ohm",
+  "audioWatts": "2.5 W",
+  "power": "4 AA or D cells, or 9 V adapter",
+  "features": [
+   "wide/narrow selectivity",
+   "AM IF output"
+  ],
+  "soundNotes": "Tabletop radio with a 5-inch speaker; its listing claims truly exceptional audio fidelity.",
+  "source": "https://swling.com/db/?p=106"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht Boy 400",
+  "family": "Yacht Boy",
+  "year": "1994",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 1.711-30 MHz",
+   "FM 87.5-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "FM"
+  ],
+  "bandwidths": [
+   "5.5 kHz",
+   "3 kHz"
+  ],
+  "stereo": false,
+  "power": "6 AA cells or optional adapter",
+  "features": [
+   "two sharp filters",
+   "no sync detector"
+  ],
+  "soundNotes": "Speaker closely matched to the cabinet gives richer, fuller sound than rival Japanese portables.",
+  "source": "https://mwcircle.org/?p=380"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-4900",
+  "family": "RF-4900 / DR-49",
+  "year": "1979-1983",
+  "bands": [
+   "MW",
+   "SW 0.52-30 MHz",
+   "FM 88-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "bandwidths": [
+   "AM wide 5 kHz",
+   "AM narrow 3.4 kHz"
+  ],
+  "stereo": false,
+  "audioWatts": "2 W, 4 ohm",
+  "power": "mains, 8 D cells or 12 V DC",
+  "circuit": "single conversion on MW, double conversion (2 MHz and 455 kHz IF) on SW",
+  "features": [
+   "blue fluorescent display",
+   "S-meter"
+  ],
+  "soundNotes": "Portable with a blue fluorescent frequency display and wide/narrow AM filters.",
+  "source": "https://www.rigpix.com/nationalpanasonic/rf4900.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-B600",
+  "family": "RF-B600 / DR-B600",
+  "year": "1984-1989",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.52-30 MHz",
+   "FM 87.5-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "bandwidths": [
+   "wide 7 kHz",
+   "narrow 3 kHz"
+  ],
+  "stereo": false,
+  "audioWatts": "2 W at 10% distortion, 4 ohm",
+  "power": "mains, 8 D cells or 13.2 V DC",
+  "circuit": "double conversion on SW",
+  "features": [
+   "ANL noise limiter",
+   "record jack"
+  ],
+  "soundNotes": "Panasonic portable with wide and narrow filters and a 2 W amplifier.",
+  "source": "https://www.rigpix.com/nationalpanasonic/rfb600.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Regency",
+  "model": "HX-1000",
+  "family": "HX",
+  "year": "1983",
+  "bands": [
+   "28-63 MHz",
+   "118-193 MHz",
+   "310-535 MHz"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "bandwidths": [
+   "15 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "audioWatts": "200 mW",
+  "features": [
+   "30 channels",
+   "clock"
+  ],
+  "soundNotes": "Early-1980s scanner with a small 200 mW audio amp; receive only.",
+  "source": "https://www.rigpix.com/regency/regency_hx1000.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Regency",
+  "model": "Touch M400",
+  "family": "Touch",
+  "year": "1980",
+  "bands": [
+   "30-50 MHz",
+   "144-174 MHz",
+   "440-512 MHz"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "2 W at 10% distortion, 8 ohm",
+  "power": "12 V AC or DC",
+  "circuit": "double conversion (10.7 MHz and 455 kHz IF)",
+  "features": [
+   "30 user channels plus 545 preset channels",
+   "clock"
+  ],
+  "soundNotes": "Scanner with a 2 W audio amp; receive only.",
+  "source": "https://www.rigpix.com/regency/regency_m400.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Whistler",
+  "model": "WS1040",
+  "family": "WS1000",
+  "year": "2014",
+  "bands": [
+   "25-54 MHz",
+   "108-174 MHz",
+   "216-512 MHz",
+   "764-960 MHz",
+   "1240-1300 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "P25 digital"
+  ],
+  "stereo": false,
+  "audioWatts": "250 mW, 8 ohm",
+  "power": "4 AA cells or 9 V DC",
+  "circuit": "triple conversion (380.8 MHz, 21.4 MHz, 455 kHz IF)",
+  "features": [
+   "trunking",
+   "weather channels"
+  ],
+  "soundNotes": "Digital trunking handheld scanner; receive only.",
+  "source": "https://www.rigpix.com/whistler/ws1040.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Alinco",
+  "model": "DX-70TH",
+  "family": "DX-70",
+  "year": "1996",
+  "bands": [
+   "Ham 160-6 m",
+   "receive 0.15-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "SSB 2.4 kHz",
+   "CW 1 kHz",
+   "CW narrow 500 Hz",
+   "AM/FM 9 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "2 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "double conversion (71.75 MHz and 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "detachable front panel",
+   "100 W"
+  ],
+  "soundNotes": "HF and 6 m transceiver with a detachable front panel.",
+  "source": "https://www.rigpix.com/alinco/dx70th.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Alinco",
+  "model": "DJ-580T",
+  "family": "DJ-580",
+  "year": "1990s",
+  "bands": [
+   "2 m",
+   "70 cm",
+   "receive 130-174, 420-480 MHz"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "250 mW at 10% distortion, 8 ohm",
+  "power": "battery pack 7-12 V or 13.8 V DC",
+  "circuit": "double conversion",
+  "features": [
+   "twin receive",
+   "crossband repeat",
+   "5 W at 12 V"
+  ],
+  "soundNotes": "Dual-band FM ham handheld.",
+  "source": "https://www.rigpix.com/alinco/dj580t.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Motorola",
+  "model": "Talkabout T289",
+  "family": "Talkabout",
+  "year": "1999",
+  "bands": [
+   "FRS"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "features": [
+   "channel busy indicator",
+   "hands-free use"
+  ],
+  "soundNotes": "Late-1990s consumer FRS walkie-talkie.",
+  "source": "https://en.wikipedia.org/wiki/Motorola_Talkabout"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Motorola",
+  "model": "Talkabout T6300",
+  "family": "Talkabout",
+  "year": "2000",
+  "bands": [
+   "FRS",
+   "NOAA weather"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "features": [
+   "NOAA weather alerts",
+   "digital compass",
+   "altimeter"
+  ],
+  "soundNotes": "Rugged consumer walkie-talkie with weather alerts.",
+  "source": "https://en.wikipedia.org/wiki/Motorola_Talkabout"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Motorola",
+  "model": "Talkabout T4500",
+  "family": "Talkabout",
+  "year": "about 2003",
+  "bands": [
+   "FRS",
+   "GMRS"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "soundNotes": "FRS/GMRS consumer walkie-talkie; PMR446 version was the T4502.",
+  "source": "https://en.wikipedia.org/wiki/Motorola_Talkabout"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Motorola",
+  "model": "Talkabout T800",
+  "family": "Talkabout",
+  "year": "2018",
+  "bands": [
+   "FRS",
+   "GMRS"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "features": [
+   "Bluetooth smartphone app messaging"
+  ],
+  "soundNotes": "First Talkabout with a Bluetooth phone app.",
+  "source": "https://en.wikipedia.org/wiki/Motorola_Talkabout"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Motorola",
+  "model": "HT600",
+  "family": "HT600 / MT1000",
+  "bands": [
+   "VHF 136-174 MHz",
+   "UHF 403-520 MHz (by version)"
+  ],
+  "modes": [
+   "FM"
+  ],
+  "stereo": false,
+  "features": [
+   "2 channels, convertible to 6"
+  ],
+  "soundNotes": "Professional Motorola handheld from the same platform as the MT1000.",
+  "source": "https://wiki.radioreference.com/index.php/HT600"
+ },
+ {
+  "type": "transceiver",
+  "brand": "GRE",
+  "model": "PSR-500",
+  "family": "PSR",
+  "year": "2007",
+  "bands": [
+   "25-54 MHz",
+   "108-174 MHz",
+   "216-512 MHz",
+   "796-960 MHz",
+   "1240-1300 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "APCO-25 digital"
+  ],
+  "stereo": false,
+  "audioWatts": "250 mW, 8 ohm",
+  "power": "4 AA cells or 9 V DC",
+  "circuit": "triple conversion (380.8 MHz, 21.4 MHz, 455 kHz IF)",
+  "features": [
+   "multi-trunking",
+   "weather alert",
+   "spectrum sweeper"
+  ],
+  "soundNotes": "Digital trunking handheld scanner; receive only.",
+  "source": "https://rigpix.com/gre/psr500.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-440",
+  "family": "DX-440",
+  "year": "1987",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 87.5-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "bandwidths": [
+   "wide",
+   "narrow"
+  ],
+  "stereo": false,
+  "power": "6 C cells or 12 V DC",
+  "features": [
+   "wide/narrow selectivity",
+   "clock"
+  ],
+  "soundNotes": "Radio Shack portable with SSB and a wide/narrow switch.",
+  "source": "https://www.rigpix.com/rs-realistic/realistic_dx440.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-394",
+  "family": "DX-394",
+  "year": "1995-1998",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM 7 kHz",
+   "SSB/CW 6 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "800 mW at 10% distortion, 8 ohm",
+  "power": "120 V mains or 13.8 V DC",
+  "circuit": "double conversion (45 MHz and 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "20 dB attenuator"
+  ],
+  "soundNotes": "Tabletop receiver; RigPix lists a fairly wide 6 kHz filter even for SSB.",
+  "source": "https://www.rigpix.com/rs-realistic/realistic_dx394.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "CRF-320",
+  "family": "CRF",
+  "year": "1976-1980",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 87.5-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "bandwidths": [
+   "AM 16 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "power": "mains, 8 D cells or 12 V DC",
+  "circuit": "analog tuning, double conversion",
+  "soundNotes": "Huge 13 kg analog portable with a very wide 16 kHz AM bandwidth.",
+  "source": "https://www.rigpix.com/sony/sony_crf320.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-2001",
+  "family": "ICF-2001",
+  "year": "1980-1983",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 76-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "1.2 W at 10% distortion",
+  "power": "3 D cells plus 2 AA backup",
+  "circuit": "double conversion on AM/SSB/CW",
+  "features": [
+   "6 memories",
+   "sleep timer"
+  ],
+  "soundNotes": "Early-1980s digital portable with SSB and a 1.2 W amplifier.",
+  "source": "https://www.rigpix.com/sony/sony_icf2001.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW7600",
+  "family": "ICF-7600",
+  "year": "1990-1995",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.153-30 MHz",
+   "FM 76-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM"
+  ],
+  "stereo": false,
+  "features": [
+   "10 memories"
+  ],
+  "soundNotes": "Compact Sony travel portable with SSB.",
+  "source": "https://www.rigpix.com/sony/sony_icfsw7600.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Heathkit",
+  "model": "HW-8",
+  "family": "HW-8",
+  "year": "1976-1983",
+  "bands": [
+   "Ham 80-15 m"
+  ],
+  "modes": [
+   "CW"
+  ],
+  "bandwidths": [
+   "wide 750 Hz",
+   "narrow 375 Hz"
+  ],
+  "stereo": false,
+  "power": "12-16 V DC",
+  "features": [
+   "3.5 W transmit"
+  ],
+  "soundNotes": "Low-power CW-only transceiver with 750 Hz and 375 Hz filters.",
+  "source": "https://www.rigpix.com/heathkit/hw8.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Eton",
+  "model": "E5",
+  "family": "E5",
+  "year": "2000s",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 87-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "FM stereo"
+  ],
+  "stereo": false,
+  "power": "4 AA cells",
+  "features": [
+   "clock",
+   "sleep timer",
+   "alarm"
+  ],
+  "soundNotes": "Small travel portable with SSB.",
+  "source": "https://www.rigpix.com/eton/e5.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Eton",
+  "model": "Elite 750",
+  "family": "Elite 750 / Grundig Satellit 750 / Tecsun S-2000",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz",
+   "FM 87.5-108 MHz",
+   "Air 118-137 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "FM stereo on headphones"
+  ],
+  "bandwidths": [
+   "AM wide",
+   "AM narrow"
+  ],
+  "stereo": false,
+  "audioWatts": "1.5 W, 8 ohm",
+  "power": "4 D cells or 6 V DC",
+  "circuit": "double conversion (55.845 MHz and 455 kHz IF) on AM/SSB",
+  "features": [
+   "rotatable ferrite bar",
+   "attenuator",
+   "IF output"
+  ],
+  "soundNotes": "Large tabletop-style portable, also sold as the Grundig Satellit 750 and Tecsun S-2000.",
+  "source": "https://www.rigpix.com/eton/elite750.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Satellit 650",
+  "family": "Satellit",
+  "year": "1986-1991",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.14-30 MHz",
+   "FM 88-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "6 D cells, 12 V DC or mains",
+  "features": [
+   "preselector",
+   "ANL noise limiter"
+  ],
+  "soundNotes": "Big 8.5 kg Satellit built in Portugal.",
+  "source": "https://www.rigpix.com/grundig/satellit650.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sangean",
+  "model": "ATS-909X",
+  "family": "ATS-909",
+  "year": "2010",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.153-30 MHz",
+   "FM 87.5-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "FM stereo on headphones"
+  ],
+  "stereo": false,
+  "power": "4 AA cells or 9 V external, with built-in charger",
+  "circuit": "double conversion with IF DSP",
+  "features": [
+   "IF DSP",
+   "RF gain",
+   "no chuffing when tuning"
+  ],
+  "soundNotes": "Portable with IF DSP, RF gain and SSB.",
+  "source": "https://www.rigpix.com/sangean/ats909x.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "AOR",
+  "model": "AR-3030",
+  "family": "AR-3030",
+  "year": "1993",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.03-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM-sync",
+   "FM",
+   "SSB",
+   "CW",
+   "Fax"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "AM narrow 2.4 kHz",
+   "SSB 2.4 kHz",
+   "FM 15 kHz",
+   "optional Collins 2.5 kHz SSB and 500 Hz CW"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "audioWatts": "1.8 W at 10% distortion, 8 ohm",
+  "power": "8 AA cells or 13.8 V DC",
+  "circuit": "double conversion (51.655 MHz and 455 kHz IF)",
+  "features": [
+   "synchronous AM"
+  ],
+  "soundNotes": "Japanese-built tabletop receiver with sync AM.",
+  "source": "https://www.rigpix.com/aor/ar3030.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Lowe",
+  "model": "HF-225",
+  "family": "HF-225",
+  "year": "1989-1998",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.03-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW",
+   "AM sync (option)",
+   "FM (option)"
+  ],
+  "bandwidths": [
+   "2.3 kHz",
+   "5.9 kHz",
+   "8.8 kHz",
+   "10.6 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 4-8 ohm external speaker",
+  "audioWatts": "1.6 W at 5% distortion, 8 ohm",
+  "power": "internal NiCd pack or 10-15 V DC",
+  "circuit": "double conversion (45 MHz and 455 kHz IF)",
+  "features": [
+   "four bandwidths",
+   "noise blanker",
+   "200 Hz CW audio peak filter"
+  ],
+  "soundNotes": "English-made receiver with four selectable bandwidths up to 10.6 kHz.",
+  "source": "https://www.rigpix.com/lowe/lowe_hf225.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "C. Crane",
+  "model": "CC Skywave SSB",
+  "family": "CC Skywave",
+  "year": "2018",
+  "bands": [
+   "MW",
+   "SW 1711-29999 kHz",
+   "FM",
+   "Air",
+   "NOAA weather"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "FM"
+  ],
+  "stereo": false,
+  "power": "2 AA cells",
+  "circuit": "DSP chip",
+  "features": [
+   "multiple AM and SSB bandwidths",
+   "weather alert"
+  ],
+  "soundNotes": "Palm-size DSP radio; reviewer called the speaker adequate, just shy of tinny, with little bass.",
+  "source": "https://swling.com/blog/2018/02/a-review-of-the-cc-skywave-ssb-ultra-compact-travel-radio"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "R-8",
+  "family": "R-8",
+  "year": "1991",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.1-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "Synchro-AM",
+   "FM",
+   "SSB",
+   "CW",
+   "RTTY"
+  ],
+  "bandwidths": [
+   "6 kHz",
+   "4 kHz",
+   "2.3 kHz",
+   "1.8 kHz",
+   "500 Hz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "1/4 in jack for 4-8 ohm external speaker; optional 2.5 W external speaker",
+  "audioWatts": "2.5 W at 10% distortion, 4 ohm",
+  "power": "mains or 11-16 V DC",
+  "circuit": "double conversion (45 MHz and 50 kHz IF)",
+  "features": [
+   "synchronous AM detector",
+   "notch filter",
+   "five bandwidths"
+  ],
+  "soundNotes": "Tabletop receiver with sync AM, notch and five bandwidths.",
+  "source": "https://www.rigpix.com/drake/r8.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Collins",
+  "model": "51S-1",
+  "family": "51S-1",
+  "year": "1959-1975",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.2-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM 5 kHz",
+   "SSB 2.75 kHz",
+   "CW 800 Hz"
+  ],
+  "stereo": false,
+  "audioWatts": "1 W at 10% distortion, 4 or 600 ohm",
+  "power": "mains 115/230 VAC",
+  "circuit": "double conversion above 7 MHz, triple below",
+  "soundNotes": "General-coverage Collins receiver with separate AM, SSB and CW filters.",
+  "source": "https://www.rigpix.com/collins/51s1.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Drake",
+  "model": "TR-4C",
+  "family": "TR-4",
+  "year": "1977",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "separate mains supply",
+  "features": [
+   "100 W transmit"
+  ],
+  "soundNotes": "Drake ham-band transceiver run from a separate power supply.",
+  "source": "https://www.rigpix.com/drake/tr4c.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Heathkit",
+  "model": "SB-102",
+  "family": "SB",
+  "year": "1970-1975",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "mains",
+  "features": [
+   "100 W PEP"
+  ],
+  "soundNotes": "Early-1970s Heathkit SSB transceiver.",
+  "source": "https://www.rigpix.com/heathkit/sb102.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Lafayette",
+  "model": "HB-23",
+  "family": "HB-23",
+  "year": "1968-1971",
+  "bands": [
+   "CB 23 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm external speaker jack",
+  "power": "12 V DC; optional base-station supply or portable pack",
+  "circuit": "double conversion",
+  "features": [
+   "selcall jack"
+  ],
+  "soundNotes": "Late-1960s 23-channel AM CB.",
+  "source": "https://www.rigpix.com/cbfreeband/lafayette_hb23.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "Washington",
+  "family": "Washington (version 3)",
+  "year": "1983",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "4.2 kHz at -6 dB"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "3 W at 10% distortion, 8 ohm",
+  "power": "117 V mains or 13.8 V DC",
+  "circuit": "single conversion, 7.8 MHz IF",
+  "features": [
+   "ANL/NB",
+   "PA",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "AC/DC SSB CB, earlier sold as the President Washington.",
+  "source": "https://www.rigpix.com/cbfreeband/uniden_washington.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Johnson",
+  "model": "Messenger 351",
+  "family": "Messenger",
+  "year": "1970s",
+  "bands": [
+   "CB 23 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "stereo": false,
+  "power": "13.8 V DC",
+  "circuit": "crystal-matrix channels",
+  "features": [
+   "noise blanker",
+   "PA",
+   "12 W SSB"
+  ],
+  "soundNotes": "1970s 23-channel AM/SSB CB with a noise blanker.",
+  "source": "https://www.rigpix.com/cbfreeband/johnson_messenger351.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Midland",
+  "model": "13-882",
+  "family": "13-882",
+  "year": "to 1975",
+  "bands": [
+   "CB 23 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "3 W, 16 ohm",
+  "power": "13.8 V DC",
+  "circuit": "double conversion (11.275 MHz and 455 kHz IF), crystal matrix",
+  "features": [
+   "ANL",
+   "PA"
+  ],
+  "soundNotes": "Japanese-built 23-channel AM CB with a 3 W audio amp.",
+  "source": "https://www.rigpix.com/cbfreeband/midland_13882.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Kenwood",
+  "model": "TS-2000",
+  "family": "TS-2000",
+  "year": "2000-2018",
+  "bands": [
+   "Ham 160-10 m, 6 m, 2 m, 70 cm",
+   "receive 0.03-60, 118-174, 220-512 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "SSB",
+   "CW",
+   "FSK"
+  ],
+  "bandwidths": [
+   "AM 6 kHz",
+   "SSB 2.2 kHz",
+   "FM 12 kHz"
+  ],
+  "stereo": false,
+  "speakers": "two 3.5 mm jacks for 8 ohm external speakers",
+  "audioWatts": "1.5 W at 10% distortion, 8 ohm",
+  "power": "13.8 V DC",
+  "circuit": "quadruple conversion with DSP; separate sub receiver",
+  "features": [
+   "DSP",
+   "sub receiver",
+   "built-in TNC",
+   "built-in antenna tuner"
+  ],
+  "soundNotes": "HF-to-UHF DSP transceiver with a second receiver.",
+  "source": "https://www.rigpix.com/kenwood/ts2000.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Yaesu",
+  "model": "FT-101",
+  "family": "FT-101",
+  "year": "1970-1972",
+  "bands": [
+   "Ham 80-10 m",
+   "receive also 26.9-27.5 MHz and WWV"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM/SSB/CW 2.4 kHz",
+   "CW 600 Hz option"
+  ],
+  "stereo": false,
+  "audioWatts": "3 W",
+  "power": "mains or 11-14 V DC",
+  "circuit": "tube hybrid, double conversion",
+  "features": [
+   "noise blanker",
+   "VOX",
+   "100 W PEP"
+  ],
+  "soundNotes": "Original tube-hybrid FT-101 that ran on mains or 12 V DC.",
+  "source": "https://www.rigpix.com/yaesu/ft101.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Uniden",
+  "model": "BC-245XLT",
+  "family": "Bearcat Trunktracker II",
+  "year": "1999",
+  "bands": [
+   "29-54 MHz",
+   "108-174 MHz",
+   "406-512 MHz",
+   "806-956 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "210 mW, 8 ohm",
+  "power": "4.8 V NiCd pack or 12 V DC",
+  "features": [
+   "trunk tracking",
+   "15 dB attenuator"
+  ],
+  "soundNotes": "Battery-powered 312 g Trunktracker scanner with a 210 mW audio amp; receive only.",
+  "source": "https://www.rigpix.com/bearcat/bc245xlt.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "S-120",
+  "family": "S-120",
+  "year": "1961-1965",
+  "bands": [
+   "MW",
+   "SW 0.55-30 MHz"
+  ],
+  "modes": [
+   "AM",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "105-125 V AC/DC mains",
+  "soundNotes": "1960s AC/DC receiver covering 0.55-30 MHz, drawing 30 W.",
+  "source": "https://www.rigpix.com/hallicrafters/s120.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Satellit 205",
+  "family": "Satellit",
+  "year": "1964-1965",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 1.6-30 MHz",
+   "FM 87-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "optional BFO for SSB/CW"
+  ],
+  "stereo": false,
+  "circuit": "single conversion, 460 kHz IF; AC151 transistor in the first audio stage",
+  "features": [
+   "bandspread on broadcast bands",
+   "S-meter",
+   "AFC"
+  ],
+  "soundNotes": "Mid-1960s West German Satellit receiver weighing 7 kg.",
+  "source": "https://www.rigpix.com/grundig/satellit205.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW100E",
+  "family": "ICF-SW100",
+  "year": "1994",
+  "bands": [
+   "LW",
+   "MW",
+   "SW 0.15-30 MHz",
+   "FM 76-108 MHz"
+  ],
+  "modes": [
+   "AM",
+   "AM-Sync",
+   "SSB",
+   "FM"
+  ],
+  "stereo": false,
+  "audioWatts": "250 mW at 10% distortion, 8 ohm",
+  "power": "2 AA cells or 3 V DC",
+  "circuit": "double conversion (55.845 MHz and 455 kHz IF) on AM/SSB",
+  "features": [
+   "synchronous AM",
+   "DX/Local switch"
+  ],
+  "soundNotes": "220 g portable, 111 x 24 x 73 mm, with sync AM and a 250 mW amplifier.",
+  "source": "https://www.rigpix.com/sony/sony_sw100e.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Collins",
+  "model": "KWM-380",
+  "family": "KWM-380",
+  "year": "1979-1982",
+  "bands": [
+   "Ham 160-10 m plus WARC",
+   "receive 0.5-30 MHz"
+  ],
+  "modes": [
+   "AM (receive)",
+   "SSB",
+   "CW"
+  ],
+  "bandwidths": [
+   "AM 8 kHz",
+   "SSB/CW 2.2 kHz",
+   "four optional bandwidths"
+  ],
+  "stereo": false,
+  "power": "mains",
+  "features": [
+   "passband tuning",
+   "VOX",
+   "100 W PEP"
+  ],
+  "soundNotes": "Last Rockwell Collins ham transceiver, with passband tuning and general-coverage receive.",
+  "source": "https://www.rigpix.com/collins/kwm380.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Hallicrafters",
+  "model": "SR-160",
+  "family": "SR-160",
+  "year": "1961-1963",
+  "bands": [
+   "Ham 80-20 m"
+  ],
+  "modes": [
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "separate supply",
+  "circuit": "17 tubes",
+  "features": [
+   "150 W PEP input"
+  ],
+  "soundNotes": "Early-1960s 17-tube SSB transceiver for 80 to 20 m.",
+  "source": "https://www.rigpix.com/hallicrafters/sr160.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Swan",
+  "model": "500CX",
+  "family": "500",
+  "year": "1970",
+  "bands": [
+   "Ham 80-10 m"
+  ],
+  "modes": [
+   "AM",
+   "SSB",
+   "CW"
+  ],
+  "stereo": false,
+  "power": "separate supply",
+  "features": [
+   "about 270 W PEP output"
+  ],
+  "soundNotes": "Early-1970s Swan transceiver with AM, SSB and CW.",
+  "source": "https://www.rigpix.com/swan/500cx.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "GRE",
+  "model": "PSR-600",
+  "family": "PSR-600",
+  "year": "2007",
+  "bands": [
+   "25-54 MHz",
+   "108-174 MHz",
+   "216-512 MHz",
+   "796-960 MHz",
+   "1240-1300 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "P25 digital voice"
+  ],
+  "stereo": false,
+  "audioWatts": "1.8 W, 8 ohm",
+  "power": "12-14.4 V DC",
+  "circuit": "triple conversion (380.8 MHz, 21.4 MHz, 455 kHz IF)",
+  "features": [
+   "multi-system trunking",
+   "weather alert",
+   "spectrum sweeper"
+  ],
+  "soundNotes": "Digital trunking scanner with a 1.8 W audio amp, run from 12 V DC; receive only.",
+  "source": "https://rigpix.com/gre/psr600.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Whistler",
+  "model": "WS1065",
+  "family": "WS1065",
+  "year": "2014",
+  "bands": [
+   "25-54 MHz",
+   "108-174 MHz",
+   "216-512 MHz",
+   "764-960 MHz",
+   "1240-1300 MHz"
+  ],
+  "modes": [
+   "AM",
+   "FM",
+   "NFM",
+   "P25 digital voice"
+  ],
+  "stereo": false,
+  "audioWatts": "1.8 W, 8 ohm",
+  "power": "12-16 V DC",
+  "circuit": "triple conversion (380.8 MHz, 21.4 MHz, 455 kHz IF)",
+  "features": [
+   "trunking",
+   "spectrum sweeper",
+   "weather channels"
+  ],
+  "soundNotes": "Digital trunking scanner with a 1.8 W audio amp, run from 12-16 V DC; receive only.",
+  "source": "https://www.rigpix.com/whistler/ws1065.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Lafayette",
+  "model": "Telsat SSB-100",
+  "family": "Telsat",
+  "year": "1976",
+  "bands": [
+   "CB 23 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "stereo": false,
+  "audioWatts": "3 W",
+  "power": "105-120 V mains or 13.8 V DC",
+  "circuit": "double conversion on AM, single on SSB; crystal-matrix channels",
+  "features": [
+   "ANL/NB",
+   "tone switch",
+   "SWR meter",
+   "clarifier +/-600 Hz",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "Japanese-built AC/DC SSB CB with a tone switch.",
+  "source": "https://www.rigpix.com/cbfreeband/lafayette_telsatssb100.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Pace",
+  "model": "CB-166",
+  "family": "CB-166",
+  "year": "1975-1976 (23 channels); 1977 on (40 channels)",
+  "bands": [
+   "CB 23 or 40 channels"
+  ],
+  "modes": [
+   "AM"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 3-8 ohm external speaker",
+  "audioWatts": "2 W, 8 ohm",
+  "power": "12 V DC",
+  "circuit": "PLL, double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "ANL/NB",
+   "PA"
+  ],
+  "soundNotes": "AM CB made first in a 23-channel and later a 40-channel version.",
+  "source": "https://www.rigpix.com/cbfreeband/pace_cb166.htm"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Royce",
+  "model": "1-641",
+  "family": "1-641",
+  "year": "1977",
+  "bands": [
+   "CB 40 channels"
+  ],
+  "modes": [
+   "AM",
+   "SSB"
+  ],
+  "bandwidths": [
+   "AM 5 kHz",
+   "SSB 2.2 kHz"
+  ],
+  "stereo": false,
+  "speakers": "3.5 mm jack for 8 ohm external speaker",
+  "audioWatts": "4 W, 8 ohm",
+  "power": "117 V mains or 13.8 V DC",
+  "circuit": "PLL, double conversion (10.695 MHz and 455 kHz IF)",
+  "features": [
+   "noise blanker",
+   "tone control",
+   "PA",
+   "clarifier +/-1.5 kHz",
+   "12 W PEP SSB"
+  ],
+  "soundNotes": "8.5 kg AC/DC SSB CB with a tone control and a 4 W audio amp.",
+  "source": "https://www.rigpix.com/cbfreeband/royce_1641.htm"
+ }
+]

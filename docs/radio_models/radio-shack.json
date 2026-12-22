@@ -1,0 +1,3070 @@
+[
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "12-587",
+  "name": "AM/FM Digital Pocket Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "12-639A",
+  "name": "AM/FM AC/DC Portable Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "12-756",
+  "name": "Multiband Portable Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "12-795",
+  "name": "Multi-Band AC/DC Portable Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "12-797",
+  "name": "AM/FM Pocket Stereo with TV Sound and Weather Band",
+  "bands": [
+   "AM",
+   "FM",
+   "TV sound",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "12-817",
+  "name": "Multiband Portable Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "120-0456",
+  "name": "Portable Multiband Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "120-0729",
+  "name": "AM/FM Compact Portable Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "1200587",
+  "name": "AM/FM Digital Pocket Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "1201518",
+  "name": "AM/FM Digital Pocket Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "1201849",
+  "name": "AM/FM Stereo Digital Pocket Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "1201480",
+  "name": "AM/FM Portable Bluetooth Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-521",
+  "name": "All-Hazards Desktop Weather Alert Radio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "Portavision 50",
+  "name": "AM/FM/TV1/TV2 Portable Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "TV1",
+   "TV2"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "12-208",
+  "name": "AM/FM Cool Cube Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "12-225",
+  "name": "Pocket FM Radio with Earbuds",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-255",
+  "name": "7 Channel SAME Weatheradio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-262",
+  "name": "Hazard Alert Radio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "12-749",
+  "name": "Sports AM/FM Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "12-796",
+  "name": "AM FM Shower Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-801",
+  "name": "AM/FM Self-Powered Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-803",
+  "name": "Multiband Self-Powered Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack",
+  "model": "1201476",
+  "name": "AM/FM/Weather Tabletop Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-239",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-240",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-251",
+  "name": "Weatheradio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-254",
+  "name": "Weatheradio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-260",
+  "name": "Bedside SAME Weatheradio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-500",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-522",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "12-258",
+  "name": "SAME Weatheradio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "1200991",
+  "name": "Weather Alert Radio",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "1200993",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "1200996",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "2000576",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "2000607",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "120-0243",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "120-0244",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "120-0246",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "1200889",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-445",
+  "name": "CB radio listed with Weatheradio (catalog 21-1573)",
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-494",
+  "name": "CB radio listed with Weatheradio (catalog 21-1589)",
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack",
+  "model": "63-1085",
+  "name": "Weather Forecaster",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1591A",
+  "name": "AM/FM LED Digital Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1627",
+  "name": "AM/FM Clock Radio with Weather Alert",
+  "bands": [
+   "AM",
+   "FM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1655",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1630",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1631",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1636",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1607",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-220",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-519",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-898",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-591",
+  "name": "Projection Clock Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "Chronosette-276",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "1201781",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "Compact AM/FM",
+  "name": "Compact AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack",
+  "model": "12-1611",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "12-934",
+  "name": "Headset Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "12-942",
+  "name": "Headset Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "12-590",
+  "name": "Headset Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "1200518",
+  "name": "AM/FM Stereo Headset Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack",
+  "model": "21-1840",
+  "name": "Personal FM Radio",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Radio Shack",
+  "model": "14-542",
+  "name": "Portable CD Boom Box with Double Cassette Recorder and AM/FM Stereo",
+  "stereo": true,
+  "features": [
+   "CD player",
+   "double cassette recorder"
+  ],
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-stereo-system.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Radio Shack",
+  "model": "CD-3318",
+  "name": "Portable CD Boom Box with Double Cassette Recorder and AM/FM Stereo",
+  "stereo": true,
+  "features": [
+   "CD player",
+   "double cassette recorder"
+  ],
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack",
+  "model": "13-1317",
+  "name": "Mini Stereo System",
+  "source": "https://www.manualslib.com/brand/radio-shack/stereo-system.html"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1278",
+  "name": "Micro Music System",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-655",
+  "name": "AM portable radio",
+  "bands": [
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-716",
+  "name": "AM-FM AC-DC portable radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Patrolman SW-60",
+  "name": "6-band portable radio",
+  "catalog": "12-779A",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-609",
+  "name": "AM/FM pocket portable radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-634A",
+  "name": "AM/FM pocket portable radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-715",
+  "name": "AM/FM integrated circuit radio",
+  "circuit": "integrated circuit",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-784",
+  "name": "water-resistant AM/FM radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Radio Shack (Realistic)",
+  "model": "120-1451",
+  "name": "stereo three AM/FM radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "21-124",
+  "name": "23-channel crystal-controlled radio",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "21-1551",
+  "name": "CB/Weatheradio",
+  "bands": [
+   "CB",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "21-1567",
+  "name": "40-channel AM/SSB CB radio",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-20",
+  "name": "FM monitor receiver",
+  "catalog": "20-101",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-22",
+  "catalog": "20-103",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "20-109",
+  "name": "programmable FM scanning receiver",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "20-112",
+  "name": "PLL synthesized VHF/UHF AM/FM receiver",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "20-116",
+  "name": "programmable AM/FM scanning receiver",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-31",
+  "catalog": "20-132",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "20-150",
+  "name": "solid-state four-band communications receiver",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Patrolman Pro-2",
+  "name": "low-high VHF monitor receiver",
+  "catalog": "20-160",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "20-127",
+  "name": "desktop programmable scanner",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-2023",
+  "catalog": "20-128",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-2024",
+  "catalog": "20-129",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-32",
+  "name": "portable scanner",
+  "catalog": "20-133",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-34",
+  "name": "programmable scanner",
+  "catalog": "20-135",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-2027",
+  "name": "programmable scanner",
+  "catalog": "20-402",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "20-301",
+  "name": "10-channel direct entry programmable scanner",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Pro-26",
+  "name": "200-channel portable scanner",
+  "catalog": "20-506",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-7",
+  "name": "stereo receiver",
+  "catalog": "31-1968",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-720",
+  "name": "stereo receiver",
+  "catalog": "31-1997",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-111",
+  "name": "stereo receiver",
+  "catalog": "31-2002A",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-730",
+  "name": "stereo receiver",
+  "catalog": "31-2003",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-47",
+  "name": "stereo receiver",
+  "catalog": "31-2057",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-85",
+  "name": "stereo receiver",
+  "catalog": "31-2061",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-235",
+  "name": "stereo receiver",
+  "catalog": "31-2065",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-21",
+  "name": "stereo receiver",
+  "catalog": "31-2071",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-2100",
+  "name": "stereo receiver",
+  "catalog": "31-2076",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "STA-78",
+  "name": "stereo receiver",
+  "catalog": "31-2077",
+  "stereo": true,
+  "bands": [
+   "AM",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TM-1001",
+  "name": "tuner",
+  "catalog": "31-1961",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TM-152",
+  "name": "AM stereo tuner",
+  "bands": [
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "MTX-120",
+  "name": "marine transceiver",
+  "catalog": "19-1050",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "HTX-100",
+  "name": "10-meter SSB/CW transceiver",
+  "catalog": "19-1101",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-9",
+  "catalog": "21-139",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-9A",
+  "catalog": "21-141",
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-30A",
+  "name": "CB base/mobile",
+  "catalog": "21-143",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-24B",
+  "name": "5-watt CB",
+  "catalog": "21-145",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-422A",
+  "name": "40-channel CB",
+  "catalog": "21-1503",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-419",
+  "name": "40-channel CB",
+  "catalog": "21-1512",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-423",
+  "name": "40-channel CB",
+  "catalog": "21-1513",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-427",
+  "name": "CB",
+  "catalog": "21-1534",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-449",
+  "name": "CB transceiver",
+  "catalog": "21-1562",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-216",
+  "name": "40-channel CB walkie-talkie",
+  "catalog": "21-1663",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-500",
+  "name": "CB",
+  "catalog": "21-400",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Navaho TRC-30",
+  "name": "CB",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-207",
+  "name": "40-channel CB walkie-talkie",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Weatheradio Timekube",
+  "name": "Weatheradio Timekube",
+  "bands": [
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/realistic/"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-106",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-135",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-136",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-137",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-147",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-148B",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-160",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-162",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-163",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-164",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-197",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-309",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-310",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-311A",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-313",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-314",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-315",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-400",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-405",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-414",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-417",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-419",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-421",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-422",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-423",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-426",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-430",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-432",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-461",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-466",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-496",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-501",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-506",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-508",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-509",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-511",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-514",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-515",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-520",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-523",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-524",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-526",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-527",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-528",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-561",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-566",
+  "name": "scanner (catalog number listed in ManualsLib scanner index)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2052",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-82",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-95",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-94",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-97",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-60",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-197",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2096",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2050",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-83",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2032",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-76",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-90",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2037",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2017",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-89",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-28",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-160",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-651",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-26",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-106",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-135",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-136",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-137",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-162",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-164",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2015",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2026",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2035",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2039",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2040",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2046",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2048",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2049",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2051",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2053",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2055",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2056",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2067",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-29",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-405",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-433",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-51",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-528",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-63",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-650",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-652",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-66",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-668",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-67",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-70",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-71",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-72",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-74",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-75",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-79",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-91",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-92",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-93",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-96",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-99",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-84",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-404",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-649",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2030",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2045",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2041",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2018",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-2054",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "PRO-54",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "PRO-2042",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "PRO-39",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "PRO-58",
+  "name": "scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Patrolman PRO-54",
+  "name": "FM Scanning Monitor Receiver",
+  "catalog": "20-123",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-424",
+  "name": "200-Channel Desktop Scanner",
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "20-521",
+  "name": "Handheld Trunking scanner (PRO-91)",
+  "source": "https://www.manualslib.com/brand/radio-shack/scanner.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "DX-350",
+  "name": "AM/FM/LW/SW1-9 12-Band Portable Receiver",
+  "bands": [
+   "AM",
+   "FM",
+   "LW",
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "DX-395",
+  "name": "FM/AM/SW1/SW2 PLL Synthesized Receiver",
+  "bands": [
+   "FM",
+   "AM",
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "DX-396",
+  "name": "AM/SW/FM Stereo PLL Portable Receiver",
+  "bands": [
+   "AM",
+   "SW",
+   "FM stereo"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "DX-397",
+  "name": "AM/FM/SW 12-Band Portable Receiver",
+  "bands": [
+   "AM",
+   "FM",
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "DX-399",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "DX-402",
+  "name": "45-Memory, Digital SSB Shortwave Receiver with AM/FM Radio",
+  "bands": [
+   "SW",
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "DX-398",
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "20-229",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "AX-190",
+  "name": "3.5-30 MHz AM CW SSB Communications Receiver",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack",
+  "model": "SX-190",
+  "name": "3.5-30 MHz AM CW SSB Communications Receiver",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-150",
+  "name": "Solid State Four Band Communications Receiver",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Radio Shack (Realistic)",
+  "model": "DX-120",
+  "name": "Solid state Four band communications receiver",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/receiver.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-234",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-225",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-241",
+  "name": "CB Walkie-Talkie",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-236",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-519",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-509",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-488",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-232",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-92",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-93",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-235",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-237",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-239",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-499",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-501",
+  "name": "40-Channel 2-Way CB Radio",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-512",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TCR-517",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-401",
+  "name": "Portable Emergency CB Radio",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-442",
+  "name": "Mobile CB Radio",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-503",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "TRC-446",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "FRS-101",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "FRS-105",
+  "name": "Family Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "FRS-106",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "FRS-108",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "Genex MK 2000",
+  "name": "15 Channel GMRS Radio",
+  "source": "https://www.manualslib.com/brand/radio-shack/two-way-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-473",
+  "name": "CB",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "HTX-200",
+  "name": "Mini Handheld Two-Meter FM Amateur Transceiver",
+  "bands": [
+   "2m FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "HTX-400",
+  "name": "Mini Handheld 70cm FM Amateur Transceiver",
+  "bands": [
+   "70cm FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack",
+  "model": "19-1102",
+  "name": "Mini Handheld Two-Meter FM Amateur Transceiver",
+  "bands": [
+   "2m FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/portable-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1610",
+  "name": "AM/FM Weather Clock Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1612",
+  "name": "AM/FM Under-Cabinet Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1613",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1614",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1615",
+  "name": "AM/FM Clock Radio with 1.8-Inch Display",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1617",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1619",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1621",
+  "name": "Big-Display AM/FM Clock Radio with Dual Alarms",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1625",
+  "name": "AM/FM Clock Radio with Digital Display",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1626",
+  "name": "Atomic Clock Radio",
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-1629",
+  "name": "AM/FM Cassette Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "CR-307",
+  "name": "AM/FM Weather Clock Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "CR-315",
+  "name": "AM/FM Clock Radio with 1.8-Inch Display",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "CR-317",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "CR-319",
+  "name": "AM/FM Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "CR-320",
+  "name": "Big-Display AM/FM Clock Radio with Dual Alarms",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "CR-329",
+  "name": "AM/FM Cassette Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Optimus)",
+  "model": "ACR-326",
+  "name": "Atomic Clock Radio",
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "Kitchenmate-102",
+  "name": "AM/FM Under-Cabinet Clock Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-603A",
+  "name": "AM/FM Portable Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-792",
+  "name": "AM/FM Pocket Radio with Built-In Alarm Clock",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-793",
+  "name": "AM/FM Pocket Radio with In-Ear Phones, Detachable Belt Clip, Stereo/Mono Switch",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-808",
+  "name": "Multiband PLL Radio with Direct Key Entry",
+  "source": "https://www.manualslib.com/brand/optimus/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Optimus)",
+  "model": "AM/FM Stereo Headset Radio",
+  "name": "AM/FM Stereo Headset Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/optimus/portable-radio.html"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack",
+  "model": "12-2156",
+  "name": "CD Player- AM/FM Car Stereo",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/car-receiver.html"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack",
+  "model": "12-2157",
+  "name": "AM/FM/CD Weather Band Car Stereo",
+  "bands": [
+   "AM",
+   "FM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/car-receiver.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Radio Shack",
+  "model": "Sirius Stratus 6",
+  "name": "RadioShack Satellite Radio",
+  "catalog": "SDSV6V1",
+  "bands": [
+   "satellite"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/car-receiver.html"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-2110",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-2114",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "120-1995",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "120-2113",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "120-2117",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "120-2152",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-2113",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-2154",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-2155",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "120-1998",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "120-2154",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "car",
+  "brand": "Radio Shack (Optimus)",
+  "model": "120-2155",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-211",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-454A",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-604A",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-605",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-916A",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-924",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Optimus)",
+  "model": "12-925",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3034",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3035",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3036",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3037",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3039",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3040",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3041",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3042",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3045",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "31-3046",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "STA-20",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "STA-795",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "STAV-3560",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "STAV-3570",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "STAV-3370",
+  "name": "stereo receiver",
+  "stereo": true,
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1275",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1277",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1279",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1287",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1291",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1292",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1293",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1294",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1295A",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "13-1296",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "home",
+  "brand": "Radio Shack (Optimus)",
+  "model": "System 731",
+  "name": "stereo system",
+  "source": "https://www.manualslib.com/brand/optimus/"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Archer)",
+  "model": "12-194",
+  "name": "Road Patrol Bike Radio",
+  "family": "Road Patrol",
+  "evidence": "search-result title only",
+  "source": "https://radiomuseum.org/r/radio_shac_am_bike_radio_12_194.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Archer)",
+  "model": "12-195",
+  "name": "Road Patrol Bike Radio",
+  "family": "Road Patrol",
+  "evidence": "search-result title only",
+  "source": "https://www.radiomuseum.org/r/radioshack_archer_road_patrol_bike_radio_12_195.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Archer)",
+  "model": "12-196",
+  "name": "Road Patrol Bike Radio",
+  "family": "Road Patrol",
+  "evidence": "search-result title only",
+  "source": "https://radiomuseum.org/r/radioshack_archer_road_patrol_bike_radio_12_196.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Archer)",
+  "model": "12-197",
+  "name": "Road Patrol - AM Bicycle Radio",
+  "family": "Road Patrol",
+  "evidence": "search-result title only",
+  "bands": [
+   "AM"
+  ],
+  "source": "https://radiomuseum.org/r/radioshack_archer_road_patrol_12_197.html"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Archer)",
+  "model": "60-4002",
+  "name": "Micro Space Patrol",
+  "family": "Space Patrol",
+  "evidence": "search-result title only",
+  "source": "https://www.radiomuseum.org/r/radioshack_archer_micro_space_patrol_60_4002.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-622",
+  "name": "Patrolman Mini",
+  "family": "Patrolman",
+  "year": "1972",
+  "evidence": "search-result title only",
+  "source": "https://www.radiomuseum.org/r/radio_shac_realistic_patrolman_mini.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-269",
+  "name": "Patrolman AM/Police 2 Band Radio",
+  "family": "Patrolman",
+  "evidence": "search-result title only",
+  "source": "https://radiomuseum.org/r/radio_shac_realistic_solid_state_am.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-629A",
+  "name": "Patrolman AM/Police 2 Band Radio",
+  "family": "Patrolman",
+  "evidence": "search-result title only",
+  "source": "https://radiomuseum.org/r/radio_shac_realistic_solid_state_am.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Flavoradio 201a",
+  "name": "Flavoradio AM-only pocket radio",
+  "family": "Flavoradio",
+  "year": "1996",
+  "power": "battery",
+  "bands": [
+   "AM"
+  ],
+  "source": "https://en.wikipedia.org/wiki/RadioShack"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Flavoradio 166",
+  "name": "Flavoradio AM-only pocket radio, five transistors",
+  "family": "Flavoradio",
+  "year": "1972",
+  "circuit": "transistor",
+  "bands": [
+   "AM"
+  ],
+  "source": "https://en.wikipedia.org/wiki/RadioShack"
+ },
+ {
+  "type": "transceiver",
+  "brand": "Radio Shack (Realistic)",
+  "model": "TRC-222",
+  "name": "40-channel CB radio",
+  "year": "circa 1993",
+  "bands": [
+   "CB"
+  ],
+  "source": "https://en.wikipedia.org/wiki/RadioShack"
+ }
+]

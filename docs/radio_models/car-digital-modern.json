@@ -1,0 +1,2609 @@
+[
+ {
+  "type": "car",
+  "brand": "Blaupunkt",
+  "model": "AS 5",
+  "family": "Autosuper",
+  "year": "1932",
+  "bands": [
+   "MW",
+   "LW"
+  ],
+  "features": [
+   "early European car radio, sold for 465 Reichsmark"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Vehicle_audio"
+ },
+ {
+  "type": "car",
+  "brand": "Blaupunkt",
+  "model": "Frankfurt",
+  "family": "city-name series",
+  "year": "1964",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "factory-fit head unit in the 1964 Mercedes-Benz W110 190c"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Vehicle_audio"
+ },
+ {
+  "type": "car",
+  "brand": "Blaupunkt",
+  "model": "London RDM126",
+  "family": "city-name series",
+  "year": "1996",
+  "bands": [
+   "FM",
+   "RDS"
+  ],
+  "stereo": true,
+  "amplifier": "4 x 30 W RMS",
+  "circuit": "CD player with RDS",
+  "features": [
+   "controls a CD multichanger"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Blaupunkt"
+ },
+ {
+  "type": "car",
+  "brand": "Becker",
+  "model": "Mexico",
+  "family": "Mexico",
+  "year": "1953",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "Variometer tuner",
+  "features": [
+   "AM/FM with Variometer tuner"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Vehicle_audio"
+ },
+ {
+  "type": "car",
+  "brand": "Becker",
+  "model": "Monte Carlo",
+  "family": "Monte Carlo",
+  "year": "1963",
+  "circuit": "solid state (no vacuum tubes)",
+  "source": "https://en.wikipedia.org/wiki/Vehicle_audio"
+ },
+ {
+  "type": "car",
+  "brand": "Mopar",
+  "model": "914HR",
+  "family": "Mopar (Philco-built)",
+  "year": "1955",
+  "circuit": "all-transistor",
+  "features": [
+   "Philco-built all-transistor radio, a $150 option on 1956 Chrysler and Imperial cars"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Vehicle_audio"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "CDX-1",
+  "family": "CDX",
+  "year": "1984",
+  "circuit": "CD player",
+  "features": [
+   "first car CD player"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Vehicle_audio"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-F1HD",
+  "family": "XDR",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "stereo": true,
+  "speakers": "none (tuner)",
+  "power": "mains",
+  "circuit": "HD Radio tuner",
+  "features": [
+   "best FM sensitivity the tester had measured",
+   "FM selectivity 30 dB better than the best conventional tuner tested",
+   "SAF7730 tuner chip picks among 16 IF filter bandwidths automatically",
+   "HD module uses an SAF3550 processor",
+   "cannot be forced to analog without a modification",
+   "slow to lock onto HD signal (Radio Survivor)",
+   "smooth HD-to-analog blend (Radio Survivor)"
+  ],
+  "soundNotes": "Outstanding FM tuner that sounds far better than conventional tuners on weak or impaired signals, but it rolls off AM treble severely; slow to lock HD with a smooth blend.",
+  "source": "https://k6sti.neocities.org/xdr-f1hd",
+  "moreSources": [
+   "https://www.radiosurvivor.com/?p=5692"
+  ]
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "DRX-601EX",
+  "family": "DRX",
+  "year": "2001",
+  "bands": [
+   "DAB"
+  ],
+  "circuit": "DAB receiver",
+  "features": [
+   "claimed as the world's first portable digital radio",
+   "began as a demonstration platform for Pure's DAB decoding chip"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke-1",
+  "family": "Evoke",
+  "year": "2002",
+  "bands": [
+   "DAB"
+  ],
+  "stereo": false,
+  "speakers": "one 3-inch speaker (optional add-on second speaker for stereo)",
+  "power": "mains only",
+  "circuit": "DAB receiver",
+  "features": [
+   "first mass-market DAB radio under 100 pounds",
+   "blonde wood and brushed chrome cabinet"
+  ],
+  "soundNotes": "A single 3-inch speaker behind a perforated screen; a review praised it as sounding amazing for a portable.",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke-2",
+  "family": "Evoke",
+  "year": "2003",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "two built-in speakers (stereo)",
+  "power": "mains or batteries",
+  "circuit": "DAB/FM receiver",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke-1S",
+  "family": "Evoke",
+  "year": "2007",
+  "bands": [
+   "DAB"
+  ],
+  "circuit": "DAB receiver",
+  "features": [
+   "OLED display",
+   "improved sound over the Evoke-1XT"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "PocketDAB 1000",
+  "family": "PocketDAB",
+  "year": "2003",
+  "bands": [
+   "DAB"
+  ],
+  "speakers": "none (headphones)",
+  "power": "battery",
+  "circuit": "DAB receiver",
+  "features": [
+   "world's first pocket digital radio"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "One",
+  "family": "One",
+  "year": "2006",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "circuit": "DAB/FM receiver",
+  "features": [
+   "budget DAB radio under 50 pounds"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Oasis",
+  "family": "Oasis",
+  "year": "2005",
+  "bands": [
+   "DAB"
+  ],
+  "circuit": "DAB receiver",
+  "features": [
+   "IP65 weatherproof"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Sensia",
+  "family": "Sensia",
+  "year": "2009",
+  "bands": [
+   "DAB",
+   "FM",
+   "Internet radio"
+  ],
+  "circuit": "DAB/FM and Wi-Fi internet radio (US model: HD Radio instead of DAB)",
+  "features": [
+   "first high-resolution touchscreen digital radio"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Sangean",
+  "model": "HDR-16",
+  "family": "HDR",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "stereo": true,
+  "speakers": "two 2.5-inch front-facing speakers",
+  "power": "four C cells or 7.5 V DC adapter",
+  "circuit": "HD Radio portable",
+  "features": [
+   "quick HD seek",
+   "sensitive on FM",
+   "AM sensitivity better than similar digital radios"
+  ],
+  "soundNotes": "Sounds especially good on spoken word, though without the rich fidelity of larger portables like the Tecsun S-8800.",
+  "source": "https://swling.com/blog/2018/01/a-review-of-the-sangean-hdr-16-am-fm-hd-radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Sangean",
+  "model": "HDR-14",
+  "family": "HDR",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "speakers": "one speaker",
+  "circuit": "HD Radio portable",
+  "soundNotes": "Has only one speaker, so fidelity is expected to fall short of the two-speaker HDR-16.",
+  "source": "https://swling.com/blog/2018/01/a-review-of-the-sangean-hdr-16-am-fm-hd-radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Delphi",
+  "model": "RoadyXT",
+  "family": "Roady (XM)",
+  "year": "2005",
+  "bands": [
+   "XM satellite"
+  ],
+  "speakers": "none (feeds car radio)",
+  "power": "car 12V",
+  "circuit": "XM satellite receiver",
+  "features": [
+   "sends audio to car radio by FM transmitter or line-out jack"
+  ],
+  "source": "https://www.engadget.com/2005-10-11-delphi-roadyxt-xm-receiver-reviewed.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Delphi",
+  "model": "SkyFi3",
+  "family": "SkyFi (XM)",
+  "year": "2007",
+  "bands": [
+   "XM satellite"
+  ],
+  "speakers": "none (feeds car or home stereo)",
+  "circuit": "XM satellite receiver",
+  "features": [
+   "built-in FM modulator to the car radio",
+   "optional FM Direct adapter for best connection",
+   "2.8-inch monochrome screen"
+  ],
+  "soundNotes": "Reviewer used the built-in FM modulator into the car radio and found it worked better with the charger plugged in.",
+  "source": "https://techcrunch.com/2007/05/10/delphi-skyfi3-xm-review/"
+ },
+ {
+  "type": "digital",
+  "brand": "Sirius",
+  "model": "Stiletto SL100",
+  "family": "Stiletto",
+  "year": "2000s",
+  "bands": [
+   "Sirius satellite",
+   "Sirius over Wi-Fi"
+  ],
+  "speakers": "none (earbuds; antenna built into headset)",
+  "power": "battery",
+  "circuit": "portable Sirius satellite receiver and media player",
+  "features": [
+   "built-in FM transmitter to car radio, with occasional interference",
+   "Wi-Fi streaming of Sirius with audible compression"
+  ],
+  "soundNotes": "Wi-Fi audio was surprisingly good though compression was noticeable; the FM transmitter worked but sometimes picked up interference.",
+  "source": "https://technofile.com/articles/sirius_stiletto.asp"
+ },
+ {
+  "type": "digital",
+  "brand": "Sirius",
+  "model": "Starmate4",
+  "family": "Starmate",
+  "year": "2006",
+  "bands": [
+   "Sirius satellite"
+  ],
+  "speakers": "none (feeds car radio)",
+  "circuit": "Sirius plug-and-play receiver",
+  "features": [
+   "built-in 100-channel wireless FM transmitter",
+   "vehicle dock",
+   "44-minute replay"
+  ],
+  "source": "https://www.ecoustics.com/products/sirius-new-line-radios"
+ },
+ {
+  "type": "digital",
+  "brand": "Sirius",
+  "model": "Starmate3",
+  "family": "Starmate",
+  "year": "2006",
+  "bands": [
+   "Sirius satellite"
+  ],
+  "speakers": "none (feeds car radio)",
+  "circuit": "Sirius plug-and-play receiver",
+  "features": [
+   "built-in 100-channel wireless FM transmitter",
+   "vehicle dock"
+  ],
+  "source": "https://www.ecoustics.com/products/sirius-new-line-radios"
+ },
+ {
+  "type": "digital",
+  "brand": "Sirius",
+  "model": "Sportster3",
+  "family": "Sportster",
+  "year": "2006",
+  "bands": [
+   "Sirius satellite"
+  ],
+  "speakers": "none (feeds car radio)",
+  "circuit": "Sirius plug-and-play receiver",
+  "features": [
+   "built-in 100-channel wireless FM transmitter",
+   "vehicle dock with suction cup mount"
+  ],
+  "source": "https://www.ecoustics.com/products/sirius-new-line-radios"
+ },
+ {
+  "type": "digital",
+  "brand": "Sirius",
+  "model": "Stratus",
+  "family": "Stratus",
+  "year": "2006",
+  "bands": [
+   "Sirius satellite"
+  ],
+  "speakers": "none (feeds car radio)",
+  "circuit": "Sirius plug-and-play receiver",
+  "features": [
+   "built-in 100-channel wireless FM transmitter",
+   "universal docking",
+   "lowest-priced Sirius plug-and-play at $59.99"
+  ],
+  "source": "https://www.ecoustics.com/products/sirius-new-line-radios"
+ },
+ {
+  "type": "digital",
+  "brand": "Sirius",
+  "model": "SUBX1",
+  "family": "Plug & Play Boombox",
+  "year": "2006",
+  "bands": [
+   "Sirius satellite (with docked receiver)"
+  ],
+  "stereo": true,
+  "speakers": "2.1 speaker system",
+  "amplifier": "3-channel amplifier",
+  "power": "mains or batteries",
+  "circuit": "boombox dock for Sirius plug-and-play receivers",
+  "features": [
+   "aux input",
+   "headphone jack"
+  ],
+  "source": "https://www.ecoustics.com/products/sirius-new-line-radios"
+ },
+ {
+  "type": "car",
+  "brand": "Alpine",
+  "model": "7909",
+  "family": "7900 series",
+  "year": "1989",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "circuit": "CD receiver with dual DACs",
+  "features": [
+   "CD Straight mode bypasses bass, treble, balance and fader",
+   "4-volt preamp outputs for low noise",
+   "list price $1,200",
+   "Anniversary Edition re-introduced in 1998"
+  ],
+  "soundNotes": "Alpine's flagship CD receiver, best known for its sound quality; dual DACs and a tone-bypass mode.",
+  "source": "https://www.alpine-usa.com/company/press/2009/alpines-7909-nabs-best-evertm-cd-receiver-award",
+  "yearNote": "Alpine Australia's heritage page dates it to 1991",
+  "moreSources": [
+   "https://alpine.com.au/heritage"
+  ]
+ },
+ {
+  "type": "car",
+  "brand": "Alpine",
+  "model": "CM-630",
+  "family": "CM",
+  "year": "1980s",
+  "features": [
+   "factory radio fitted to the Lamborghini Countach"
+  ],
+  "source": "https://alpine.com.au/heritage"
+ },
+ {
+  "type": "car",
+  "brand": "Alpine",
+  "model": "iLX-107",
+  "family": "iLX",
+  "year": "2017",
+  "features": [
+   "first aftermarket wireless Apple CarPlay receiver"
+  ],
+  "source": "https://alpine.com.au/heritage"
+ },
+ {
+  "type": "car",
+  "brand": "Becker",
+  "model": "Nürburg",
+  "family": "Nurburg",
+  "year": "1950s",
+  "circuit": "vacuum tube",
+  "features": [
+   "station keys (mechanical station memories)"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Harman_Becker_Automotive_Systems"
+ },
+ {
+  "type": "car",
+  "brand": "Motorola",
+  "model": "5T71",
+  "family": "Motorola car radio",
+  "year": "1930",
+  "features": [
+   "one of the world's first commercially successful car radios"
+  ],
+  "source": "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/sound-motion.html"
+ },
+ {
+  "type": "car",
+  "brand": "Bose",
+  "model": "Delco-GM/Bose Music System (RPO UU8), 1983 Cadillac Seville",
+  "family": "Delco-GM/Bose",
+  "year": "1983",
+  "stereo": true,
+  "speakers": "4 speakers, each with its own amplifier; amplified speakers replace the rear parcel-shelf speakers and are added to the front doors",
+  "amplifier": "4 x 25 W, one amplifier inside each speaker",
+  "features": [
+   "separate equalization for each speaker, tuned to each car model",
+   "no balance control or graphic equalizer",
+   "$895 option; also on 1983 Eldorado, Riviera and Toronado"
+  ],
+  "soundNotes": "Each of the four speakers had its own 25-watt amplifier and its own equalization tuned for the car, giving strong front-seat imaging.",
+  "source": "https://eightiescars.com/2025/07/17/80s-car-stereos-the-bose/",
+  "moreSources": [
+   "https://ht4100.com/radios.html"
+  ]
+ },
+ {
+  "type": "car",
+  "brand": "Bose",
+  "model": "Delco-GM/Bose Music System (RPO UU8), 1984 Corvette",
+  "family": "Delco-GM/Bose",
+  "year": "1984",
+  "stereo": true,
+  "speakers": "4 amplified speakers",
+  "amplifier": "4 x 25 W, one per speaker",
+  "features": [
+   "ordered by 85 percent of 1984 Corvette buyers"
+  ],
+  "source": "https://eightiescars.com/2025/07/17/80s-car-stereos-the-bose/"
+ },
+ {
+  "type": "car",
+  "brand": "Delco",
+  "model": "Symphony Sound cassette (RPO UU6), Cadillac",
+  "family": "Delco 2000",
+  "year": "1984",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "circuit": "Delco 2000 receiver with Symphony Sound auto-reverse cassette",
+  "amplifier": "internal amplifier",
+  "features": [
+   "5-band graphic equalizer"
+  ],
+  "source": "https://ht4100.com/radios.html"
+ },
+ {
+  "type": "car",
+  "brand": "Delco",
+  "model": "Digital-display radio (UP2), 1977 Cadillac",
+  "family": "Delco",
+  "year": "1977",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "mechanically tuned AM/FM with bridged-audio IC",
+  "features": [
+   "no seek or scan",
+   "shows time, date and elapsed time"
+  ],
+  "source": "https://ht4100.com/radios.html"
+ },
+ {
+  "type": "car",
+  "brand": "Mark Levinson",
+  "model": "Premium Sound System, Lexus SC430",
+  "family": "Lexus",
+  "year": "2000s",
+  "features": [
+   "standard equipment in Lexus' first sport convertible"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mark_Levinson_Audio_Systems"
+ },
+ {
+  "type": "car",
+  "brand": "Mark Levinson",
+  "model": "Reference Surround, Lexus LS460",
+  "family": "Lexus",
+  "year": "2006",
+  "features": [
+   "surround sound system"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mark_Levinson_Audio_Systems"
+ },
+ {
+  "type": "car",
+  "brand": "Mark Levinson",
+  "model": "5.1 surround system, Toyota Crown Majesta",
+  "family": "Toyota",
+  "year": "2004",
+  "features": [
+   "first Mark Levinson 5.1 surround car system"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mark_Levinson_Audio_Systems"
+ },
+ {
+  "type": "car",
+  "brand": "Mark Levinson",
+  "model": "Audio System, Lexus GX550",
+  "family": "Lexus",
+  "year": "2026",
+  "speakers": "21 speakers",
+  "source": "https://en.wikipedia.org/wiki/Mark_Levinson_Audio_Systems"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "KP-333",
+  "family": "KP",
+  "year": "1972",
+  "stereo": true,
+  "circuit": "cassette tape car stereo",
+  "features": [
+   "Mazda-recommended option for the Familia"
+  ],
+  "source": "https://global.pioneer/en/corp/info/history/chronology/archives/1968/"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "QP-444",
+  "family": "QP",
+  "year": "1973",
+  "circuit": "four-channel car stereo",
+  "features": [
+   "four-channel (quadraphonic) playback"
+  ],
+  "source": "https://global.pioneer/en/corp/info/history/chronology/archives/1968/"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "KP-55G",
+  "family": "KP",
+  "year": "1975",
+  "stereo": true,
+  "circuit": "component car stereo (cassette deck)",
+  "features": [
+   "world's first component car stereo",
+   "paired with GM-30 and GM-10 amplifiers"
+  ],
+  "source": "https://global.pioneer/en/corp/info/history/chronology/archives/1968/"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "KP-8005",
+  "family": "KP Supertuner",
+  "year": "1977",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "circuit": "cassette car stereo with SUPERTUNER",
+  "features": [
+   "SUPERTUNER tuner",
+   "KP-8005FF fitted as standard to 1979 Fords built in Japan"
+  ],
+  "source": "https://global.pioneer/en/corp/info/history/chronology/archives/1968/"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "KP-292",
+  "family": "KP",
+  "year": "1976",
+  "stereo": true,
+  "circuit": "cassette tape car stereo",
+  "features": [
+   "approved by Rolls-Royce in 1979 with the TS-106 speaker"
+  ],
+  "source": "https://global.pioneer/en/corp/info/history/chronology/archives/1968/"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "TP-F85",
+  "family": "TP",
+  "year": "1968",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "car stereo with built-in FM tuner",
+  "source": "https://global.pioneer/en/corp/info/history/chronology/archives/1968/"
+ },
+ {
+  "type": "car",
+  "brand": "Nakamichi",
+  "model": "TD-1200",
+  "family": "TD",
+  "year": "1983",
+  "stereo": true,
+  "circuit": "auto-reverse tuner cassette deck",
+  "features": [
+   "Dolby B and Dolby C noise reduction",
+   "auto playback azimuth correction",
+   "2-position tape equalization",
+   "list price $1,300"
+  ],
+  "source": "https://www.naks.com/nakamichi/td-1200.html"
+ },
+ {
+  "type": "car",
+  "brand": "Clarion",
+  "model": "A-214",
+  "family": "A",
+  "year": "1948",
+  "features": [
+   "first car radio in Japan"
+  ],
+  "source": "http://archive.clarion.com/gb/en/newstopics/index_2003/030702_05/"
+ },
+ {
+  "type": "car",
+  "brand": "Clarion",
+  "model": "CA-802",
+  "family": "CA",
+  "year": "1963",
+  "stereo": true,
+  "features": [
+   "first car stereo set in Japan"
+  ],
+  "source": "http://archive.clarion.com/gb/en/newstopics/index_2003/030702_05/"
+ },
+ {
+  "type": "car",
+  "brand": "Clarion",
+  "model": "PE-801",
+  "family": "PE",
+  "year": "1968",
+  "stereo": true,
+  "circuit": "cassette car stereo",
+  "features": [
+   "first cassette car stereo in Japan"
+  ],
+  "source": "http://archive.clarion.com/gb/en/newstopics/index_2003/030702_05/"
+ },
+ {
+  "type": "car",
+  "brand": "Clarion",
+  "model": "PE-666",
+  "family": "PE",
+  "year": "1971",
+  "circuit": "auto-reverse cassette player",
+  "features": [
+   "world's first auto-reverse car cassette player"
+  ],
+  "source": "http://archive.clarion.com/gb/en/newstopics/index_2003/030702_05/"
+ },
+ {
+  "type": "car",
+  "brand": "Clarion",
+  "model": "DAC2000",
+  "family": "DAC",
+  "year": "1984",
+  "circuit": "DAT (digital audio tape) player",
+  "features": [
+   "world's first car DAT player"
+  ],
+  "source": "http://archive.clarion.com/gb/en/newstopics/index_2003/030702_05/"
+ },
+ {
+  "type": "car",
+  "brand": "Clarion",
+  "model": "DXZ928R",
+  "family": "DXZ",
+  "year": "2002",
+  "circuit": "CD head unit",
+  "features": [
+   "first head unit with Dolby Pro Logic II"
+  ],
+  "source": "http://archive.clarion.com/gb/en/newstopics/index_2003/030702_05/"
+ },
+ {
+  "type": "car",
+  "brand": "Becker",
+  "model": "Europa",
+  "family": "Europa",
+  "year": "1968",
+  "stereo": true,
+  "features": [
+   "first car stereo"
+  ],
+  "source": "https://www.whathifi.com/us/features/13-car-audio-milestones-am-to-mp3",
+  "yearNote": "some other histories say 1969"
+ },
+ {
+  "type": "car",
+  "brand": "Ford",
+  "model": "Mach 460, Mustang",
+  "family": "Mach",
+  "year": "1990s-2000s",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "8 speakers (lower doors and rear)",
+  "amplifier": "460 W total, two amplifiers in the trunk",
+  "circuit": "six-disc CD receiver",
+  "source": "https://www.mustangforums.com/how-tos/a/ford-mustang-gt-1996-2004-factory-sound-system-information-405009"
+ },
+ {
+  "type": "car",
+  "brand": "Ford",
+  "model": "Base Mustang GT stereo",
+  "family": "Ford factory",
+  "year": "1996-2002",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "4 speakers",
+  "amplifier": "80 W",
+  "circuit": "AM/FM/CD",
+  "source": "https://www.mustangforums.com/how-tos/a/ford-mustang-gt-1996-2004-factory-sound-system-information-405009"
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Google Home",
+  "family": "Google Home",
+  "year": "2016",
+  "speakers": "one 2-inch high-excursion driver plus two 2-inch passive radiators",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "passive radiators for bass",
+   "2 far-field microphones"
+  ],
+  "soundNotes": "A 2-inch driver with twin passive radiators; Wired called it richer and brighter than the original Echo.",
+  "source": "https://support.google.com/googlenest/answer/7072284?hl=en",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Home Mini",
+  "family": "Google Home",
+  "year": "2017",
+  "stereo": false,
+  "speakers": "one 40 mm driver",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "360-degree sound"
+  ],
+  "source": "https://support.google.com/googlenest/answer/7072284?hl=en",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Home Max",
+  "family": "Google Home",
+  "year": "2017",
+  "stereo": true,
+  "speakers": "two 4.5-inch (114 mm) dual voice-coil woofers and two 0.7-inch (18 mm) tweeters",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "Smart Sound adaptive room tuning",
+   "6 far-field microphones"
+  ],
+  "source": "https://support.google.com/googlenest/answer/7072284?hl=en",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Nest Mini",
+  "family": "Nest",
+  "year": "2019",
+  "stereo": false,
+  "speakers": "one 40 mm driver",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "360-degree sound",
+   "larger speaker than the Home Mini"
+  ],
+  "source": "https://support.google.com/googlenest/answer/7072284?hl=en",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Nest Audio",
+  "family": "Nest",
+  "year": "2020",
+  "stereo": false,
+  "speakers": "75 mm woofer and 19 mm tweeter",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "source": "https://support.google.com/googlenest/answer/7072284?hl=en",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Nest Hub Max",
+  "family": "Nest",
+  "year": "2019",
+  "speakers": "two 18 mm tweeters and one 75 mm rear-facing woofer",
+  "amplifier": "2 x 10 W tweeters, 30 W woofer",
+  "power": "mains",
+  "circuit": "smart display",
+  "source": "https://support.google.com/googlenest/answer/7072284?hl=en",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Google Home Speaker",
+  "family": "Google Home",
+  "year": "2026",
+  "speakers": "one 58 mm full-range driver",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "omni-directional sound",
+   "can pair with Google TV for surround"
+  ],
+  "source": "https://support.google.com/googlenest/answer/7072284?hl=en",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "HomePod (1st generation)",
+  "family": "HomePod",
+  "year": "2018",
+  "speakers": "seven tweeters in the base and a 4-inch woofer",
+  "power": "mains",
+  "circuit": "Apple A8 smart speaker",
+  "features": [
+   "beamforming",
+   "automatic acoustic calibration",
+   "six microphones"
+  ],
+  "source": "https://en.wikipedia.org/wiki/HomePod"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "HomePod (2nd generation)",
+  "family": "HomePod",
+  "year": "2023",
+  "speakers": "five tweeters and a woofer",
+  "power": "mains",
+  "circuit": "Apple S7 smart speaker",
+  "features": [
+   "stereo pair only with another 2nd-generation HomePod"
+  ],
+  "source": "https://en.wikipedia.org/wiki/HomePod"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "HomePod mini",
+  "family": "HomePod",
+  "year": "2020",
+  "speakers": "one full-range driver and two passive radiators",
+  "power": "mains",
+  "circuit": "smart speaker",
+  "features": [
+   "acoustic waveguide for 360-degree sound",
+   "computational audio for real-time tuning",
+   "four microphones",
+   "stereo pair capable"
+  ],
+  "source": "https://support.apple.com/en-nz/111914"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "HomePod mini 2",
+  "family": "HomePod",
+  "speakers": "one full-range driver and two passive radiators",
+  "power": "mains",
+  "circuit": "smart speaker",
+  "features": [
+   "acoustic waveguide for 360-degree sound",
+   "computational audio for real-time tuning",
+   "three microphones",
+   "stereo pair capable"
+  ],
+  "source": "https://www.apple.com/au/homepod-mini/specs"
+ },
+ {
+  "type": "modern",
+  "brand": "Amazon",
+  "model": "Echo (1st generation)",
+  "family": "Echo",
+  "year": "2014",
+  "speakers": "2.5-inch woofer and 2-inch tweeter",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "seven-microphone array"
+  ],
+  "soundNotes": "Its larger tweeter made it better than the 2nd-generation Echo on spoken word and a cappella vocals, but weaker on bass.",
+  "source": "https://www.aftvnews.com/amazon-echo-2nd-gen-review/",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Amazon_Echo"
+  ]
+ },
+ {
+  "type": "modern",
+  "brand": "Amazon",
+  "model": "Echo (2nd generation)",
+  "family": "Echo",
+  "year": "2017",
+  "speakers": "2.5-inch woofer and 0.6-inch tweeter",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "soundNotes": "Richer, fuller sound with noticeably more bass than the original, but less clear on voices.",
+  "source": "https://www.aftvnews.com/amazon-echo-2nd-gen-review/"
+ },
+ {
+  "type": "modern",
+  "brand": "Amazon",
+  "model": "Echo Dot (1st generation)",
+  "family": "Echo Dot",
+  "year": "2016",
+  "speakers": "small built-in speaker",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "designed to be connected to external speakers because its own speaker is small"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Amazon_Echo"
+ },
+ {
+  "type": "modern",
+  "brand": "Amazon",
+  "model": "Echo Studio",
+  "family": "Echo",
+  "year": "2019",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "Dolby Atmos compatible",
+   "the biggest and loudest Alexa speaker at launch"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Amazon_Echo"
+ },
+ {
+  "type": "modern",
+  "brand": "Amazon",
+  "model": "Echo Plus (1st generation)",
+  "family": "Echo",
+  "year": "2017",
+  "power": "mains",
+  "circuit": "Wi-Fi smart speaker",
+  "features": [
+   "Dolby sound",
+   "seven far-field microphones"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Amazon_Echo"
+ },
+ {
+  "type": "modern",
+  "brand": "Sonos",
+  "model": "Play:1",
+  "family": "Play",
+  "year": "2013",
+  "speakers": "one mid-woofer and one tweeter",
+  "amplifier": "two Class-D amplifiers",
+  "power": "mains",
+  "circuit": "Wi-Fi speaker",
+  "features": [
+   "stereo pairing with a second Play:1",
+   "Trueplay room tuning"
+  ],
+  "soundNotes": "Reviewers called its sound larger than life for its size.",
+  "source": "https://en.wikipedia.org/wiki/Play:1"
+ },
+ {
+  "type": "modern",
+  "brand": "Sonos",
+  "model": "Play:5 (1st generation)",
+  "family": "Play",
+  "year": "2009",
+  "speakers": "two tweeters, two mid drivers and a subwoofer",
+  "amplifier": "five Class-D amplifiers",
+  "power": "mains",
+  "circuit": "Wi-Fi speaker",
+  "source": "https://en.wikipedia.org/wiki/Play:5"
+ },
+ {
+  "type": "modern",
+  "brand": "Sonos",
+  "model": "Play:5 (2nd generation)",
+  "family": "Play",
+  "year": "2015",
+  "speakers": "three tweeters and three mid-woofers in a phased array",
+  "amplifier": "six Class-D amplifiers",
+  "power": "mains",
+  "circuit": "Wi-Fi speaker",
+  "features": [
+   "Trueplay room tuning",
+   "stereo pairing"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Play:5"
+ },
+ {
+  "type": "modern",
+  "brand": "Sonos",
+  "model": "Era 300",
+  "family": "Era",
+  "year": "2023",
+  "power": "mains",
+  "circuit": "Wi-Fi speaker",
+  "features": [
+   "spatial audio support"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sonos"
+ },
+ {
+  "type": "modern",
+  "brand": "Bose",
+  "model": "SoundLink Mini",
+  "family": "SoundLink",
+  "year": "2013",
+  "speakers": "two full-range drivers facing front plus two passive bass radiators facing opposite directions",
+  "power": "rechargeable battery (about 7 hours)",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "passive radiators for bass"
+  ],
+  "soundNotes": "Reviewer called it the best-sounding compact Bluetooth speaker, with extraordinary bass for its size and no audible distortion at top volume.",
+  "source": "https://www.laptopmag.com/reviews/accessories/bose-soundlink-mini"
+ },
+ {
+  "type": "modern",
+  "brand": "Ultimate Ears",
+  "model": "UE Boom",
+  "family": "Boom",
+  "year": "2013",
+  "speakers": "two drivers and two passive radiators",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "360-degree sound"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ultimate_Ears"
+ },
+ {
+  "type": "modern",
+  "brand": "Ultimate Ears",
+  "model": "UE Boom 2",
+  "family": "Boom",
+  "speakers": "360-degree driver layout",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "360-degree sound",
+   "IPX7 waterproof"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ultimate_Ears"
+ },
+ {
+  "type": "modern",
+  "brand": "Ultimate Ears",
+  "model": "UE Boom 3",
+  "family": "Boom",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "360-degree sound",
+   "IP67 waterproof, floats"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ultimate_Ears"
+ },
+ {
+  "type": "modern",
+  "brand": "Ultimate Ears",
+  "model": "UE Megaboom",
+  "family": "Boom",
+  "speakers": "performance drivers and two passive radiators",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth speaker with DSP",
+  "features": [
+   "360-degree sound",
+   "advanced digital signal processing",
+   "IPX7 waterproof"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ultimate_Ears"
+ },
+ {
+  "type": "modern",
+  "brand": "Ultimate Ears",
+  "model": "UE Wonderboom",
+  "family": "Boom",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "360-degree sound",
+   "IPX7 waterproof, floats"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ultimate_Ears"
+ },
+ {
+  "type": "modern",
+  "brand": "Ultimate Ears",
+  "model": "UE Hyperboom",
+  "family": "Boom",
+  "speakers": "drivers plus two passive radiators",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "270-degree sound",
+   "adaptive EQ",
+   "IPX4"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ultimate_Ears"
+ },
+ {
+  "type": "modern",
+  "brand": "Beats",
+  "model": "Pill (2012)",
+  "family": "Pill",
+  "year": "2012",
+  "power": "rechargeable battery, Micro USB",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "aptX codec"
+  ],
+  "soundNotes": "A reviewer felt its sound quality did not justify the $200 price.",
+  "source": "https://en.wikipedia.org/wiki/Beats_Pill"
+ },
+ {
+  "type": "modern",
+  "brand": "Beats",
+  "model": "Pill+",
+  "family": "Pill",
+  "year": "2015",
+  "speakers": "includes tweeters (best heard when lined up with the ears)",
+  "power": "rechargeable battery (12 hours)",
+  "circuit": "Bluetooth speaker",
+  "soundNotes": "Clean, balanced sound per PC Magazine, but critics said it lacked power and bass depth for its price.",
+  "source": "https://en.wikipedia.org/wiki/Beats_Pill"
+ },
+ {
+  "type": "modern",
+  "brand": "Beats",
+  "model": "Pill (2024)",
+  "family": "Pill",
+  "year": "2024",
+  "stereo": false,
+  "speakers": "upward-angled drivers",
+  "power": "rechargeable battery (24 hours)",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "lossless audio input over USB-C",
+   "mono output"
+  ],
+  "soundNotes": "Clear, fairly loud and tuned for current pop, with mono output.",
+  "source": "https://en.wikipedia.org/wiki/Beats_Pill"
+ },
+ {
+  "type": "modern",
+  "brand": "Marshall",
+  "model": "Stanmore II",
+  "family": "Stanmore",
+  "speakers": "one woofer and two tweeters",
+  "amplifier": "one 50 W Class D amplifier for the woofer, two 15 W Class D amplifiers for the tweeters",
+  "power": "mains",
+  "circuit": "Bluetooth 5.0 speaker",
+  "features": [
+   "aptX codec",
+   "3.5 mm and RCA inputs"
+  ],
+  "soundNotes": "Generally pleasant tonal balance with a narrow stereo image; the bass becomes limited and distorted at maximum volume.",
+  "source": "https://www.dxomark.com/marshall-stanmore-ii-speaker-review-classic-in-form-versatile-in-function"
+ },
+ {
+  "type": "modern",
+  "brand": "Anker Soundcore",
+  "model": "SoundCore 2",
+  "family": "SoundCore",
+  "year": "2017",
+  "speakers": "two 6 W drivers",
+  "power": "rechargeable battery (about 24 hours)",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "BassUp bass enhancement"
+  ],
+  "soundNotes": "Clear mids and highs with some deep lows, though not for audiophiles.",
+  "source": "https://www.androidheadlines.com/2017/05/anker-soundcore-2-portable-bluetooth-speaker-review.html"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "EarPods",
+  "family": "EarPods",
+  "year": "2012",
+  "speakers": "earbuds (no seal, open fit)",
+  "power": "wired, 3.5 mm",
+  "circuit": "wired earbuds",
+  "features": [
+   "vent ports on the buds",
+   "do not seal the ear canal"
+  ],
+  "soundNotes": "Smoother, fuller sound than Apple's earlier thin, tinny buds, with more bass and low mids, but cymbals lack crisp bite.",
+  "source": "https://www.engadget.com/2012/09/18/apple-earpods-review/"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "AirPods (1st generation)",
+  "family": "AirPods",
+  "year": "2016",
+  "speakers": "earbuds",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth earbuds, Apple W1 chip",
+  "source": "https://en.wikipedia.org/wiki/AirPods"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "AirPods (3rd generation)",
+  "family": "AirPods",
+  "year": "2021",
+  "speakers": "earbuds",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth earbuds",
+  "features": [
+   "spatial audio and Dolby Atmos support",
+   "shorter stems"
+  ],
+  "source": "https://en.wikipedia.org/wiki/AirPods"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "AirPods 4",
+  "family": "AirPods",
+  "year": "2024",
+  "speakers": "earbuds",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth earbuds, Apple H2 chip",
+  "features": [
+   "redesigned speakers",
+   "higher-end version has active noise cancellation"
+  ],
+  "source": "https://en.wikipedia.org/wiki/AirPods"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "iPhone 7",
+  "family": "iPhone",
+  "year": "2016",
+  "stereo": true,
+  "speakers": "stereo speakers",
+  "power": "battery",
+  "circuit": "phone",
+  "features": [
+   "two times louder than iPhone 6s",
+   "wider dynamic range"
+  ],
+  "source": "https://www.apple.com/uk/newsroom/2016/09/07Apple-Introduces-iPhone-7-iPhone-7-Plus-The-Best-Most-Advanced-iPhone-Ever/"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "MacBook Pro 16-inch (2019)",
+  "family": "MacBook Pro",
+  "year": "2019",
+  "speakers": "six-speaker system with force-cancelling woofers (dual opposed drivers)",
+  "power": "battery or mains",
+  "circuit": "laptop",
+  "features": [
+   "force-cancelling woofers reduce vibration distortion",
+   "bass half an octave deeper than before"
+  ],
+  "source": "https://www.apple.com/newsroom/2019/11/apple-introduces-16-inch-macbook-pro-the-worlds-best-pro-notebook/"
+ },
+ {
+  "type": "digital",
+  "brand": "Boston Acoustics",
+  "model": "Recepter Radio HD",
+  "family": "Recepter",
+  "year": "2006",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "stereo": true,
+  "speakers": "main cabinet speaker plus a separate second speaker for stereo",
+  "circuit": "HD Radio tabletop",
+  "features": [
+   "bass trim control in setup menu",
+   "HD indicator blinks about five seconds before HD lock",
+   "detachable wire FM antenna on F connector",
+   "impressive AM selectivity",
+   "front-end sensitivity could be better"
+  ],
+  "soundNotes": "Big, sometimes heavy bass balanced by crisp highs; takes about five seconds to lock HD, and blending was jarring on stations that lacked analog delay.",
+  "source": "https://www.radioworld.com/columns-and-views/hd-tabletop-received-with-eagerness"
+ },
+ {
+  "type": "digital",
+  "brand": "Radiosophy",
+  "model": "HD100",
+  "family": "HD",
+  "year": "2000s",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "stereo": true,
+  "speakers": "two small speakers about 8 inches apart",
+  "power": "120 V AC only",
+  "circuit": "HD Radio tabletop",
+  "features": [
+   "HD lock after about 5 seconds",
+   "telescopic FM rod antenna",
+   "AM loop antenna performance disappointing",
+   "price $99.95"
+  ],
+  "soundNotes": "Sounds good but without thundering bass or sizzling highs; analog-to-digital transitions were mostly perfect, and AM HD turns bright and stereo once locked.",
+  "source": "https://www.radioworld.com/tech-and-gear/radiosophy-hd100-is-economical"
+ },
+ {
+  "type": "digital",
+  "brand": "Cambridge SoundWorks",
+  "model": "Radio 820HD",
+  "family": "820",
+  "year": "2000s",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "speakers": "two speakers in one enclosure",
+  "power": "mains",
+  "circuit": "HD Radio tabletop",
+  "features": [
+   "very good FM reception with the long dipole antenna",
+   "very good AM reception",
+   "HD Radio plus analog backup mode",
+   "list price $299"
+  ],
+  "soundNotes": "When it switches to HD, clarity rises dramatically: highs get crisper and bass gains depth without distortion.",
+  "source": "https://techcrunch.com/?p=7518"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S3HD",
+  "family": "XDR",
+  "year": "2007",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "speakers": "twin roughly 3-inch paper-cone drivers",
+  "power": "mains",
+  "circuit": "HD Radio tabletop",
+  "features": [
+   "shows track and artist info",
+   "price $200"
+  ],
+  "soundNotes": "Reviewer could hear the HD difference in a positive way but disliked the controls.",
+  "source": "https://gizmodo.com/first-review-of-sonys-xdr-s3hd-tabletop-hd-radio-verdi-289951"
+ },
+ {
+  "type": "digital",
+  "brand": "Insignia",
+  "model": "NS-HD01",
+  "family": "NS",
+  "year": "2009",
+  "bands": [
+   "FM",
+   "HD Radio"
+  ],
+  "speakers": "none (earbuds; earbud wire is the antenna)",
+  "power": "rechargeable battery (about 10 hours, not replaceable)",
+  "circuit": "pocket HD Radio receiver",
+  "features": [
+   "no AM band",
+   "no antenna jack",
+   "price $49.99"
+  ],
+  "soundNotes": "HD held up well even among hills and tall buildings, with some dropouts; analog was often spoiled by multipath noise that vanished in HD.",
+  "source": "https://www.radioworld.com/?p=64547"
+ },
+ {
+  "type": "digital",
+  "brand": "Pioneer",
+  "model": "Inno",
+  "family": "Inno (XM2go)",
+  "year": "2006",
+  "bands": [
+   "XM satellite"
+  ],
+  "speakers": "none (earbuds)",
+  "power": "rechargeable battery",
+  "circuit": "portable XM satellite receiver and player",
+  "features": [
+   "came with car kit and home kit",
+   "unrestricted recording of XM"
+  ],
+  "source": "https://www.engadget.com/2006-01-07-hands-on-with-the-inno-xm2go-player-from-pioneer.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Classic 2000",
+  "family": "Classic",
+  "year": "2000",
+  "bands": [
+   "DAB"
+  ],
+  "circuit": "DAB receiver",
+  "features": [
+   "Roberts' first DAB digital radio"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Gemini RD-20",
+  "family": "Gemini",
+  "year": "2000s",
+  "bands": [
+   "DAB"
+  ],
+  "circuit": "DAB receiver",
+  "features": [
+   "one of Roberts' early DAB radios"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Sports DAB 2",
+  "family": "Sports DAB",
+  "year": "2000s",
+  "bands": [
+   "DAB"
+  ],
+  "circuit": "portable DAB receiver",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Revival RD60",
+  "family": "Revival",
+  "bands": [
+   "DAB+",
+   "DAB",
+   "FM"
+  ],
+  "circuit": "DAB+/DAB/FM receiver in 1950s-style Revival cabinet",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Revival Petite",
+  "family": "Revival",
+  "year": "2020s",
+  "bands": [
+   "DAB"
+  ],
+  "circuit": "DAB receiver",
+  "features": [
+   "UK's best-selling radio in 2022"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "WM-201",
+  "family": "Stream",
+  "year": "2007",
+  "bands": [
+   "Internet radio"
+  ],
+  "circuit": "Wi-Fi internet radio",
+  "features": [
+   "Roberts' first internet radio"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Stream 83i",
+  "family": "Stream",
+  "bands": [
+   "DAB",
+   "FM",
+   "Internet radio"
+  ],
+  "circuit": "DAB/FM and internet radio",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Tivoli Audio",
+  "model": "PAL+",
+  "family": "PAL",
+  "year": "2011",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "circuit": "portable DAB/DAB+/FM receiver",
+  "source": "https://en.wikipedia.org/wiki/Tivoli_Audio"
+ },
+ {
+  "type": "digital",
+  "brand": "Tivoli Audio",
+  "model": "NetWorks",
+  "family": "NetWorks",
+  "year": "2008",
+  "bands": [
+   "Internet radio"
+  ],
+  "stereo": true,
+  "circuit": "internet radio with CD player",
+  "source": "https://en.wikipedia.org/wiki/Tivoli_Audio"
+ },
+ {
+  "type": "digital",
+  "brand": "Tivoli Audio",
+  "model": "Albergo+",
+  "family": "Albergo",
+  "year": "2013",
+  "bands": [
+   "DAB+",
+   "FM",
+   "AM"
+  ],
+  "circuit": "clock radio with Bluetooth, DAB+ variant",
+  "source": "https://en.wikipedia.org/wiki/Tivoli_Audio"
+ },
+ {
+  "type": "digital",
+  "brand": "Tivoli Audio",
+  "model": "Music System Home",
+  "family": "Music System",
+  "year": "2018",
+  "bands": [
+   "FM",
+   "DAB+",
+   "Internet radio"
+  ],
+  "circuit": "hi-fi system with Wi-Fi, Bluetooth, CD and Amazon Alexa",
+  "source": "https://en.wikipedia.org/wiki/Tivoli_Audio"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "SuperConnect",
+  "family": "Super",
+  "year": "2010s",
+  "bands": [
+   "FM",
+   "DAB",
+   "Internet radio"
+  ],
+  "speakers": "single 3.5-inch BMR (Balanced Mode Radiator) driver",
+  "amplifier": "15 W",
+  "power": "mains",
+  "circuit": "DAB/FM and Wi-Fi internet radio",
+  "features": [
+   "walnut veneer cabinet with aluminium front"
+  ],
+  "soundNotes": "No trace of harshness or brightness, and it sounds good from any source.",
+  "source": "https://www.whathifi.com/revo/superconnect/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "SuperSignal",
+  "family": "Super",
+  "year": "2010s",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "speakers": "one 3.5-inch flat-diaphragm driver with a downward-firing reflex port",
+  "amplifier": "10 W Class-D",
+  "power": "mains",
+  "circuit": "DAB/DAB+/FM receiver with Bluetooth",
+  "features": [
+   "aptX Bluetooth"
+  ],
+  "soundNotes": "A large-scale, generous, full-bodied sound for a single-speaker radio.",
+  "source": "https://www.whathifi.com/revo/supersignal/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Ruark",
+  "model": "R1 Mk3",
+  "family": "R1",
+  "year": "2010s",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "speakers": "single small driver",
+  "power": "mains, optional BackPack rechargeable battery",
+  "circuit": "DAB/FM receiver with Bluetooth",
+  "features": [
+   "aptX Bluetooth",
+   "DAB+ ready"
+  ],
+  "soundNotes": "A single-speaker radio whose sound can top some larger stereo models.",
+  "source": "https://www.whathifi.com/us/ruark-audio/r1-mk3/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Como Audio",
+  "model": "Solo",
+  "family": "Como",
+  "year": "2017",
+  "bands": [
+   "Internet radio",
+   "DAB",
+   "DAB+",
+   "Bluetooth"
+  ],
+  "speakers": "one 3-inch woofer and one 3/4-inch tweeter",
+  "amplifier": "60 W RMS",
+  "power": "mains",
+  "circuit": "Wi-Fi internet radio (DAB/DAB+ outside North America)",
+  "features": [
+   "aptX Bluetooth",
+   "designed by Tom DeVesto (Cambridge SoundWorks, Tivoli founder)"
+  ],
+  "source": "https://www.enjoythemusic.com/CES_2017/Press_Center/Como_Audio_Solo_Duetto.htm"
+ },
+ {
+  "type": "digital",
+  "brand": "Como Audio",
+  "model": "Duetto",
+  "family": "Como",
+  "year": "2017",
+  "bands": [
+   "Internet radio",
+   "DAB",
+   "DAB+",
+   "Bluetooth"
+  ],
+  "stereo": true,
+  "speakers": "more drivers than the Solo, stereo",
+  "power": "mains",
+  "circuit": "Wi-Fi internet radio, stereo",
+  "source": "https://www.enjoythemusic.com/CES_2017/Press_Center/Como_Audio_Solo_Duetto.htm"
+ },
+ {
+  "type": "digital",
+  "brand": "Grace Digital",
+  "model": "GDI-IR2000",
+  "family": "Innovator",
+  "bands": [
+   "Internet radio"
+  ],
+  "speakers": "two built-in front and rear-ported speakers",
+  "power": "mains",
+  "circuit": "Wi-Fi internet radio",
+  "features": [
+   "Pandora and NPR",
+   "10 presets"
+  ],
+  "soundNotes": "Sounds really good for its size, but not loud enough to fill a whole house.",
+  "source": "https://timexclockradio.blogspot.com/2010/12/grace-digital-wireless-internet-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sangean",
+  "model": "WFR-28",
+  "family": "WFR",
+  "year": "2010s",
+  "bands": [
+   "Internet radio",
+   "FM"
+  ],
+  "speakers": "one internal speaker",
+  "power": "mains or D cells",
+  "circuit": "Wi-Fi internet radio (Frontier Silicon) with FM-RDS",
+  "features": [
+   "very good FM tuner",
+   "RDS"
+  ],
+  "soundNotes": "Good fidelity from its internal speaker: crisp, with noticeable bass.",
+  "source": "https://swling.com/blog/2016/08/wi-fi-radio-primer-part-2-review-of-the-cc-wifi-and-sangean-wfr-28"
+ },
+ {
+  "type": "digital",
+  "brand": "C. Crane",
+  "model": "CC WiFi",
+  "family": "CC",
+  "year": "2010s",
+  "bands": [
+   "Internet radio"
+  ],
+  "power": "DC adapter only",
+  "circuit": "Wi-Fi internet radio (Reciva)",
+  "soundNotes": "Full sound for a medium room, wonderfully balanced for speech, but weak bass.",
+  "source": "https://swling.com/blog/2016/08/wi-fi-radio-primer-part-2-review-of-the-cc-wifi-and-sangean-wfr-28"
+ },
+ {
+  "type": "digital",
+  "brand": "SiriusXM",
+  "model": "Onyx Plus",
+  "family": "Onyx",
+  "bands": [
+   "SiriusXM satellite"
+  ],
+  "speakers": "none (feeds car radio or boombox)",
+  "circuit": "dock-and-play satellite receiver",
+  "features": [
+   "screen shows song, artist, album art",
+   "pause, rewind and replay"
+  ],
+  "source": "https://blog.bestbuy.ca/car-gps-satellite-radio/siriusxm-onyx-plus-and-boombox-bundle-review"
+ },
+ {
+  "type": "digital",
+  "brand": "Kenwood",
+  "model": "KTC-HR100",
+  "family": "KTC",
+  "year": "2004",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "speakers": "none (add-on tuner for a Kenwood car receiver)",
+  "circuit": "HD Radio add-on car tuner",
+  "features": [
+   "first consumer car HD Radio tuner",
+   "falls back automatically to analog FM/AM",
+   "adds multicasting to HD Radio-ready Kenwood head units"
+  ],
+  "source": "https://www.kenwood.com/jp/en/news/press_usa_20040108.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Kenwood",
+  "model": "DNX9980HD",
+  "family": "DNX",
+  "year": "2011",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "car multimedia/navigation receiver with built-in HD Radio",
+  "features": [
+   "Kenwood's first multimedia model with built-in HD Radio",
+   "list price $2,000"
+  ],
+  "source": "https://www.radioworld.com/?p=57815"
+ },
+ {
+  "type": "digital",
+  "brand": "Kenwood",
+  "model": "KDC-HD548U",
+  "family": "KDC",
+  "year": "2011",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "car CD receiver with integrated HD Radio",
+  "source": "https://www.radioworld.com/?p=57815"
+ },
+ {
+  "type": "digital",
+  "brand": "JVC",
+  "model": "KD-HDR1",
+  "family": "KD",
+  "year": "2000s",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "in-dash car receiver with built-in HD Radio tuner",
+  "features": [
+   "list price $329.95"
+  ],
+  "source": "https://www.nbcnews.com/id/wbna18596715"
+ },
+ {
+  "type": "digital",
+  "brand": "JVC",
+  "model": "KW-NT50HDT",
+  "family": "KW",
+  "year": "2011",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "car navigation receiver with HD Radio",
+  "features": [
+   "first aftermarket unit with HD Radio Artist Experience"
+  ],
+  "source": "https://www.radioworld.com/?p=57815"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "CQ-CB8901U",
+  "family": "CQ",
+  "year": "2000s",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "car disc receiver with built-in HD Radio",
+  "features": [
+   "price $199.99"
+  ],
+  "source": "https://www.nbcnews.com/id/wbna18596715"
+ },
+ {
+  "type": "digital",
+  "brand": "Alpine",
+  "model": "INA-W910",
+  "family": "INA",
+  "year": "2011",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "car audio/video/navigation receiver with built-in HD Radio",
+  "features": [
+   "Alpine's first built-in HD Radio head unit"
+  ],
+  "source": "https://www.radioworld.com/?p=57815"
+ },
+ {
+  "type": "digital",
+  "brand": "Pioneer",
+  "model": "AVIC-Z130BT",
+  "family": "AVIC",
+  "year": "2011",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "car navigation receiver with built-in HD Radio",
+  "source": "https://www.radioworld.com/?p=57815"
+ },
+ {
+  "type": "digital",
+  "brand": "Clarion",
+  "model": "CZ401",
+  "family": "CZ",
+  "year": "2011",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "circuit": "car CD receiver with built-in HD Radio",
+  "features": [
+   "list price $229"
+  ],
+  "source": "https://www.radioworld.com/?p=57815"
+ },
+ {
+  "type": "car",
+  "brand": "Mopar",
+  "model": "RAZ (1999-2001 Jeep Grand Cherokee)",
+  "family": "Mopar R-code radios",
+  "year": "1999-2001",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifier": "62 W",
+  "circuit": "AM/FM cassette and CD",
+  "features": [
+   "three-band graphic equalizer",
+   "Dolby B"
+  ],
+  "source": "https://jeepspecs.com/wj-generation/electronics-lighting/factory-radios-and-audio-systems"
+ },
+ {
+  "type": "car",
+  "brand": "Mopar",
+  "model": "RBK (2002-2004 Jeep Grand Cherokee)",
+  "family": "Mopar R-code radios",
+  "year": "2002-2004",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifier": "66 W",
+  "circuit": "AM/FM CD",
+  "features": [
+   "two-band graphic equalizer",
+   "CD changer control",
+   "satellite-radio capable"
+  ],
+  "source": "https://jeepspecs.com/wj-generation/electronics-lighting/factory-radios-and-audio-systems"
+ },
+ {
+  "type": "car",
+  "brand": "Mopar",
+  "model": "RAS (1999-2001 Jeep Grand Cherokee)",
+  "family": "Mopar R-code radios",
+  "year": "1999-2001",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "amplifier": "40 W",
+  "circuit": "AM/FM cassette",
+  "features": [
+   "two-band graphic equalizer"
+  ],
+  "source": "https://jeepspecs.com/wj-generation/electronics-lighting/factory-radios-and-audio-systems"
+ },
+ {
+  "type": "car",
+  "brand": "Mopar",
+  "model": "Standard Sound, 1999-2004 Jeep Grand Cherokee",
+  "family": "Mopar factory",
+  "year": "1999-2004",
+  "stereo": true,
+  "speakers": "six 4-ohm speakers: 2.5-inch dash tweeters, 6x9 full-range front doors, 6.5-inch full-range rear doors",
+  "amplifier": "built into the radio, 40 to 66 W total",
+  "source": "https://jeepspecs.com/wj-generation/electronics-lighting/factory-radios-and-audio-systems"
+ },
+ {
+  "type": "car",
+  "brand": "Infinity",
+  "model": "Infinity Gold, 1999-2004 Jeep Grand Cherokee",
+  "family": "Chrysler Infinity",
+  "year": "1999-2004",
+  "stereo": true,
+  "speakers": "six Infinity 4-ohm speakers: 2.5-inch dash tweeters, 6x9 woofers in the front doors, 6.5-inch full-range rear doors",
+  "amplifier": "external 6-channel Infinity amplifier, 180 W",
+  "features": [
+   "often paired with a Mopar 10-disc CD changer"
+  ],
+  "source": "https://jeepspecs.com/wj-generation/electronics-lighting/factory-radios-and-audio-systems"
+ },
+ {
+  "type": "car",
+  "brand": "Harman Kardon",
+  "model": "Logic 7, BMW 7 Series",
+  "family": "Logic 7",
+  "year": "2002",
+  "stereo": true,
+  "speakers": "13 speakers: front and rear tweeters, door midranges, dash center speaker, rear-deck surrounds, two subwoofers under the rear seats",
+  "amplifier": "420 W DSP amplifier (7 x 40 W plus 2 x 70 W for subwoofers)",
+  "circuit": "7.2-channel Logic 7 surround (designed by Lexicon) from two-channel sources",
+  "features": [
+   "six-disc CD changer"
+  ],
+  "source": "https://www.twice.com/?p=87115"
+ },
+ {
+  "type": "car",
+  "brand": "Mark Levinson",
+  "model": "Audio system, Lexus LC 500",
+  "family": "Lexus",
+  "speakers": "13 speakers",
+  "amplifier": "915 W",
+  "source": "https://www.theautopian.com/the-open-secret-behind-most-premium-car-audio-systems/"
+ },
+ {
+  "type": "car",
+  "brand": "AKG",
+  "model": "36-speaker system, Cadillac Escalade",
+  "family": "Cadillac",
+  "speakers": "36 speakers",
+  "source": "https://www.theautopian.com/the-open-secret-behind-most-premium-car-audio-systems/"
+ },
+ {
+  "type": "modern",
+  "brand": "JBL",
+  "model": "Flip 2",
+  "family": "Flip",
+  "year": "2010s",
+  "speakers": "two 40 mm drivers and a bass port",
+  "amplifier": "6 W amplifiers",
+  "power": "rechargeable battery (about 5 hours)",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "bass port"
+  ],
+  "soundNotes": "Clear, forward midrange and voices; restrained bass and treble that can sound pushed at high volume.",
+  "source": "https://www.whathifi.com/jbl/flip-2/review"
+ },
+ {
+  "type": "modern",
+  "brand": "Sony",
+  "model": "WF-1000XM4",
+  "family": "WF-1000X",
+  "year": "2021",
+  "speakers": "in-ear, one 6 mm driver per earbud with larger magnet and high-compliance diaphragm",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth noise-cancelling earbuds, Sony V1 chip",
+  "features": [
+   "active noise cancelling",
+   "LDAC codec up to 990 kbps (SBC 328 kbps)",
+   "DSEE Extreme upscaling"
+  ],
+  "soundNotes": "Rich and bold from end to end, with ever-present but not overbearing bass and a detailed midrange.",
+  "source": "https://www.gsmarena.com/sony_wf1000xm4_review-news-49510.php"
+ },
+ {
+  "type": "modern",
+  "brand": "Beats",
+  "model": "Powerbeats Pro",
+  "family": "Powerbeats",
+  "year": "2019",
+  "speakers": "in-ear with ear hooks and sealing tips",
+  "power": "rechargeable battery (about 9 hours)",
+  "circuit": "Bluetooth earbuds, Apple H1 chip",
+  "soundNotes": "The best-sounding Beats yet per Engadget, with plenty of low end but arguably too much treble.",
+  "source": "https://www.engadget.com/2019-05-16-beats-powerbeats-pro-review.html"
+ },
+ {
+  "type": "modern",
+  "brand": "Samsung",
+  "model": "Galaxy S9",
+  "family": "Galaxy S",
+  "year": "2018",
+  "stereo": true,
+  "speakers": "stereo speakers at the bottom and in the earpiece, tuned by AKG",
+  "power": "battery",
+  "circuit": "phone",
+  "features": [
+   "AKG tuning",
+   "Dolby Atmos virtual surround effect (switchable)"
+  ],
+  "soundNotes": "Loud, rich and balanced at any volume, with an optional Dolby Atmos widening effect.",
+  "source": "https://news.samsung.com/uk/in-depth-look-2-how-samsung-enhanced-the-galaxy-s9s-display-and-sound"
+ },
+ {
+  "type": "modern",
+  "brand": "Google",
+  "model": "Pixel 2",
+  "family": "Pixel",
+  "year": "2017",
+  "stereo": true,
+  "speakers": "front-facing stereo speakers of different sizes (top and bottom)",
+  "power": "battery",
+  "circuit": "phone",
+  "soundNotes": "The two front speakers are different custom drivers, so the top and bottom sound noticeably different.",
+  "source": "https://9to5google.com/2017/10/24/the-stereo-speakers-on-the-google-pixel-2-sound-completely-different-heres-why-video/"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "MacBook Air (M2, 2022)",
+  "family": "MacBook Air",
+  "year": "2022",
+  "stereo": true,
+  "speakers": "four-speaker system between keyboard and display",
+  "power": "battery or mains",
+  "circuit": "laptop",
+  "features": [
+   "Spatial Audio with Dolby Atmos",
+   "3.5 mm jack for high-impedance headphones"
+  ],
+  "soundNotes": "Apple describes great stereo separation and vocal clarity.",
+  "source": "https://www.apple.com/newsroom/2022/06/apple-unveils-all-new-macbook-air-supercharged-by-the-new-m2-chip/"
+ },
+ {
+  "type": "digital",
+  "brand": "Sangean",
+  "model": "HDT-1X",
+  "family": "HDT",
+  "year": "2007",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "stereo": true,
+  "speakers": "none (tuner)",
+  "power": "mains",
+  "circuit": "HD Radio component tuner with digital IF filter",
+  "features": [
+   "S/PDIF optical output (44.1 kHz, 16-bit)",
+   "Analog lock mode for fringe areas",
+   "Split-Audio mode: digital in one channel, analog in the other",
+   "progressive stereo blend as signal weakens",
+   "list price $249.99"
+  ],
+  "soundNotes": "Clean FM even on weak signals with adjacent-channel interference, but AM has far too much treble and can sound shrill; forcing analog stops it flipping between modes on marginal HD.",
+  "source": "https://k6sti.neocities.org/hdt-1x.htm",
+  "moreSources": [
+   "https://www.radioworld.com/news-and-business/sangean-spiffs-up-hdt-with-hdt1x"
+  ]
+ },
+ {
+  "type": "digital",
+  "brand": "Sangean",
+  "model": "HDT-1",
+  "family": "HDT",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "stereo": true,
+  "speakers": "none (tuner)",
+  "power": "mains",
+  "circuit": "HD Radio component tuner",
+  "features": [
+   "same stereo blending and noise filtering as the HDT-1X",
+   "no optical output or analog lock mode"
+  ],
+  "soundNotes": "Sounds and behaves the same as the HDT-1X on HD Radio signals.",
+  "source": "https://k6sti.neocities.org/hdt-1x.htm"
+ },
+ {
+  "type": "digital",
+  "brand": "Delphi",
+  "model": "SKYFi",
+  "family": "SkyFi (XM)",
+  "year": "2002",
+  "bands": [
+   "XM satellite"
+  ],
+  "speakers": "none (needs home or vehicle kit)",
+  "circuit": "XM plug-and-play receiver",
+  "features": [
+   "large display with direct channel entry",
+   "20 presets",
+   "remote control",
+   "$129.99 plus a $69.99 home or vehicle kit"
+  ],
+  "source": "https://www.radioworld.com/news-and-business/delphi-introduces-xm-portables"
+ },
+ {
+  "type": "digital",
+  "brand": "Delphi",
+  "model": "SKYFi Audio System",
+  "family": "SkyFi (XM)",
+  "year": "2002",
+  "bands": [
+   "XM satellite (with docked SKYFi)"
+  ],
+  "speakers": "a pair of speakers",
+  "power": "AC adapter",
+  "circuit": "boombox dock with built-in high-gain antenna",
+  "source": "https://www.radioworld.com/news-and-business/delphi-introduces-xm-portables"
+ },
+ {
+  "type": "car",
+  "brand": "Delco",
+  "model": "Hybrid tube-transistor radio, 1956 Chevrolet Corvette",
+  "family": "Delco",
+  "year": "1956",
+  "circuit": "hybrid: vacuum tubes plus transistors",
+  "features": [
+   "transistors replaced the audio output tubes and the vibrator"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Delco_Electronics"
+ },
+ {
+  "type": "car",
+  "brand": "Delco",
+  "model": "All-transistor signal-seeking radio, 1957 Cadillac Eldorado Brougham",
+  "family": "Delco",
+  "year": "1957",
+  "circuit": "all-transistor",
+  "features": [
+   "signal-seeking tuning"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Delco_Electronics"
+ },
+ {
+  "type": "car",
+  "brand": "Motorola",
+  "model": "8-track tape player, 1966 Ford option",
+  "family": "Motorola 8-track",
+  "year": "1966",
+  "stereo": true,
+  "circuit": "8-track cartridge player (Ford and Motorola)",
+  "features": [
+   "offered on 1966 Mustang, Thunderbird and Lincoln",
+   "tape runs at 3.75 inches per second",
+   "audible click when the head switches programs"
+  ],
+  "source": "https://en.wikipedia.org/wiki/8-track_cartridge",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/Vehicle_audio"
+  ]
+ },
+ {
+  "type": "car",
+  "brand": "Muntz",
+  "model": "Wayfarer",
+  "family": "Stereo-Pak",
+  "year": "1962",
+  "circuit": "4-track cartridge tape player",
+  "source": "https://en.wikipedia.org/wiki/Vehicle_audio"
+ },
+ {
+  "type": "car",
+  "brand": "Alpine",
+  "model": "SK-800",
+  "family": "SK",
+  "year": "1979",
+  "stereo": true,
+  "amplifier": "20 W + 20 W",
+  "circuit": "one-piece tuner and cassette deck",
+  "features": [
+   "feather-touch switches",
+   "cassette flap doubles as the FM dial scale"
+  ],
+  "source": "https://jafmate.jp/car/sp_20240629.html"
+ },
+ {
+  "type": "car",
+  "brand": "Nakamichi",
+  "model": "TD-700",
+  "family": "TD",
+  "circuit": "mobile tuner cassette deck",
+  "features": [
+   "first car deck with a double capstan for steady tape playback over bumps"
+  ],
+  "source": "https://jafmate.jp/car/sp_20240629.html"
+ },
+ {
+  "type": "car",
+  "brand": "JVC",
+  "model": "KS-CG10",
+  "family": "KS",
+  "year": "1991",
+  "circuit": "CD changer control tuner deck",
+  "features": [
+   "designed by Giugiaro",
+   "green or orange switchable lighting"
+  ],
+  "source": "https://jafmate.jp/car/sp_20240629.html"
+ },
+ {
+  "type": "car",
+  "brand": "Pioneer",
+  "model": "KP-88G",
+  "family": "KP",
+  "year": "1977",
+  "stereo": true,
+  "circuit": "component car cassette deck",
+  "features": [
+   "Dolby noise reduction"
+  ],
+  "source": "https://jafmate.jp/car/sp_20240629.html",
+  "moreSources": [
+   "https://global.pioneer/en/corp/info/history/chronology/archives/1968/"
+  ]
+ },
+ {
+  "type": "car",
+  "brand": "JBL",
+  "model": "T545",
+  "family": "T",
+  "year": "1983",
+  "speakers": "3-way car speaker with an oval woofer",
+  "source": "https://jafmate.jp/car/sp_20240629.html"
+ },
+ {
+  "type": "car",
+  "brand": "Bose",
+  "model": "1401 Series II",
+  "family": "1401",
+  "speakers": "Bose car speaker system",
+  "amplifier": "dedicated equalizer/amplifier",
+  "source": "https://jafmate.jp/car/sp_20240629.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Accurian Tabletop HD Radio (12-1686)",
+  "family": "Accurian",
+  "year": "2006",
+  "bands": [
+   "FM",
+   "AM",
+   "HD Radio"
+  ],
+  "power": "mains",
+  "circuit": "HD Radio tabletop",
+  "features": [
+   "receives HD multicast channels",
+   "24 presets (FM1, FM2, AM1, AM2)",
+   "headphone jack mutes the speakers"
+  ],
+  "soundNotes": "Impressive FM reception in an apartment building and no audible distortion at full volume.",
+  "source": "https://www.radioworld.com/tech-and-gear/accurian-tabletop-gets-high-marks"
+ },
+ {
+  "type": "digital",
+  "brand": "Audiovox",
+  "model": "XpressR (XMCK20)",
+  "family": "Xpress (XM)",
+  "year": "2007",
+  "bands": [
+   "XM satellite"
+  ],
+  "speakers": "none (feeds car radio)",
+  "circuit": "XM plug-and-play receiver",
+  "features": [
+   "shows current channel plus five others at once",
+   "30-minute pause and replay",
+   "car dock with magnetic roof antenna"
+  ],
+  "source": "https://www.ecoustics.com/products/audiovox-xpressr-xpressez-plug-and-play-xm/"
+ },
+ {
+  "type": "digital",
+  "brand": "Audiovox",
+  "model": "XpressEZ (XMCK5)",
+  "family": "Xpress (XM)",
+  "year": "2007",
+  "bands": [
+   "XM satellite"
+  ],
+  "speakers": "none (feeds car radio)",
+  "circuit": "XM plug-and-play receiver",
+  "features": [
+   "three-line display",
+   "10 presets",
+   "car dock with magnetic roof antenna"
+  ],
+  "source": "https://www.ecoustics.com/products/audiovox-xpressr-xpressez-plug-and-play-xm/"
+ },
+ {
+  "type": "car",
+  "brand": "Sony",
+  "model": "XAV-9000ES",
+  "family": "Mobile ES",
+  "year": "2020s",
+  "bands": [
+   "Radio"
+  ],
+  "stereo": true,
+  "circuit": "double-DIN high-resolution digital media receiver",
+  "features": [
+   "14-band graphic equalizer",
+   "time alignment (preset or manual)",
+   "high-pass crossover for front and rear",
+   "5 V preamp outputs with two subwoofer outputs",
+   "LDAC Bluetooth"
+  ],
+  "soundNotes": "A head unit built for sound quality and tuning control rather than video features.",
+  "source": "https://www.caraudionow.com/sony-xav-9000es-review/"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S16",
+  "family": "XDR",
+  "year": "2010s",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "stereo": true,
+  "circuit": "DAB/DAB+/FM receiver",
+  "soundNotes": "Weighty stereo sound, punchy bass and a detailed midrange, but spiky, jagged treble.",
+  "source": "https://www.whathifi.com/sony/xdr-s16/review"
+ },
+ {
+  "type": "modern",
+  "brand": "Apple",
+  "model": "AirPods Pro (1st generation)",
+  "family": "AirPods Pro",
+  "year": "2019",
+  "speakers": "in-ear with silicone tips; custom high-excursion, low-distortion driver",
+  "amplifier": "custom high dynamic range amplifier",
+  "power": "rechargeable battery",
+  "circuit": "Bluetooth earbuds, Apple H1 chip (10 audio cores)",
+  "features": [
+   "active noise cancellation adapting 200 times per second",
+   "Transparency mode",
+   "Adaptive EQ tunes lows and mids to the ear",
+   "pressure-equalizing vent system"
+  ],
+  "source": "https://www.apple.com/uk/newsroom/2019/10/apple-reveals-new-airpods-pro-available-october-30"
+ },
+ {
+  "type": "modern",
+  "brand": "Bose",
+  "model": "SoundLink Revolve",
+  "family": "SoundLink",
+  "year": "2010s",
+  "speakers": "one full-range driver firing down into a diffuser plate, plus two passive radiators",
+  "power": "rechargeable battery (about 12 hours)",
+  "circuit": "Bluetooth speaker",
+  "features": [
+   "360-degree sound",
+   "can stereo-pair with a second Revolve",
+   "water-resistant"
+  ],
+  "soundNotes": "Big, bold sound with deep, full-bodied bass that stays solid all around the room, though note edges could be crisper.",
+  "source": "https://www.whathifi.com/bose/soundlink-revolve/review"
+ },
+ {
+  "type": "car",
+  "brand": "Kenwood",
+  "model": "DNX995S",
+  "family": "eXcelon Reference",
+  "circuit": "navigation/multimedia receiver",
+  "features": [
+   "eXcelon Reference series with high-end build and specialized tuning",
+   "SiriusXM through the separate SXV300 tuner"
+  ],
+  "source": "https://theshopmag.com/news/kenwood-ships-flagship-receivers/"
+ },
+ {
+  "type": "car",
+  "brand": "Kenwood",
+  "model": "DMX905S",
+  "family": "eXcelon",
+  "circuit": "mechless (no disc drive) multimedia receiver",
+  "source": "https://theshopmag.com/news/kenwood-ships-flagship-receivers/"
+ },
+ {
+  "type": "digital",
+  "brand": "SiriusXM",
+  "model": "SXV300",
+  "family": "SiriusXM Connect",
+  "bands": [
+   "SiriusXM satellite"
+  ],
+  "speakers": "none (tuner module for a head unit)",
+  "circuit": "satellite tuner that plugs into a SiriusXM-ready car receiver (no FM modulator)",
+  "features": [
+   "needed for SiriusXM on Kenwood eXcelon receivers"
+  ],
+  "source": "https://theshopmag.com/news/kenwood-ships-flagship-receivers/"
+ },
+ {
+  "type": "car",
+  "brand": "Jensen",
+  "model": "Triaxial 3-Way Speaker",
+  "family": "Triaxial",
+  "year": "1977",
+  "speakers": "woofer, midrange and tweeter in one car speaker",
+  "features": [
+   "advertised as the first car stereo speaker with a woofer, a tweeter and a midrange"
+  ],
+  "source": "https://gammaelectronics.xyz/sr_1977-04_jensen.html"
+ }
+]

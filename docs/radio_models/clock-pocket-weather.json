@@ -1,0 +1,1767 @@
+[
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4812",
+  "family": "7-4812",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains 120 V AC, 9 V battery backup for clock memory only",
+  "features": [
+   "Spacesaver",
+   "digital display",
+   "wake to music or tone",
+   "sleep timer up to 1 hr 59 min",
+   "9 min snooze",
+   "AFC on FM"
+  ],
+  "soundNotes": "AM on a built-in ferrite rod and FM through the power cord antenna; volume control only, no tone control listed.",
+  "source": "https://www.manualslib.com/manual/3110642/Ge-7-4812.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4813",
+  "family": "7-4812",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains 120 V AC, 9 V battery backup for clock memory only",
+  "features": [
+   "Spacesaver",
+   "digital display",
+   "wake to music or tone",
+   "sleep timer",
+   "snooze",
+   "AFC on FM"
+  ],
+  "soundNotes": "Shares the 7-4812 manual; volume control only, no tone control listed.",
+  "source": "https://www.manualslib.com/manual/3110642/Ge-7-4812.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4825",
+  "family": "7-4825",
+  "year": "1998",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains 120 V AC, 9 V battery backup for clock memory only",
+  "features": [
+   "Dual Wake (two alarms)",
+   "digital display",
+   "7 min snooze",
+   "sleep timer 1 to 59 min",
+   "AFC on FM"
+  ],
+  "soundNotes": "Dial tuning with a volume control and no tone control; made under Thomson Consumer Electronics.",
+  "source": "https://www.manualslib.com/manual/138580/Ge-7-4825.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4809",
+  "family": "7-4809",
+  "year": "c. 2002 (manual print date)",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains, battery backup",
+  "features": [
+   "two alarms",
+   "sleep to radio or nature sounds",
+   "nap",
+   "rising alarm volume",
+   "AFC"
+  ],
+  "soundNotes": "Manual lists nature sounds alongside the radio; no tone control mentioned.",
+  "source": "https://www.manualslib.com/manual/1056350/Ge-7-4809.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4837",
+  "family": "7-4809",
+  "year": "c. 2002 (manual print date)",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains, battery backup",
+  "features": [
+   "two alarms",
+   "sleep to radio or nature sounds",
+   "nap"
+  ],
+  "soundNotes": "Covered by the 7-4809 manual.",
+  "source": "https://www.manualslib.com/manual/1056350/Ge-7-4809.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4870",
+  "family": "7-4870",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains AC, 9 V battery memory backup",
+  "circuit": "microprocessor-controlled tuner",
+  "features": [
+   "programmable keyboard tuning",
+   "digital frequency readout",
+   "station memory presets",
+   "two wake times",
+   "adjustable snooze",
+   "display brightness control",
+   "woodgrain polystyrene cabinet"
+  ],
+  "source": "https://www.manualslib.com/manual/2689116/Ge-7-4870.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4882",
+  "family": "7-4882",
+  "year": "1999",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains, battery backup",
+  "features": [
+   "auto time set from the US atomic clock signal",
+   "green backlit LCD",
+   "wake to radio or alarm",
+   "snooze",
+   "sleep"
+  ],
+  "source": "https://www.manualslib.com/manual/57075/Ge-7-4882.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4894",
+  "family": "7-4894",
+  "year": "c. 2003 (manual print date)",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "mains, 2 x AA battery memory backup",
+  "features": [
+   "automatic clock setting",
+   "two wake alarms",
+   "adjustable snooze 1 to 30 min",
+   "sleep and nap"
+  ],
+  "soundNotes": "AM on a built-in ferrite rod antenna.",
+  "source": "https://www.manualslib.com/manual/1201826/Ge-74853a.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Regency",
+  "model": "TR-1",
+  "family": "TR-1",
+  "year": "1954",
+  "bands": [
+   "AM"
+  ],
+  "stereo": false,
+  "power": "one 22.5 V battery",
+  "circuit": "4 germanium transistors and 1 diode",
+  "features": [
+   "first commercial transistor radio",
+   "optional earphone",
+   "CONELRAD marks at 640 and 1240 kHz"
+  ],
+  "soundNotes": "Cost cutting reduced volume and sensitivity; Consumer Reports called speech adequate but music unacceptable.",
+  "source": "https://en.wikipedia.org/wiki/Regency_TR-1"
+ },
+ {
+  "type": "transistor",
+  "brand": "Raytheon",
+  "model": "8-TP-1",
+  "family": "8-TP-1",
+  "year": "1955",
+  "stereo": false,
+  "speakers": "1 x 4 in",
+  "circuit": "8 transistors",
+  "soundNotes": "Consumer Reports praised its sound as far better than the TR-1, because it was not built to be the smallest set.",
+  "source": "https://en.wikipedia.org/wiki/Transistor_radio"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-55",
+  "family": "TR-55",
+  "year": "1955",
+  "bands": [
+   "AM"
+  ],
+  "power": "4 x AA",
+  "circuit": "5 transistors, superheterodyne with two audio stages",
+  "features": [
+   "Sony's first transistor radio",
+   "punched aluminum speaker grille"
+  ],
+  "source": "https://en.wikipedia.org/wiki/TR-55"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-63",
+  "family": "TR-63",
+  "year": "1957",
+  "power": "9 V battery",
+  "features": [
+   "sold as a pocket radio",
+   "first Sony product exported to North America"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Transistor_radio"
+ },
+ {
+  "type": "transistor",
+  "brand": "Zenith",
+  "model": "Royal 500",
+  "family": "Royal 500",
+  "year": "1956",
+  "power": "4 x AA",
+  "circuit": "7 transistors (2N194, 2N193, two 2N216, three 2N35), hand-wired chassis",
+  "features": [
+   "Owl Eye speaker grille"
+  ],
+  "source": "https://antiqueradio.org/zen31.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Zenith",
+  "model": "Royal 300",
+  "family": "Royal 300",
+  "year": "1958",
+  "features": [
+   "fold-out wire stand"
+  ],
+  "soundNotes": "Described by its owner as a fine-sounding transistor set.",
+  "source": "https://antiqueradio.org/zen02.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Emerson",
+  "model": "888 Pioneer",
+  "family": "888",
+  "year": "1958",
+  "power": "4 x AA (6 V)",
+  "circuit": "transistors on a printed circuit board",
+  "features": [
+   "good-sized speaker"
+  ],
+  "soundNotes": "Its owner describes the tone as pretty impressive.",
+  "source": "https://antiqueradio.org/emer888.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Motorola",
+  "model": "66T1",
+  "family": "66T1",
+  "year": "1957",
+  "circuit": "6 transistors on a printed circuit board",
+  "features": [
+   "antenna in the carrying handle"
+  ],
+  "source": "https://antiqueradio.org/Motorola66T1.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "RCA",
+  "model": "1-T-5J",
+  "family": "1-T-5",
+  "year": "1959",
+  "power": "flashlight batteries",
+  "features": [
+   "sliding cylinder cover that is also the power switch",
+   "thumbwheel volume and tuning"
+  ],
+  "soundNotes": "Its owner says it performs well.",
+  "source": "https://antiqueradio.org/rca03.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "General Electric",
+  "model": "P-850D",
+  "family": "P-850",
+  "year": "1964",
+  "circuit": "6 transistors and 1 diode",
+  "features": [
+   "vest-pocket size",
+   "vernier tuning",
+   "earphone jack",
+   "key ring"
+  ],
+  "source": "https://antiqueradio.org/ge09.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sanyo",
+  "model": "8S-P3",
+  "family": "8S-P3",
+  "bands": [
+   "AM",
+   "SW"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Transistor_radio"
+ },
+ {
+  "type": "weather",
+  "brand": "Midland",
+  "model": "WR-100",
+  "family": "WR-100",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "power": "120 V AC adapter, 3 x AA battery backup",
+  "features": [
+   "SAME county alerts",
+   "90 dB siren, voice or flashing LED alert",
+   "8-character LCD",
+   "12-hour clock"
+  ],
+  "soundNotes": "Alerts by a 90 dB siren, a voice alert or a flashing LED.",
+  "source": "https://www.universal-radio.com/catalog/wx/1456.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Midland",
+  "model": "WR-120",
+  "family": "WR-120",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "power": "120 V AC adapter, 3 x AA battery backup",
+  "features": [
+   "Public Alert certified",
+   "SAME, up to 25 counties",
+   "90 dB siren, voice or flashing LED alert",
+   "backlit display",
+   "clock and alarm",
+   "telescopic antenna and external antenna jack"
+  ],
+  "source": "https://www.universal-radio.com/catalog/wx/4089.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Midland",
+  "model": "WR-300",
+  "family": "WR-300",
+  "bands": [
+   "AM",
+   "FM",
+   "NOAA weather (7 channels)"
+  ],
+  "speakers": "1 internal speaker, 8 ohm",
+  "power": "AC adapter 10 to 12 V DC, 4 x AA battery backup",
+  "circuit": "250 mW maximum audio output",
+  "features": [
+   "SAME, up to 30 areas",
+   "digital clock",
+   "external speaker jack",
+   "telescopic antenna"
+  ],
+  "soundNotes": "Maximum audio output is 250 mW into an 8 ohm internal speaker.",
+  "source": "https://www.universal-radio.com/catalog/wx/1450spec.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Midland",
+  "model": "WR400",
+  "family": "WR400",
+  "features": [
+   "NOAA Weather Radio All Hazards receiver on the NWS list"
+  ],
+  "source": "https://www.weather.gov/nwr/nwr_receivers"
+ },
+ {
+  "type": "weather",
+  "brand": "Midland",
+  "model": "74-200",
+  "family": "74-200",
+  "bands": [
+   "NOAA weather"
+  ],
+  "features": [
+   "NWR-SAME decoding",
+   "digital clock with alarm"
+  ],
+  "source": "https://www.manualslib.com/brand/midland/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Midland",
+  "model": "ER310",
+  "family": "ER310",
+  "power": "hand crank",
+  "features": [
+   "emergency crank weather alert radio"
+  ],
+  "source": "https://www.manualslib.com/brand/midland/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Midland",
+  "model": "HH54",
+  "family": "HH54",
+  "features": [
+   "handheld weather radio on the NWS list"
+  ],
+  "source": "https://www.weather.gov/nwr/nwr_receivers"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-249",
+  "family": "12-249",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "features": [
+   "NWR-SAME severe-weather alert"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-250",
+  "family": "12-250",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "features": [
+   "SAME alert"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-253",
+  "family": "12-253",
+  "bands": [
+   "AM",
+   "FM",
+   "NOAA weather"
+  ],
+  "features": [
+   "SAME alert",
+   "automatic clock radio"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-256",
+  "family": "12-256",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "features": [
+   "tone alert",
+   "talking clock"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-257",
+  "family": "12-257",
+  "bands": [
+   "NOAA weather"
+  ],
+  "features": [
+   "pocket size",
+   "tone and vibrating alert"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-259",
+  "family": "12-259",
+  "bands": [
+   "NOAA weather"
+  ],
+  "features": [
+   "portable handheld",
+   "NWR-SAME"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-261",
+  "family": "12-261",
+  "bands": [
+   "NOAA weather"
+  ],
+  "features": [
+   "desktop",
+   "SAME"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-889",
+  "family": "12-889",
+  "bands": [
+   "AM",
+   "FM",
+   "NOAA weather"
+  ],
+  "features": [
+   "portable"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Sangean",
+  "model": "CL-100",
+  "family": "CL-100",
+  "bands": [
+   "AM",
+   "FM (RBDS)",
+   "NOAA weather"
+  ],
+  "power": "6 V DC AC adapter, 4 x AA battery backup",
+  "features": [
+   "SAME alert",
+   "dual alarm clock",
+   "5 presets per band",
+   "aux input",
+   "stereo earphone jack",
+   "external AM and FM/weather antenna jacks"
+  ],
+  "source": "https://www.universal-radio.com/catalog/wx/5100.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Eton",
+  "model": "FRX3",
+  "family": "FRX",
+  "bands": [
+   "AM 520-1710 kHz",
+   "FM 87.5-108 MHz",
+   "NOAA weather (7 channels)"
+  ],
+  "power": "hand crank, solar, built-in 3.6 V Ni-MH, or 3 x AAA",
+  "features": [
+   "USB phone charging",
+   "LED light",
+   "clock"
+  ],
+  "soundNotes": "About 5 to 7 minutes of low-volume listening from 90 seconds of cranking.",
+  "source": "https://www.universal-radio.com/catalog/spcialty/3030.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Eton",
+  "model": "FR600 Solarlink",
+  "family": "FR600",
+  "bands": [
+   "AM 520-1700 kHz",
+   "FM 88-108 MHz",
+   "SW 5800-12200 kHz",
+   "NOAA weather (7 channels)"
+  ],
+  "power": "hand crank, solar, built-in Ni-MH, 3 x AA, or USB adapter",
+  "circuit": "digital tuner",
+  "features": [
+   "SAME",
+   "emergency siren and beacon",
+   "LED flashlight",
+   "phone charging"
+  ],
+  "source": "https://www.universal-radio.com/catalog/wx/4600.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Eton",
+  "model": "FRX5",
+  "family": "FRX",
+  "features": [
+   "weather alert with S.A.M.E.",
+   "four power sources",
+   "phone charging"
+  ],
+  "source": "https://www.manualslib.com/brand/eton/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Eton",
+  "model": "Microlink FR160",
+  "family": "FR160",
+  "bands": [
+   "AM",
+   "FM",
+   "NOAA weather"
+  ],
+  "power": "hand crank and solar",
+  "features": [
+   "American Red Cross edition",
+   "flashlight",
+   "USB phone charger"
+  ],
+  "source": "https://www.manualslib.com/brand/eton/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Kaito",
+  "model": "KA500",
+  "family": "KA500",
+  "year": "2008 (review)",
+  "bands": [
+   "AM",
+   "FM",
+   "SW 3.2-22 MHz",
+   "NOAA weather"
+  ],
+  "power": "solar, hand crank, batteries",
+  "features": [
+   "weather alert",
+   "5-LED reading lamp"
+  ],
+  "soundNotes": "Reviewer found AM and FM average and the speaker gives a reasonable amount of volume.",
+  "source": "https://swling.com/blog/2008/12/review-of-the-kaito-ka-500-self-powered-radio/"
+ },
+ {
+  "type": "weather",
+  "brand": "Kaito",
+  "model": "KA600",
+  "family": "KA600",
+  "bands": [
+   "FM",
+   "AM",
+   "SW",
+   "LW",
+   "NOAA weather"
+  ],
+  "power": "dynamo crank and solar",
+  "source": "https://www.manualslib.com/brand/kaito/"
+ },
+ {
+  "type": "weather",
+  "brand": "Uniden",
+  "model": "WX500",
+  "family": "WX",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "power": "AC adapter or car lighter cord, 9 V battery backup",
+  "features": [
+   "Bearcat",
+   "SAME",
+   "alert tones, voice and text",
+   "backlit LCD"
+  ],
+  "source": "https://www.universal-radio.com/catalog/wx/2375.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Uniden",
+  "model": "WX100",
+  "family": "WX",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "source": "https://www.manualslib.com/brand/uniden/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Oregon Scientific",
+  "model": "WR-196T",
+  "family": "WR-196",
+  "bands": [
+   "AM 540-1600 kHz",
+   "FM 88-109.2 MHz",
+   "NOAA weather (7 channels)"
+  ],
+  "power": "7.5 V DC wall adapter, 3 x AA battery backup",
+  "features": [
+   "SAME, up to 9 counties",
+   "clock with alarm and 8 min snooze",
+   "sleep timer",
+   "10 station memories",
+   "indoor temperature display"
+  ],
+  "source": "https://www.universal-radio.com/catalog/wx/4241.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Oregon Scientific",
+  "model": "WR601N",
+  "family": "WR601",
+  "features": [
+   "emergency portable weather radio"
+  ],
+  "source": "https://www.manualslib.com/brand/oregon-scientific/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Oregon Scientific",
+  "model": "WR608",
+  "family": "WR608",
+  "features": [
+   "desktop emergency alert radio",
+   "on the NWS receiver list"
+  ],
+  "source": "https://www.manualslib.com/brand/oregon-scientific/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Cobra",
+  "model": "CWR200",
+  "family": "CWR200",
+  "features": [
+   "handheld weather radio"
+  ],
+  "source": "https://www.manualslib.com/brand/cobra/weather-radio.html"
+ },
+ {
+  "type": "weather",
+  "brand": "Reecom",
+  "model": "R-1630",
+  "family": "R-1630",
+  "features": [
+   "SAME weather alert receiver on the NWS list"
+  ],
+  "source": "https://www.weather.gov/nwr/nwr_receivers"
+ },
+ {
+  "type": "weather",
+  "brand": "Reecom",
+  "model": "R-1650",
+  "family": "R-1650",
+  "features": [
+   "weather alert receiver on the NWS list"
+  ],
+  "source": "https://www.weather.gov/nwr/nwr_receivers"
+ },
+ {
+  "type": "weather",
+  "brand": "First Alert",
+  "model": "WX-167",
+  "family": "WX",
+  "bands": [
+   "NOAA weather (7 channels)"
+  ],
+  "power": "12 V DC wall adapter, 5 x AA battery backup",
+  "circuit": "crystal-controlled PLL tuning",
+  "features": [
+   "SAME, up to 20 locations",
+   "two-tone siren, LOW 80 dBA or HIGH 90 dBA",
+   "LCD shows alert text"
+  ],
+  "source": "https://www.universal-radio.com/catalog/wx/0789.html"
+ },
+ {
+  "type": "weather",
+  "brand": "First Alert",
+  "model": "SFA1150",
+  "family": "SFA",
+  "features": [
+   "weather alert receiver on the NWS list"
+  ],
+  "source": "https://www.weather.gov/nwr/nwr_receivers"
+ },
+ {
+  "type": "weather",
+  "brand": "General Electric",
+  "model": "7-4845",
+  "family": "7-4845",
+  "features": [
+   "Spacesaver weather alert clock radio"
+  ],
+  "source": "https://www.manualslib.com/brand/ge/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C25",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C218",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C318",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "dual alarm"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C414",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C180",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C703",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "digital synthesized tuner",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C113V",
+  "family": "Dream Machine",
+  "bands": [
+   "AM",
+   "FM",
+   "TV audio",
+   "weather"
+  ],
+  "circuit": "PLL synthesized tuner",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6099",
+  "family": "RC-60xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "digital clock"
+  ],
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6066",
+  "family": "RC-60xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "digital clock"
+  ],
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6088",
+  "family": "RC-60xx",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-70",
+  "family": "RC-70",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "digital clock"
+  ],
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-7469",
+  "family": "RC-74xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "solid state",
+  "features": [
+   "digital clock"
+  ],
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-T370",
+  "family": "RC-T370",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "telephone clock radio"
+  ],
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "SmartSet CKS1702",
+  "family": "SmartSet",
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "SmartSet CKS1708",
+  "family": "SmartSet",
+  "features": [
+   "auto time setting"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "SmartSet CKS1500",
+  "family": "SmartSet",
+  "features": [
+   "auto time setting"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "SmartSet CKS3029",
+  "family": "SmartSet",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "dual alarm"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CK5250",
+  "family": "CK",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "large display"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Emerson",
+  "model": "CKD9901",
+  "family": "CKD",
+  "stereo": true,
+  "features": [
+   "CD-R/RW player",
+   "dual alarm"
+  ],
+  "source": "https://www.manualslib.com/brand/emerson/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Timex",
+  "model": "T231Y",
+  "family": "T231",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/timex/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Timex",
+  "model": "T235",
+  "family": "T235",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/timex/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Timex",
+  "model": "T2351",
+  "family": "T235",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "dual alarm"
+  ],
+  "source": "https://www.manualslib.com/brand/timex/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Timex",
+  "model": "T309",
+  "family": "T309",
+  "source": "https://www.manualslib.com/brand/timex/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Timex",
+  "model": "T618",
+  "family": "T618",
+  "stereo": true,
+  "features": [
+   "CD player"
+  ],
+  "source": "https://www.manualslib.com/brand/timex/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP-3701",
+  "family": "RP-37xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "extra-large green LED display"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP-3721",
+  "family": "RP-37xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "digital tuning",
+  "features": [
+   "LCD display"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3755",
+  "family": "RP-37xx",
+  "features": [
+   "CD player",
+   "digital clock"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP3765",
+  "family": "RP-37xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "dual wake",
+   "remote"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RP4806",
+  "family": "RP-48xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "large LED display"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "RCA",
+  "model": "RC40",
+  "family": "RC",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/rca/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Chronomatic-278",
+  "family": "Chronomatic",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Chronomatic-280",
+  "family": "Chronomatic",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Chronomatic-291",
+  "family": "Chronomatic",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "LED digital clock",
+   "catalog 12-1591A"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Chronomatic-300",
+  "family": "Chronomatic",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Chronomatic-308",
+  "family": "Chronomatic",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Realistic)",
+  "model": "Chronomatic-312",
+  "family": "Chronomatic",
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Radio Shack (Realistic)",
+  "model": "12-1632",
+  "family": "12-16xx",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "PLL tuner",
+  "features": [
+   "clock/table radio"
+  ],
+  "source": "https://www.manualslib.com/brand/radio-shack/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Bose",
+  "model": "Wave Radio AWR1-1W",
+  "family": "Wave Radio",
+  "source": "https://www.manualslib.com/brand/bose/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Bose",
+  "model": "Wave Radio AWRC-1G",
+  "family": "Wave Radio",
+  "source": "https://www.manualslib.com/brand/bose/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Bose",
+  "model": "Wave Radio AWRCC2",
+  "family": "Wave Radio",
+  "source": "https://www.manualslib.com/brand/bose/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sangean",
+  "model": "RCR-3",
+  "family": "RCR",
+  "source": "https://www.manualslib.com/brand/sangean/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sangean",
+  "model": "RCR-5",
+  "family": "RCR",
+  "source": "https://www.manualslib.com/brand/sangean/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sangean",
+  "model": "RCR-22",
+  "family": "RCR",
+  "source": "https://www.manualslib.com/brand/sangean/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sangean",
+  "model": "RCR-40",
+  "family": "RCR",
+  "bands": [
+   "AM",
+   "FM (RDS)"
+  ],
+  "circuit": "digital tuning",
+  "source": "https://www.manualslib.com/brand/sangean/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4612A",
+  "family": "7-4612",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "year": "1980s",
+  "features": [
+   "Space Saver",
+   "electronic digital clock",
+   "red display",
+   "faux woodgrain"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching (radiomuseum, Etsy and eBay titles agree)",
+  "source": "https://www.radiomuseum.org/r/general_el_ge_digital_clock_radio_7_4612a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4612B",
+  "family": "7-4612",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "digital alarm clock",
+   "woodgrain"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://www.ebay.com/p/1400239352"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4612C",
+  "family": "7-4612",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "year": "1980s",
+  "features": [
+   "Space Saver",
+   "electronic digital clock"
+  ],
+  "evidence": "named by the user, who asked for it (2026-12-11); no listing turned up online, so its details follow the 7-4612A and 7-4612B",
+  "source": "user request"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4601A",
+  "family": "7-4601",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "year": "1980s",
+  "features": [
+   "snooze",
+   "battery backup"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching (radiomuseum also lists 7-4601A)",
+  "source": "https://www.ebay.com/itm/316710488548"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4606WHA",
+  "family": "7-4606",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_fmam_clock_radio_7_4606wha.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4806A",
+  "family": "7-4806",
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://www.radiomuseum.org/r/general_el_7_4806a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4613A",
+  "family": "7-4613",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://www.radiomuseum.org/r/general_el_fmam_clock_radio_7_4613a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4613C",
+  "family": "7-4613",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://www.ebay.com/itm/156744541106"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4621A",
+  "family": "7-4621",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://www.radiomuseum.org/r/general_el_fm_am_clock_radio_7_4621a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4624A",
+  "family": "7-4624",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "Space Saver",
+   "electronic digital clock"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_space_saver_fmam_electronic_digital_7_4624a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4634B",
+  "family": "7-4634",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "electronic digital clock"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_7_4634b.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4657A",
+  "family": "7-4657",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "features": [
+   "electronic digital clock"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_fmam_electronic_digital_clock_radio_7_4657a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4662A",
+  "family": "7-4662",
+  "features": [
+   "electronic touch control"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_fmam_electronic_digital_clock_radio_7_4662a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4680A",
+  "family": "7-4680",
+  "bands": [
+   "AM",
+   "FM",
+   "TV sound"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_fmam_tv_sound_alarm_clock_radio_7_4680a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4725A",
+  "family": "7-4725",
+  "bands": [
+   "AM"
+  ],
+  "features": [
+   "analog clock"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_am_clock_radio_7_47257_47.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4721",
+  "family": "7-4721",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "evidence": "named by the user, who asked for it (2026-12-11); no listing turned up online (the nearest numbers found are 7-4712, 7-4719A and 7-4725A), so its details are not documented: give it the sound of a typical GE clock radio of its time",
+  "source": "user request"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4815A",
+  "family": "7-4815",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_fmam_clock_radio_7_4815a.html"
+ },
+ {
+  "type": "clock",
+  "brand": "General Electric",
+  "model": "7-4501",
+  "family": "7-4501",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "evidence": "search-result title only; the site refused direct fetching",
+  "source": "https://radiomuseum.org/r/general_el_fmam_clock_radio_7_4501.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-S10MK2",
+  "family": "ICF-S10",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-P26",
+  "family": "ICF-P",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "soundNotes": "Reviewer rated reception and audio as average.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-P27",
+  "family": "ICF-P",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "soundNotes": "Reviewer rated the sound quality as average.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "RF-P50D",
+  "family": "RF-P50",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "soundNotes": "Reviewer found it a bit mellow on AM but nice on FM.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sangean",
+  "model": "DT-400W",
+  "family": "DT",
+  "bands": [
+   "AM 520-1710 kHz",
+   "FM 87.5-108 MHz",
+   "NOAA weather (7 channels)"
+  ],
+  "stereo": true,
+  "speakers": "1 x 1.85 in",
+  "power": "2 x AA",
+  "features": [
+   "deep bass boost",
+   "stereo/mono switch",
+   "stereo earphones",
+   "19 memories",
+   "clock"
+  ],
+  "soundNotes": "Has a deep bass boost and a stereo/mono switch; stereo earplugs are included.",
+  "source": "https://www.universal-radio.com/catalog/spcialty/4400.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sangean",
+  "model": "SR-35",
+  "family": "SR",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "power": "2 x AA",
+  "circuit": "PLL tuner",
+  "soundNotes": "Reviewer rated its speaker sound among the best in the group.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sangean",
+  "model": "DT-160",
+  "family": "DT",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "earbuds only",
+  "features": [
+   "Dynamic Bass Boost"
+  ],
+  "soundNotes": "Bass boost helps many earbuds sound fuller.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Tecsun",
+  "model": "PL-380",
+  "family": "PL",
+  "bands": [
+   "FM 87-108 MHz",
+   "MW 520-1710 kHz",
+   "LW 153-513 kHz",
+   "SW 2300-21950 kHz"
+  ],
+  "power": "3 x AA or USB 5 V",
+  "circuit": "Silicon Labs Si4734 DSP chip",
+  "source": "https://swling.com/db/2011/01/tecsun-pl-380/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Tecsun",
+  "model": "R-233",
+  "family": "R",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "2 x AA",
+  "features": [
+   "earbuds included"
+  ],
+  "soundNotes": "Reviewer found the sound quality pleasing.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Kaito",
+  "model": "KA-210",
+  "family": "KA",
+  "bands": [
+   "AM",
+   "FM",
+   "NOAA weather"
+  ],
+  "speakers": "built-in speaker",
+  "power": "2 x AA",
+  "soundNotes": "Reviewer found the audio somewhat thin.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Kaito",
+  "model": "KA-200",
+  "family": "KA",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "power": "2 x AAA",
+  "soundNotes": "Decent reception and sound for its size.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Jensen",
+  "model": "MR-75",
+  "family": "MR",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Radio Shack (Realistic)",
+  "model": "1200586",
+  "family": "RadioShack pocket",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker, mono earphone jack",
+  "soundNotes": "Reviewer called it good sound for a small portable.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Philips",
+  "model": "AE1500",
+  "family": "AE",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "built-in speaker",
+  "circuit": "stepped digital tuning",
+  "soundNotes": "Reviewer called the audio very thin.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "C. Crane",
+  "model": "CC Pocket",
+  "family": "CC Pocket",
+  "bands": [
+   "AM",
+   "FM",
+   "NOAA weather"
+  ],
+  "speakers": "built-in speaker plus earbuds",
+  "soundNotes": "Reviewer noted good speaker sound.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Eton",
+  "model": "Elite Mini",
+  "family": "Elite",
+  "bands": [
+   "AM",
+   "FM",
+   "SW"
+  ],
+  "speakers": "built-in speaker",
+  "soundNotes": "Reviewer found the speaker sound a bit thin.",
+  "source": "https://radiojayallen.com/pocket-portable-amfm-radios-update/"
+ }
+]

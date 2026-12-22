@@ -1,0 +1,6415 @@
+[
+ {
+  "type": "shortwave",
+  "brand": "Ameco",
+  "model": "R-5",
+  "name": "Communications Receiver",
+  "family": "R-5",
+  "bands": [
+   "AM 540-1350 kHz",
+   "SW 1.35-54 MHz"
+  ],
+  "speakers": "built-in speaker on the left side",
+  "circuit": "solid-state, five tuning bands",
+  "features": [
+   "bandspread",
+   "BFO",
+   "ANL",
+   "RF gain",
+   "AM/CW switch",
+   "illuminated dial",
+   "jack for external Q-multiplier"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/R5.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Ameco",
+  "model": "R-5A",
+  "name": "Communications Receiver",
+  "family": "R-5",
+  "bands": [
+   "AM 540-1350 kHz",
+   "SW 1.35-54 MHz"
+  ],
+  "speakers": "built-in speaker on the left side",
+  "circuit": "solid-state, five tuning bands",
+  "features": [
+   "0-10 electrical bandspread",
+   "BFO",
+   "ANL",
+   "RF gain",
+   "AM/CW switch",
+   "illuminated dial",
+   "jack for external Q-multiplier",
+   "optional six-D-cell battery kit"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/R5A.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Atlas",
+  "model": "RX-110",
+  "name": "Amateur Band Receiver",
+  "bands": [
+   "SW amateur bands 3.5-29 MHz"
+  ],
+  "speakers": "speaker built into the bottom panel",
+  "power": "110 V AC or 12-14 V DC",
+  "circuit": "solid-state, single conversion",
+  "features": [
+   "CW and SSB",
+   "analog display",
+   "3.5 mm headphone jack",
+   "made in the U.S.A."
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/rx110.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Electra Bearcat",
+  "model": "DX1000",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 10 kHz-30 MHz"
+  ],
+  "power": "120 V AC, 12 V DC or eight D cells",
+  "circuit": "multi-mode receiver (AM, LSB, USB, CW, FM)",
+  "features": [
+   "three bandwidths 12/6/2.7 kHz",
+   "noise blanker",
+   "AGC",
+   "tone control",
+   "attenuator",
+   "squelch",
+   "10 memories",
+   "dual 24-hour clock",
+   "keypad",
+   "record jack"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/dx1000.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Bonito",
+  "model": "1102S",
+  "name": "RadioJet",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 40 kHz-30 MHz"
+  ],
+  "circuit": "computer-controlled receiver with built-in USB audio device",
+  "features": [
+   "runs from a PC",
+   "24 kHz multi-channel IF output"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/5789.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "CommRadio",
+  "model": "CR-1",
+  "name": "SDR Communications Receiver",
+  "family": "CR-1",
+  "bands": [
+   "AM",
+   "SW 0.5-30 MHz",
+   "VHF 64-260 MHz",
+   "UHF 437-468 MHz"
+  ],
+  "power": "12 V DC",
+  "circuit": "standalone software-defined radio with embedded DSP",
+  "features": [
+   "AM, SSB, CW, wide FM and narrow FM",
+   "64 memories",
+   "memory and spectrum scanning",
+   "no computer needed"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/2001.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "CommRadio",
+  "model": "CR-1a",
+  "name": "SDR Communications Receiver",
+  "family": "CR-1",
+  "bands": [
+   "AM",
+   "SW 0.5-30 MHz",
+   "VHF 64-260 MHz",
+   "UHF 437-512 MHz"
+  ],
+  "power": "built-in 18650 rechargeable battery or 12 V DC",
+  "circuit": "standalone software-defined radio with embedded DSP",
+  "features": [
+   "AM, SSB, CW, wide FM and narrow FM",
+   "64 memories",
+   "I-Q data over USB",
+   "amber display"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/2002.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Gonset",
+  "model": "G-66",
+  "name": "Mobile Amateur Receiver",
+  "family": "G-66",
+  "bands": [
+   "AM 0.54-2 MHz",
+   "SW amateur bands 3.5-29.7 MHz"
+  ],
+  "speakers": "no built-in speaker; external speaker or speaker power supply",
+  "power": "separate power supply for 115 V AC, 6 V DC or 12 V DC",
+  "circuit": "dual conversion",
+  "features": [
+   "AM, SSB and CW",
+   "S-meter",
+   "ANL",
+   "headphone jack",
+   "made for mobile use"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/g66.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Gonset",
+  "model": "G-66B",
+  "name": "Mobile Amateur Receiver",
+  "family": "G-66",
+  "bands": [
+   "AM 0.54-2 MHz",
+   "SW amateur bands 3.5-29.7 MHz"
+  ],
+  "speakers": "no built-in speaker; external speaker or speaker power supply",
+  "power": "separate power supply for 115 V AC, 6 V DC or 12 V DC",
+  "circuit": "tube, dual conversion, extra 6BH6 IF stage",
+  "features": [
+   "AM, SSB and CW",
+   "S-meter",
+   "ANL with improved noise limiting on the higher bands",
+   "headphone jack"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/g66b.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "McKay Dymek",
+  "model": "DR22C",
+  "name": "Shortwave Receiver",
+  "family": "DR22",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 50-29700 kHz"
+  ],
+  "power": "110-120/220-240 V AC",
+  "circuit": "43 ICs, 16 FETs, 18 transistors",
+  "features": [
+   "LED digital display",
+   "bandwidths 4 and 8 kHz",
+   "S-meter",
+   "ANL",
+   "fixed 5000 Hz notch",
+   "600-ohm line output",
+   "attenuator"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/dr22c.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "McKay Dymek",
+  "model": "DR33C",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 50-29700 kHz"
+  ],
+  "circuit": "56 ICs, 31 FETs, 20 transistors, Collins mechanical filters",
+  "features": [
+   "100 Hz digital display",
+   "S-meter",
+   "ANL",
+   "fixed 5000 Hz notch",
+   "600-ohm line output",
+   "attenuator"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/dr33c.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "McKay Dymek",
+  "model": "DR101",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 50-29700 kHz"
+  ],
+  "features": [
+   "1 kHz digital display",
+   "variable-rate incremental tuning",
+   "S-meter",
+   "ANL",
+   "fixed 5000 Hz notch",
+   "600-ohm line output",
+   "attenuator"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/dr101.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "McKay Dymek",
+  "model": "DR333",
+  "name": "PC Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 10 kHz-30 MHz"
+  ],
+  "power": "12 V DC",
+  "circuit": "computer-controlled single-board receiver, dual conversion",
+  "features": [
+   "AM, SSB, CW, RTTY and FAX",
+   "6 kHz ceramic and 2.7 kHz mechanical filters",
+   "passband tuning",
+   "spectrum display",
+   "speaker and earphone outputs"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/dr333.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Microtelecom",
+  "model": "Perseus",
+  "name": "Perseus Software Defined Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 10 kHz-40 MHz"
+  ],
+  "power": "5 V DC",
+  "circuit": "direct-sampling SDR, 14-bit 80 MS/s ADC, FPGA down-converter",
+  "features": [
+   "audio through the PC sound card",
+   "spectrum recording up to 1600 kHz wide",
+   "made in Italy"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0122.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Palstar",
+  "model": "R30",
+  "name": "Shortwave Communications Receiver",
+  "family": "R30",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz"
+  ],
+  "speakers": "internal speaker",
+  "power": "AC adapter, 12 V DC or ten AA cells",
+  "circuit": "AM, LSB, USB and CW",
+  "features": [
+   "bandwidths 6 kHz and 2.5 kHz",
+   "100 memories",
+   "analog S-meter",
+   "AGC fast/slow",
+   "10 dB attenuator",
+   "line output",
+   "made in Ohio, USA"
+  ],
+  "soundNotes": "retailer describes its clear, quiet sound as its best feature",
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0330.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Palstar",
+  "model": "R30A",
+  "name": "Shortwave Communications Receiver",
+  "family": "R30",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz"
+  ],
+  "speakers": "internal speaker",
+  "power": "AC adapter, 12 V DC or ten AA cells",
+  "circuit": "AM, LSB, USB and CW",
+  "features": [
+   "Collins filters 5.8 kHz and 2.5 kHz",
+   "100 memories",
+   "analog S-meter",
+   "AGC fast/slow",
+   "10 dB attenuator",
+   "larger cabinet than R30"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0530.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Quality US Tech",
+  "model": "8A",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 150 kHz-30 MHz",
+   "FM 88-108 MHz"
+  ],
+  "speakers": "built-in 4-inch speaker",
+  "audioWatts": "0.75 W",
+  "power": "9 V DC",
+  "features": [
+   "60 memories",
+   "wood case",
+   "keypad",
+   "7 kHz AM selectivity",
+   "line output",
+   "clock timer",
+   "ferrite loop for AM"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/8A.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "RFspace",
+  "model": "SDR-IQ",
+  "name": "Software Defined Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 500 Hz-30 MHz"
+  ],
+  "power": "USB bus power",
+  "circuit": "SDR, 14-bit ADC, 67 MHz sampling",
+  "features": [
+   "AM, wide FM, narrow FM, USB, LSB, DSB and CW",
+   "adjustable DSP filters",
+   "SpectraVue spectrum software"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0106.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "RFspace",
+  "model": "SDR-14",
+  "name": "Software Defined Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 0-30 MHz"
+  ],
+  "circuit": "SDR, 14-bit ADC sampling at 66.667 MHz, digital down-converter",
+  "features": [
+   "USB, LSB, AM, FM, wide FM, CW and DSB",
+   "continuously adjustable filters",
+   "panoramic adapter use"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0014.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "RFspace",
+  "model": "NetSDR",
+  "name": "Networked Software Defined Receiver",
+  "circuit": "SDR, 16-bit 80 MHz ADC, 1.6 MHz I/Q bandwidth",
+  "features": [
+   "Ethernet connection to a PC",
+   "works over the Internet with SDR-Radio software"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0383.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "RME",
+  "model": "4350A",
+  "name": "Amateur Band Receiver",
+  "family": "4350",
+  "bands": [
+   "SW amateur bands 1.8-29.7 MHz"
+  ],
+  "speakers": "needs an external speaker",
+  "features": [
+   "BFO",
+   "ANL",
+   "dual tuning speed",
+   "S-meter",
+   "antenna trimmer",
+   "100 kHz calibrator"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/4350A.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "RME",
+  "model": "6900",
+  "name": "Amateur Band Receiver",
+  "bands": [
+   "SW amateur bands 3.5-29.7 MHz"
+  ],
+  "speakers": "needs an external speaker",
+  "features": [
+   "linear tuning",
+   "BFO",
+   "ANL",
+   "T-notch",
+   "AGC",
+   "S-meter",
+   "100 kHz calibrator"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/6900.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "RME",
+  "model": "4300",
+  "name": "Amateur Band Receiver",
+  "bands": [
+   "SW amateur bands 1.8-29.7 MHz"
+  ],
+  "speakers": "needs an external speaker",
+  "features": [
+   "BFO",
+   "ANL",
+   "dual tuning speed",
+   "S-meter",
+   "antenna trimmer"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/4300.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Standard",
+  "model": "C-6500",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "AM",
+   "SW 0.5-30 MHz"
+  ],
+  "speakers": "front-firing speaker",
+  "audioWatts": "1.5 W",
+  "power": "120 V AC, 13.8 V DC or eight D cells",
+  "circuit": "solid-state, triple conversion, crystal-controlled oscillator",
+  "features": [
+   "AM, USB, LSB",
+   "7 kHz AM and 4 kHz SSB bandwidths",
+   "S-meter",
+   "attenuator",
+   "line output",
+   "telescopic antenna"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/C6500.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Squires-Sanders",
+  "model": "SS-1R",
+  "name": "Amateur Receiver",
+  "bands": [
+   "SW amateur bands 3.5-29 MHz",
+   "WWV 5, 10 and 15 MHz"
+  ],
+  "power": "115/230 V AC",
+  "features": [
+   "odometer-style digital dial with analog dial",
+   "motor-assisted tuning",
+   "built for commercial and broadcast use"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/SS1r.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Target",
+  "model": "HF3",
+  "name": "Shortwave Receiver",
+  "family": "HF3",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 30 kHz-30 MHz"
+  ],
+  "speakers": "built-in speaker",
+  "audioWatts": "2 W",
+  "power": "12 V DC",
+  "circuit": "double conversion",
+  "features": [
+   "AM, USB, LSB",
+   "6 kHz AM and 3.8 kHz SSB bandwidths",
+   "LCD bar-graph signal meter",
+   "attenuator",
+   "made in England"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hf3.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Watkins-Johnson",
+  "model": "HF-1000A",
+  "name": "LF/MF/HF Receiver",
+  "family": "HF-1000",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 5 kHz-30 MHz"
+  ],
+  "audioWatts": "1 W",
+  "power": "97-253 V AC",
+  "circuit": "fully synthesized, analog and DSP",
+  "features": [
+   "synchronous AM",
+   "DSP IF filters",
+   "passband tuning",
+   "noise blanker",
+   "AGC fast 25 ms / slow 4 s",
+   "100 memories",
+   "1 Hz tuning",
+   "RS-232 remote control"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/1500.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Galaxy",
+  "model": "R-530",
+  "name": "Communications Receiver",
+  "bands": [
+   "AM",
+   "SW 0.5-30 MHz"
+  ],
+  "circuit": "AM, USB and LSB",
+  "features": [
+   "2.1 kHz filter standard, optional 6 kHz AM and 500 Hz CW filters",
+   "noise blanker",
+   "attenuator",
+   "AVC fast/slow"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/R530.html"
+ },
+ {
+  "type": "home",
+  "brand": "Grundig",
+  "model": "Classic 960",
+  "name": "Classic 960 Anniversary Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "SW 4.5-12 MHz",
+   "SW 12-22 MHz"
+  ],
+  "stereo": true,
+  "speakers": "two 3-inch side speakers and one front-firing 4-inch speaker",
+  "features": [
+   "solid wood cabinet",
+   "illuminated gold-tone dial",
+   "auxiliary inputs",
+   "external antenna connections",
+   "replica of the original Grundig 960"
+  ],
+  "soundNotes": "maker describes a warm, rich, full-bodied tone with a spacious stereo image and bass from the front speaker",
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0960.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-6700W",
+  "name": "Worldband Receiver",
+  "family": "ICF-6700",
+  "bands": [
+   "AM",
+   "FM 87.5-180 MHz",
+   "SW 1.6-30 MHz"
+  ],
+  "power": "110/120/220/240 V AC or six D cells",
+  "features": [
+   "analog and digital displays",
+   "AFC",
+   "bass and treble controls",
+   "wide/narrow selectivity",
+   "BFO for SSB/CW",
+   "flywheel tuning knob",
+   "record output"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/icf6700w.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-6800W",
+  "name": "Worldband Receiver",
+  "bands": [
+   "AM",
+   "FM 87.5-180 MHz",
+   "SW 1.6-30 MHz"
+  ],
+  "power": "110/120/220/240 V AC or six D cells",
+  "circuit": "dual conversion superheterodyne, quartz PLL synthesized",
+  "features": [
+   "analog and LED digital displays",
+   "AFC",
+   "bass and treble controls",
+   "wide/narrow selectivity",
+   "BFO for SSB/CW",
+   "S-meter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/icf6800w.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "R-7",
+  "name": "Communications Receiver",
+  "family": "R-7",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 10 kHz-30 MHz"
+  ],
+  "speakers": "speaker built into the left panel",
+  "power": "AC or 12 V DC",
+  "features": [
+   "SSB, CW, RTTY, SSTV and AM",
+   "2.3 kHz filter standard; optional 300 Hz to 6 kHz filters",
+   "passband tuning",
+   "IF notch",
+   "4-position AGC",
+   "RIT",
+   "RF preamp",
+   "digital/analog display"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r7.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "R-7A",
+  "name": "Communications Receiver",
+  "family": "R-7",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 10 kHz-30 MHz"
+  ],
+  "features": [
+   "SSB, CW, RTTY, SSTV and AM",
+   "selectivity 9, 2.3 and 0.5 kHz",
+   "passband tuning",
+   "IF notch",
+   "4-position AGC",
+   "RIT",
+   "RF preamp",
+   "strong sensitivity on the lower HF tropical bands"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r7a.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "SW-8",
+  "name": "Portable Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz",
+   "FM 87-108 MHz",
+   "Air 118-137 MHz"
+  ],
+  "speakers": "heavy forward-facing speaker",
+  "power": "six D cells or AC",
+  "circuit": "AM, USB and LSB",
+  "features": [
+   "tone control",
+   "backlit LCD with 100 Hz resolution",
+   "keypad and memories",
+   "41-inch telescopic whip",
+   "removable carry handle"
+  ],
+  "soundNotes": "retailer says the heavy front speaker and tone control give pleasing fidelity",
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0088.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "SW-4A",
+  "name": "Shortwave Broadcast Receiver",
+  "bands": [
+   "LW 0.15-0.5 MHz",
+   "AM",
+   "SW broadcast bands 5.95-26.05 MHz"
+  ],
+  "circuit": "hybrid tube and solid-state, AM only",
+  "features": [
+   "crystal-controlled 600 kHz ranges",
+   "optional crystals for more ranges"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/sw4a.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "SSR-1",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 0.5-30 MHz"
+  ],
+  "speakers": "built-in front-firing speaker",
+  "power": "117 V AC or eight D cells",
+  "circuit": "AM, USB, LSB and CW",
+  "features": [
+   "MHz dial and 10 kHz main dial",
+   "telescopic antenna",
+   "local/DX switch",
+   "made in Japan by Seiwa"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/ssr1.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "R-8A",
+  "name": "World Band Communications Receiver",
+  "family": "R-8",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz"
+  ],
+  "circuit": "microprocessor-controlled, synthesized",
+  "features": [
+   "AM, FM, USB, LSB, RTTY and CW",
+   "8-pole IF filter with five bandwidths",
+   "synchronous detector",
+   "notch",
+   "noise blanker",
+   "440 memories",
+   "two VFOs"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r8a.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "DSR-2",
+  "name": "Professional Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 10 kHz-30 MHz"
+  ],
+  "features": [
+   "USB, LSB, CW, RTTY, AM and ISB",
+   "100 Hz digital readout",
+   "preselector 0.5-10 MHz",
+   "600-ohm balanced ISB output"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/dsr2.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "R-4B",
+  "name": "Amateur Band Receiver",
+  "family": "R-4",
+  "bands": [
+   "SW amateur bands 3.5-29 MHz",
+   "ten optional 500 kHz crystal ranges"
+  ],
+  "speakers": "needs an external speaker",
+  "features": [
+   "SSB, CW and AM",
+   "passband tuning",
+   "25 kHz crystal calibrator",
+   "line output",
+   "dial accuracy about 1 kHz"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r4b.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Drake",
+  "model": "2-C",
+  "name": "Amateur Receiver",
+  "family": "2-C",
+  "bands": [
+   "SW amateur bands 3.5-29 MHz"
+  ],
+  "circuit": "USB, LSB, CW and AM",
+  "features": [
+   "bandwidths 0.4, 2.4 and 4.8 kHz",
+   "optional crystals for 500 kHz ranges from 3 to 30 MHz",
+   "matches the 2NT transmitter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/2C.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-28A",
+  "name": "Super Skyrider",
+  "family": "SX-28",
+  "bands": [
+   "AM",
+   "SW 0.55-42 MHz"
+  ],
+  "features": [
+   "six bands",
+   "calibrated amateur bandspread",
+   "tone control",
+   "bass switch",
+   "noise limiter",
+   "flywheel tuning",
+   "AVC on/off",
+   "phono input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/sx028A.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-43",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 0.54-54 MHz",
+   "FM 86-109 MHz"
+  ],
+  "features": [
+   "4-position selectivity",
+   "BFO",
+   "tone high/low switch",
+   "noise limiter",
+   "flywheel tuning",
+   "phono input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/sx043.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-71",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.6-35 MHz",
+   "VHF 46-56 MHz"
+  ],
+  "speakers": "needs an external speaker",
+  "power": "105-125 V AC",
+  "circuit": "14 tubes including 6K6GT output, double conversion",
+  "features": [
+   "bandspread",
+   "BFO",
+   "ANL",
+   "tone control",
+   "phono input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/sx071.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-100",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.72-34 MHz"
+  ],
+  "features": [
+   "notch filter",
+   "100 kHz calibrator",
+   "BFO",
+   "ANL",
+   "amateur bandspread",
+   "500-ohm line output",
+   "phono input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/sx100.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-110",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.55-34 MHz"
+  ],
+  "power": "105-125 V AC",
+  "circuit": "8 tubes (6SG7, 6SA7, 6SG7, 6SK7, 6SC7, 6K6GT output, 6H6, 5Y3GT), superheterodyne",
+  "features": [
+   "tone low/medium/high",
+   "BFO",
+   "ANL",
+   "AVC on/off",
+   "bandspread"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/sx110.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "SX-122",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.72-34 MHz"
+  ],
+  "speakers": "no internal speaker",
+  "power": "105-125 V AC",
+  "circuit": "11 tubes, dual conversion (1650 kHz and 50 kHz IFs), product detector",
+  "features": [
+   "SSB/CW product detector and AM envelope detector",
+   "bandspread for 80-10 m and CB",
+   "ANL",
+   "BFO"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/sx122.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "S-119",
+  "name": "Sky Buddy II",
+  "bands": [
+   "AM 535-1640 kHz",
+   "SW 2-16.4 MHz"
+  ],
+  "speakers": "built-in speaker",
+  "power": "105-125 V AC",
+  "circuit": "3 tubes (6BE6, 6BA6, 6CM8) plus diode detector, superheterodyne",
+  "features": [
+   "ferrite AM antenna",
+   "speaker/phone switch",
+   "voice/code switch"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/s119.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hallicrafters",
+  "model": "WR-600W",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.6-30 MHz"
+  ],
+  "speakers": "built-in 5-inch speaker",
+  "power": "105-125 V AC",
+  "circuit": "4 tubes (12BE6, 12BA6, 12AV6, 50C5) plus selenium rectifier",
+  "features": [
+   "bandspread scale",
+   "BFO",
+   "ferrite AM antenna",
+   "telescopic whip",
+   "walnut-look metal cabinet"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/wr600w.html"
+ },
+ {
+  "type": "home",
+  "brand": "Hallicrafters",
+  "model": "CR3000",
+  "name": "AM/FM/SW Stereo Receiver",
+  "bands": [
+   "LW 190-400 kHz",
+   "AM",
+   "FM stereo",
+   "SW 2-18.2 MHz"
+  ],
+  "stereo": true,
+  "audioWatts": "2 x 10 W RMS",
+  "features": [
+   "bass and treble",
+   "loudness",
+   "BFO",
+   "S-meter",
+   "phono and tape inputs",
+   "speakers not supplied"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/CR3000.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-100",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.6-30 MHz"
+  ],
+  "speakers": "no built-in speaker; S-100 speaker suggested",
+  "power": "117 V AC",
+  "features": [
+   "20 m bandspread",
+   "noise limiter",
+   "AVC on/off",
+   "antenna trimmer",
+   "S-meter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hq100.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-145",
+  "name": "General Coverage Receiver",
+  "family": "HQ-145",
+  "bands": [
+   "AM",
+   "SW 1.6-30 MHz"
+  ],
+  "speakers": "no built-in speaker; S-200 speaker suggested",
+  "power": "117 V AC",
+  "features": [
+   "slot filter",
+   "flywheel tuning",
+   "AVC off/slow/medium/fast",
+   "noise limiter",
+   "S-meter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hq145.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-150",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.32-31 MHz"
+  ],
+  "speakers": "no built-in speaker",
+  "features": [
+   "Q-multiplier",
+   "amateur bandspread",
+   "noise limiter",
+   "AVC on/off",
+   "S-meter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hq150.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-180",
+  "name": "General Coverage Receiver",
+  "family": "HQ-180",
+  "bands": [
+   "AM",
+   "SW 1.05-30 MHz"
+  ],
+  "speakers": "no built-in speaker; S-200 speaker suggested",
+  "features": [
+   "amateur bandspread",
+   "slot filter",
+   "vernier tuning",
+   "noise limiter",
+   "AVC on/off"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hq180.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-200",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 0.54-30 MHz"
+  ],
+  "speakers": "no built-in speaker; S-101 speaker suggested",
+  "features": [
+   "BFO for SSB/CW",
+   "independent Q-multiplier",
+   "amateur bandspread",
+   "noise limiter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hq200.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Hammarlund",
+  "model": "HQ-215",
+  "name": "Amateur Receiver",
+  "bands": [
+   "SW amateur bands 3.4-30.2 MHz"
+  ],
+  "speakers": "no built-in speaker",
+  "circuit": "solid-state, 26 transistors, dual conversion",
+  "features": [
+   "USB, LSB, CW and AM",
+   "2.1 kHz mechanical filter",
+   "optional AM and CW filters"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hq215.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "HRO-50",
+  "name": "Communications Receiver",
+  "family": "HRO-50",
+  "bands": [
+   "SW 1.7-30 MHz with supplied coils",
+   "optional coils down to 50 kHz"
+  ],
+  "features": [
+   "plug-in band coils",
+   "micrometer dial with about 12 feet of scale",
+   "tone control",
+   "BFO",
+   "phono input",
+   "8 or 500 ohm output"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/HRO50.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "HRO-60",
+  "name": "Communications Receiver",
+  "bands": [
+   "SW 1.7-30 MHz with supplied coils",
+   "optional coils from 50 kHz to 54 MHz"
+  ],
+  "features": [
+   "plug-in band coils",
+   "micrometer dial with about 12 feet of scale",
+   "tone control",
+   "BFO",
+   "phono input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/HRO60.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "NC-60",
+  "name": "NC Sixty Special",
+  "bands": [
+   "AM",
+   "SW 1.6-31 MHz"
+  ],
+  "speakers": "built-in speaker",
+  "features": [
+   "bandspread",
+   "CW/phone switch",
+   "gray or blue cabinet"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/nc060.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "NC-98",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.6-40 MHz"
+  ],
+  "speakers": "no built-in speaker; NC-98TS speaker suggested",
+  "features": [
+   "amateur bandspread",
+   "tone high/low",
+   "pitch control",
+   "S-meter",
+   "phono input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/nc098.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "NC-183D",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.6-31 MHz",
+   "VHF 48-56 MHz"
+  ],
+  "circuit": "dual conversion",
+  "features": [
+   "six bandwidths from 3.5 to 0.1 kHz",
+   "noise limiter",
+   "AGC",
+   "amateur bandspread",
+   "S-meter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/nc183d.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "NC-190",
+  "name": "General Coverage Receiver",
+  "bands": [
+   "AM",
+   "SW 1.6-30 MHz"
+  ],
+  "features": [
+   "separate amateur and international broadcast bandspread dials",
+   "bandwidths 0.6, 3 and 5 kHz",
+   "BFO",
+   "ANL",
+   "AGC on/off"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/nc190.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "National",
+  "model": "HRO-600",
+  "name": "Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 60 kHz-30 MHz"
+  ],
+  "features": [
+   "nixie or mechanical digital frequency readout",
+   "AGC slow/medium/fast",
+   "preselector",
+   "attenuator",
+   "600-ohm line output",
+   "rack mounting"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/HRO600.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "JRC",
+  "model": "NRD-535",
+  "name": "Communications Receiver",
+  "family": "NRD-535",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 90 kHz-30 MHz"
+  ],
+  "circuit": "triple conversion superheterodyne, 1 Hz PLL synthesizer",
+  "features": [
+   "AM, USB, LSB, CW, RTTY, FAX and narrow FM",
+   "passband shift",
+   "notch",
+   "200 memories"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/1535.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "JRC",
+  "model": "NRD-515",
+  "name": "Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz"
+  ],
+  "circuit": "up-conversion double superheterodyne, PLL digital VFO",
+  "features": [
+   "RTTY, CW, USB, LSB and AM",
+   "optical rotary encoder tuning",
+   "marine-radio heritage"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/nrd515.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "JRC",
+  "model": "NRD-505",
+  "name": "Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz"
+  ],
+  "circuit": "dual conversion superheterodyne",
+  "features": [
+   "RTTY, AM, LSB, USB and CW",
+   "AM wide 4 kHz and narrow 2 kHz filters",
+   "RIT",
+   "noise blanker",
+   "digital and analog display",
+   "JRC's first receiver for amateurs and SWLs"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/nrd505.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "JRC",
+  "model": "NRD-630",
+  "name": "HF Commercial Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 90 kHz-30 MHz"
+  ],
+  "speakers": "built-in speaker",
+  "features": [
+   "LSB, USB, AM, CW and FSK",
+   "bandwidths 6, 3, 2.7, 1, 0.5 and 0.3 kHz",
+   "passband shift",
+   "noise blanker",
+   "300 memories",
+   "AGC off/slow/fast/data"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/nrd630.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kenwood",
+  "model": "R-600",
+  "name": "Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 150 kHz-30 MHz"
+  ],
+  "power": "100/120/220/240 V AC",
+  "features": [
+   "thirty 1 MHz bands",
+   "1 kHz digital display",
+   "wide/narrow selectivity",
+   "noise blanker",
+   "attenuator",
+   "tone control",
+   "record jack",
+   "replaced the R-300"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r600.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kenwood",
+  "model": "R-300",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 170 kHz-30 MHz"
+  ],
+  "circuit": "dual conversion, AM and SSB",
+  "features": [
+   "wide/narrow selectivity 5.0/2.5 kHz",
+   "bandspread for amateur and broadcast bands",
+   "500 kHz crystal calibrator",
+   "ANL",
+   "BFO",
+   "tone switch"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r300.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kenwood",
+  "model": "QR-666",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW 170-410 kHz",
+   "AM",
+   "SW 0.525-30 MHz"
+  ],
+  "circuit": "solid-state, dual conversion, AM and SSB",
+  "features": [
+   "wide/narrow selectivity 5.0/2.5 kHz",
+   "bandspread",
+   "ANL",
+   "BFO",
+   "tone switch",
+   "external speaker jack"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/qr666.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Lowe",
+  "model": "HF-125",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 30 kHz-30 MHz"
+  ],
+  "audioWatts": "1.25 W",
+  "power": "12 V DC or optional eight AA NiCd pack",
+  "features": [
+   "AM, USB, LSB and CW; FM and synchronous AM optional",
+   "bandwidths 2.5, 4, 7 and 10 kHz",
+   "400 Hz CW audio filter",
+   "30 memories"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hf125.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Lowe",
+  "model": "HF-235",
+  "name": "Rack-Mount Shortwave Receiver",
+  "family": "HF-225",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 30 kHz-30 MHz"
+  ],
+  "audioWatts": "1.6 W",
+  "power": "12 V DC",
+  "features": [
+   "CW, AM, LSB, USB and FM",
+   "selectivity 10/7/4/2.2 kHz",
+   "200 Hz CW audio filter",
+   "30 memories",
+   "tone control",
+   "dual VFOs",
+   "RS-232"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hf235.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Lowe",
+  "model": "HF-250",
+  "name": "Europa Shortwave Receiver",
+  "family": "HF-225",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 30 kHz-30 MHz"
+  ],
+  "audioWatts": "1.6 W",
+  "power": "12 V DC",
+  "features": [
+   "CW, AM, LSB, USB and FM",
+   "selectivity 10/7/4/2.2 kHz",
+   "255 memories",
+   "tone control",
+   "200 Hz CW audio filter",
+   "made in England"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/hf250.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Ten-Tec",
+  "model": "RX-320D",
+  "name": "PC-Controlled HF Receiver",
+  "family": "RX-320",
+  "circuit": "DSP receiver controlled from a PC",
+  "features": [
+   "virtual tuning knob in PC software",
+   "dual S-meter (current and peak)",
+   "12 kHz IF output for DRM"
+  ],
+  "soundNotes": "retailer calls its shortwave performance exceptional for the price",
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0321.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Ten-Tec",
+  "model": "RX-340",
+  "name": "Professional HF Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 5 kHz-30 MHz"
+  ],
+  "circuit": "triple-IF analog front end with DSP detection, filters, AGC, passband tuning and noise blanker",
+  "features": [
+   "57 DSP bandwidths",
+   "1 Hz tuning",
+   "blue-green vacuum fluorescent displays"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0340.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Ten-Tec",
+  "model": "RX-350D",
+  "name": "HF DSP Receiver",
+  "family": "RX-350",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz"
+  ],
+  "circuit": "IF-level DSP",
+  "features": [
+   "34 DSP bandwidths from 300 Hz to 8 kHz",
+   "passband tuning",
+   "automatic notch",
+   "DSP noise reduction",
+   "large LCD",
+   "12 kHz IF output for DRM"
+  ],
+  "soundNotes": "retailer says the wide 8 kHz filter gives pleasing AM and synchronous AM audio",
+  "source": "https://www.universal-radio.com/catalog/commrxvr/0350.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Yaesu",
+  "model": "FRG-8800",
+  "name": "Communications Receiver",
+  "features": [
+   "AM, LSB, USB, CW and FM",
+   "LCD with 100 Hz display and bar-graph meter",
+   "12 memories",
+   "selectable AGC",
+   "noise blanker",
+   "two 24-hour clocks",
+   "optional internal VHF converter 118-174 MHz"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/frg8800.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Yaesu",
+  "model": "FRG-7000",
+  "name": "Shortwave Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 250 kHz-29.9 MHz"
+  ],
+  "features": [
+   "AM, SSB and CW",
+   "digital display",
+   "preselector",
+   "tone control",
+   "attenuator",
+   "dual time-zone clock timer"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/frg7000.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Icom",
+  "model": "IC-R70",
+  "name": "Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 100 kHz-30 MHz"
+  ],
+  "circuit": "quadruple conversion superheterodyne",
+  "features": [
+   "AM, SSB, RTTY and CW; FM optional",
+   "passband tuning",
+   "IF notch",
+   "adjustable AGC",
+   "dual VFOs",
+   "noise blanker",
+   "preamplifier"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r70.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Icom",
+  "model": "IC-R72",
+  "name": "Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 30 kHz-30 MHz"
+  ],
+  "circuit": "triple conversion superheterodyne, direct digital synthesizer",
+  "features": [
+   "99 memories",
+   "tone control",
+   "preamp",
+   "attenuator",
+   "squelch",
+   "24-hour clock timer"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/r72.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Collins",
+  "model": "75A-3",
+  "name": "Amateur Receiver",
+  "family": "75A",
+  "bands": [
+   "SW amateur bands 1.5-30 MHz"
+  ],
+  "circuit": "tube, Collins mechanical filter",
+  "features": [
+   "CW, MCW and AM phone",
+   "3 kHz mechanical filter, optional 800 Hz",
+   "backlit signal meter",
+   "first Collins receiver with the mechanical filter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/75a3.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Collins",
+  "model": "651S-1",
+  "name": "Professional Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 250 kHz-30 MHz"
+  ],
+  "power": "115/230 V AC",
+  "features": [
+   "AM, CW, LSB and USB",
+   "bandwidths 16, 6 and 2.7 kHz",
+   "100 Hz display",
+   "line output"
+  ],
+  "source": "https://www.universal-radio.com/catalog/commrxvr/651s1.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "CountyComm",
+  "model": "GP-5/SSB",
+  "name": "GP-5/SSB World Band Receiver",
+  "family": "GP-5",
+  "bands": [
+   "LW 150-520 kHz",
+   "AM 520-1710 kHz",
+   "SW 1.711-30 MHz",
+   "FM stereo"
+  ],
+  "power": "3 x AA cells or 5 V mini-USB",
+  "features": [
+   "LSB and USB with its own narrow bandwidth",
+   "Easy Tuning Mode scanning",
+   "charges Ni-MH cells over USB",
+   "same radio as the Tecsun PL-365"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0905.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Freeplay",
+  "model": "Summit",
+  "name": "Freeplay Summit Self-Powered Radio",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 5.9-15.6 MHz",
+   "FM"
+  ],
+  "power": "wind-up dynamo, solar panel or rechargeable battery with AC adapter",
+  "features": [
+   "30 presets",
+   "12/24-hour alarm clock",
+   "snooze",
+   "dial lock",
+   "9/10 kHz AM steps"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0938.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Freeplay",
+  "model": "Plus",
+  "name": "Freeplay Plus Wind-Up Radio",
+  "bands": [
+   "AM",
+   "SW 3.0-18.1 MHz",
+   "FM"
+  ],
+  "power": "built-in NiMH pack charged by wind-up generator, solar panel or AC adapter",
+  "features": [
+   "ten shortwave bands",
+   "detachable 3-LED light with magnetic base",
+   "over 40 hours per charge"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/1468.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Freeplay",
+  "model": "FPR2S-GSW",
+  "name": "Freeplay Global Shortwave",
+  "bands": [
+   "AM 500-1700 kHz",
+   "SW 5-18 MHz",
+   "FM"
+  ],
+  "speakers": "4-inch speaker",
+  "power": "clockwork spring generator, solar panel or optional AC/DC adapter",
+  "features": [
+   "plays up to an hour on spring power",
+   "ferrite bar AM antenna",
+   "navy blue case"
+  ],
+  "soundNotes": "maker copy promises full audio from the 4-inch speaker",
+  "source": "https://www.universal-radio.com/catalog/portable/4091.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kchibo",
+  "model": "KK-E200",
+  "name": "Portable AM/FM/SW Radio",
+  "bands": [
+   "AM 520-1620 kHz",
+   "FM 87.5-108 MHz",
+   "SW 2.3-7.3 MHz",
+   "SW 9.5-26.5 MHz"
+  ],
+  "power": "3 x AA cells or 5 V DC",
+  "features": [
+   "backlit LCD",
+   "keypad entry",
+   "24 memories",
+   "FM stereo to earphones",
+   "external antenna jack"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0202.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Kaiwa",
+  "model": "KA-818",
+  "name": "Pocket World Band Radio",
+  "bands": [
+   "AM 525-1610 kHz",
+   "FM 87-108 MHz",
+   "SW 5.9-18.3 MHz (six bands)"
+  ],
+  "features": [
+   "digital pocket portable",
+   "12-hour clock that can switch the radio on"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/1818.html"
+ },
+ {
+  "type": "digital",
+  "brand": "UniWave",
+  "model": "Di-Wave 100",
+  "name": "DRM Portable Radio",
+  "bands": [
+   "LW 150-288 kHz",
+   "AM 522-1620 kHz",
+   "SW 2.3-30 MHz",
+   "FM 87.5-108 MHz",
+   "DRM"
+  ],
+  "features": [
+   "DRM digital on LW, MW and SW",
+   "768 memories",
+   "10-minute time-shift",
+   "USB/SD media player",
+   "no SSB"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0023.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Toshiba",
+  "model": "RP-F11",
+  "name": "11-Band World Band Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "SW 2.3-21.9 MHz (nine bands)"
+  ],
+  "features": [
+   "electronic band buttons with LED indicators",
+   "three-way tone switch",
+   "analog tuning meter"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/RPF11.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Uniden",
+  "model": "CR-2021",
+  "name": "World Band Radio",
+  "bands": [
+   "LW",
+   "AM",
+   "FM",
+   "SW 1.6-30 MHz"
+  ],
+  "circuit": "triple conversion superheterodyne",
+  "features": [
+   "SSB and CW",
+   "12 memories",
+   "keypad and tuning knob",
+   "scan between two frequencies",
+   "ferrite bar and telescopic antennas"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/CR2021.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sharp",
+  "model": "FV-610",
+  "name": "World Band Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 5.85-21.9 MHz (seven bands)",
+   "FM stereo"
+  ],
+  "speakers": "3.125-inch speaker",
+  "power": "5 x AA cells plus two SR44 cells",
+  "circuit": "dual conversion superheterodyne",
+  "features": [
+   "analog and digital displays",
+   "12/24-hour clock with snooze",
+   "black or gold cabinet"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/fv610.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Magnavox",
+  "model": "D2999",
+  "name": "General Coverage Portable Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "features": [
+   "keypad entry",
+   "16 memories",
+   "three tuning speeds",
+   "BFO for CW/SSB",
+   "narrow/wide bandwidth switch",
+   "S-meter",
+   "local/DX switch",
+   "made by Philips"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/d2999.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Magnavox",
+  "model": "D2935",
+  "name": "General Coverage Portable Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "power": "AC, 12 V DC or six D cells",
+  "features": [
+   "membrane keypad",
+   "9 memories",
+   "BFO for CW/SSB",
+   "LED S-meter",
+   "tone control",
+   "line output",
+   "local/DX switch"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/d2935.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Magnavox",
+  "model": "AE3625",
+  "name": "13-Band Portable",
+  "bands": [
+   "AM",
+   "FM",
+   "SW 11-120 m (13 bands incl. tropical)"
+  ],
+  "features": [
+   "15 presets",
+   "dot-matrix LCD",
+   "12-hour clock alarm",
+   "tone switch"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/ae3625.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Philips",
+  "model": "AE3905",
+  "name": "Compact World Band Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 170-29995 kHz",
+   "FM stereo"
+  ],
+  "power": "2 x AAA cells",
+  "features": [
+   "18 memories",
+   "clock-map with sleep",
+   "local/DX switch",
+   "tone switch",
+   "made in Austria"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/ae3905.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-9000",
+  "name": "World Band Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM"
+  ],
+  "speakers": "two speakers, 7 x 5 inch and 2.6 inch",
+  "features": [
+   "bass and treble",
+   "loudness",
+   "ANL",
+   "RF gain",
+   "15 memories",
+   "keypad",
+   "scanning",
+   "four-event timer",
+   "aux audio input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/rf9000.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-6300",
+  "name": "World Band Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 150-30000 kHz",
+   "FM"
+  ],
+  "speakers": "5-inch speaker",
+  "power": "AC or six D and four AA cells",
+  "circuit": "double conversion, quartz synthesized",
+  "features": [
+   "bass and treble controls",
+   "12 memories",
+   "BFO",
+   "RF gain",
+   "record output"
+  ],
+  "soundNotes": "retailer says the 5-inch speaker with bass and treble gives great sound",
+  "source": "https://www.universal-radio.com/catalog/portable/rf6300.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-8000",
+  "name": "Command Center Receiver",
+  "bands": [
+   "LW 150-400 kHz",
+   "AM",
+   "SW 1.5-30 MHz",
+   "FM",
+   "VHF 30-230 MHz"
+  ],
+  "power": "eight D cells or 120 V AC",
+  "circuit": "double superheterodyne, 4 ICs, 1 FET, 73 transistors",
+  "features": [
+   "24 bands",
+   "SSB and CW on shortwave",
+   "frame antenna for shortwave",
+   "dual telescopic antennas"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/rf8000.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-3000A",
+  "name": "Multiband Receiver",
+  "bands": [
+   "LW 100-400 kHz",
+   "AM",
+   "FM 87-108 MHz",
+   "SW 1.6-22 MHz"
+  ],
+  "circuit": "solid-state",
+  "features": [
+   "separate bass and treble controls",
+   "electrical fine tuning",
+   "tuning meter",
+   "AFC",
+   "AC/DC"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/rf3000a.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-B60",
+  "name": "World Band Receiver",
+  "family": "RF-B60",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 155-29999 kHz",
+   "FM 87.5-108 MHz"
+  ],
+  "power": "six AA cells or 6 V DC",
+  "circuit": "double conversion",
+  "features": [
+   "keypad",
+   "36 memories",
+   "S-meter",
+   "dual clock-timer",
+   "sleep"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/rfb60.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-799",
+  "name": "World Band Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "SW 2.3-26.1 MHz (12 bands)"
+  ],
+  "power": "110 V AC or four C cells",
+  "circuit": "single conversion, PLL synthesized",
+  "features": [
+   "10 memories",
+   "keypad",
+   "backlit LCD",
+   "clock with alarm and sleep"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/rf799.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "CRF-1",
+  "name": "Communications Receiver",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 10-30000 kHz",
+   "FM"
+  ],
+  "power": "AC pack, 12 V DC or eight D cells",
+  "circuit": "dual conversion, digital",
+  "features": [
+   "LSB, USB and CW",
+   "preselector",
+   "noise blanker",
+   "RF gain",
+   "muting",
+   "BNC antenna input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/crf1.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "CRF-5100",
+  "name": "Earth Orbiter",
+  "family": "CRF-5090",
+  "bands": [
+   "LW 150-400 kHz",
+   "AM",
+   "SW 1.6-26 MHz",
+   "FM",
+   "Air 108-136 MHz",
+   "VHF 147-174 MHz"
+  ],
+  "speakers": "4 x 6 inch speaker",
+  "power": "AC, eight D cells or 9 V DC",
+  "circuit": "solid-state, ten bands",
+  "features": [
+   "rotary turret band selector",
+   "BFO",
+   "RF gain",
+   "squelch",
+   "AFC",
+   "tone controls",
+   "S-meter"
+  ],
+  "soundNotes": "retailer says the 4 x 6 inch speaker delivers full sound",
+  "source": "https://www.universal-radio.com/catalog/portable/crf5100.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "CRF-V21",
+  "name": "Visual World Band Radio",
+  "bands": [
+   "LW",
+   "AM",
+   "SW 9 kHz-30 MHz",
+   "FM 76-88 MHz"
+  ],
+  "features": [
+   "built-in thermal printer for RTTY and weather FAX",
+   "spectrum display",
+   "NOAA satellite channels",
+   "optional GOES satellite antenna"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/crfv21.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-6500W",
+  "name": "Digital World Band Portable",
+  "bands": [
+   "AM",
+   "SW 3.9-28 MHz",
+   "FM"
+  ],
+  "circuit": "double conversion",
+  "features": [
+   "analog dial and digital display",
+   "S-meter",
+   "tone control",
+   "sensitivity switch",
+   "FM AFC",
+   "BFO for CW/SSB"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/icf6500.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-7700",
+  "name": "15-Band World Band Radio",
+  "bands": [
+   "LW 150-285 kHz",
+   "AM 530-1700 kHz",
+   "FM 76-108 MHz",
+   "SW 3.05-26.1 MHz (12 bands)"
+  ],
+  "circuit": "dual conversion",
+  "features": [
+   "rotary tuning",
+   "analog and digital displays",
+   "15 memories",
+   "two-position tone control",
+   "clock-timer"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/icf7700.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Satellit 400",
+  "name": "Satellit 400",
+  "bands": [
+   "LW 148-353 kHz",
+   "AM",
+   "FM",
+   "SW 1.6-30 MHz"
+  ],
+  "circuit": "dual conversion, digital",
+  "features": [
+   "keypad",
+   "24 memories",
+   "BFO for SSB",
+   "slide controls for volume, bass and treble"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/sat400.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Satellit 500",
+  "name": "Satellit 500",
+  "bands": [
+   "LW 148-353 kHz",
+   "AM",
+   "FM stereo",
+   "SW 1.6-30 MHz"
+  ],
+  "features": [
+   "SSB",
+   "42 alphanumeric memories",
+   "bass and treble",
+   "DX/local switch",
+   "AGC"
+  ],
+  "soundNotes": "retailer says it offers great sound",
+  "source": "https://www.universal-radio.com/catalog/portable/sat500.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "G3",
+  "name": "G3 Globe Traveler",
+  "bands": [
+   "LW",
+   "AM",
+   "FM stereo",
+   "SW",
+   "Air"
+  ],
+  "circuit": "dual conversion",
+  "features": [
+   "SSB",
+   "synchronous detection",
+   "700 labelled memories"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/4033.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "G6",
+  "name": "G6 Aviator",
+  "bands": [
+   "LW",
+   "AM",
+   "FM",
+   "SW",
+   "Air"
+  ],
+  "power": "2 x AA cells or AC adapter",
+  "circuit": "dual conversion",
+  "features": [
+   "SSB",
+   "keypad",
+   "24-hour clock with three alarms"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0600.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "G8",
+  "name": "G8 Traveler II",
+  "bands": [
+   "LW",
+   "AM",
+   "FM",
+   "SW 3.19-21.95 MHz (12 bands)"
+  ],
+  "power": "3 x AA cells or 6 V DC",
+  "circuit": "analog circuit with digital display",
+  "features": [
+   "24-hour alarm clock",
+   "backlit display",
+   "9/10 kHz AM steps"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0888.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "G4000A",
+  "name": "G4000A World Band Portable",
+  "bands": [
+   "LW 144-353 kHz",
+   "AM",
+   "SW 1.711-30 MHz",
+   "FM stereo"
+  ],
+  "power": "six AA cells or AC adapter",
+  "features": [
+   "thumbwheel SSB tuning",
+   "illuminated display",
+   "titanium-color cabinet",
+   "tilt stand"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/4000.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "S450DLX",
+  "name": "S450DLX Field Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "SW 1.7-30 MHz"
+  ],
+  "power": "six D cells or 9 V AC adapter",
+  "circuit": "dual conversion superheterodyne",
+  "features": [
+   "line in and line out",
+   "DX/local switch",
+   "illuminated keys",
+   "carry handle"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/5450.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Cosmopolit",
+  "name": "Cosmopolit Radio Cassette",
+  "bands": [
+   "AM",
+   "FM",
+   "SW (seven bands)"
+  ],
+  "features": [
+   "built-in cassette recorder",
+   "FM stereo to headphones",
+   "clock alarm with voice synthesizer"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/cosmopolit.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "RK-709",
+  "name": "12-Band Analog Portable",
+  "bands": [
+   "LW 145-285 kHz",
+   "AM",
+   "FM stereo",
+   "SW 3.9-21.85 MHz (nine bands)"
+  ],
+  "power": "3 x AA cells",
+  "features": [
+   "tuning LED",
+   "stereo LED",
+   "digital clock"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/rk709.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "YB-305",
+  "name": "Yacht Boy 305",
+  "bands": [
+   "AM",
+   "SW 2.3-21.85 MHz",
+   "FM stereo"
+  ],
+  "features": [
+   "keypad",
+   "30 presets",
+   "tone high/low",
+   "local/DX switch",
+   "sleep timer"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/yb305.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "YB-550PE",
+  "name": "Yacht Boy 550PE",
+  "bands": [
+   "AM",
+   "FM stereo",
+   "SW 1.711-29.999 MHz"
+  ],
+  "power": "3 x AA cells",
+  "features": [
+   "keypad",
+   "200 memories",
+   "bar-graph tuning meter",
+   "12/24-hour clock"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0550.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Mini World 100 PE",
+  "name": "Mini World 100 PE",
+  "bands": [
+   "AM 530-1710 kHz",
+   "FM stereo",
+   "SW 5.8-18.14 MHz (six bands)"
+  ],
+  "power": "2 x AA cells",
+  "features": [
+   "analog dial",
+   "stereo LED",
+   "titanium-color pocket cabinet"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/4040.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Traveller II",
+  "name": "Traveller II",
+  "bands": [
+   "AM",
+   "FM",
+   "SW 5.8-15.6 MHz (five bands)"
+  ],
+  "features": [
+   "world clock alarm-timer",
+   "gently rising Humane Wake System buzzer",
+   "24-city time selector"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/travel2.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Eton",
+  "model": "Satellit",
+  "name": "Eton Satellit (Grundig Edition)",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM stereo",
+   "Air"
+  ],
+  "features": [
+   "SSB (LSB/USB)",
+   "synchronous tuning that reduces distortion and fading",
+   "700 alphanumeric memories",
+   "clock radio"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0050.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Eton",
+  "model": "Executive Satellit",
+  "name": "Eton Executive Satellit",
+  "bands": [
+   "LW",
+   "AM",
+   "SW",
+   "FM stereo",
+   "Air"
+  ],
+  "features": [
+   "SSB (LSB/USB)",
+   "synchronous tuning",
+   "700 alphanumeric memories",
+   "wrap-around case that doubles as a stand"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/6050.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Eton",
+  "model": "Field",
+  "name": "Eton Field (Grundig Edition)",
+  "bands": [
+   "AM",
+   "FM stereo",
+   "SW 1.7-30 MHz"
+  ],
+  "features": [
+   "separate bass and treble knobs",
+   "wide/narrow selectivity",
+   "RF gain",
+   "RDS",
+   "50 memories",
+   "line output and aux input"
+  ],
+  "source": "https://www.universal-radio.com/catalog/portable/0018.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Argos",
+  "model": "CDAB8R",
+  "name": "CDAB8R DAB Radio",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "features": [
+   "headphone socket on the back",
+   "10 presets each for DAB and FM"
+  ],
+  "soundNotes": "Thin, weedy talk that robs voices of their tone; music lacks weight and detail and distorts once the volume goes past very quiet.",
+  "source": "https://www.whathifi.com/argos/cdab8r/review"
+ },
+ {
+  "type": "portable",
+  "brand": "Aves",
+  "model": "Air",
+  "name": "Aves Air Portable Radio",
+  "power": "2 x AAA cells, about 8 hours",
+  "features": [
+   "pocket-size",
+   "supplied headphones"
+  ],
+  "soundNotes": "With decent headphones: warm, easy speech, strong midrange, solid but not overpowering bass, clear highs that are not sharp.",
+  "source": "https://www.whathifi.com/aves/air/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Bush",
+  "model": "Stereo DAB",
+  "name": "Bush Stereo DAB",
+  "bands": [
+   "DAB"
+  ],
+  "features": [
+   "Argos exclusive",
+   "shares parts with the Bush Value DAB",
+   "small display"
+  ],
+  "soundNotes": "Good for the money: decent bass in quantity and quality, natural full-bodied voices, an impressive overall balance.",
+  "source": "https://www.whathifi.com/bush/stereo-dab/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Clarity",
+  "model": "Cube 2",
+  "name": "Clarity Cube 2 Handheld DAB",
+  "bands": [
+   "DAB"
+  ],
+  "features": [
+   "tiny built-in speaker",
+   "supplied earphones",
+   "very small display"
+  ],
+  "soundNotes": "Empty sound with no character, tone or weight.",
+  "source": "https://www.whathifi.com/clarity/cube-2/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Geneva",
+  "model": "World Radio DAB",
+  "name": "Geneva Sound World Radio DAB",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "power": "built-in rechargeable battery, about 5 hours",
+  "features": [
+   "Bluetooth",
+   "touchscreen",
+   "brushed-metal finish"
+  ],
+  "soundNotes": "Full-bodied and even-handed; voices relayed especially well; treble clear and bright but never strident; bass full yet fast for the size.",
+  "source": "https://www.whathifi.com/geneva/sound-world-radio-dab/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Geneva",
+  "model": "Touring S+",
+  "name": "Geneva Touring S+ DAB Radio",
+  "bands": [
+   "DAB"
+  ],
+  "speakers": "front drivers plus an oval passive radiator on the back",
+  "features": [
+   "Bluetooth",
+   "3.5mm jack",
+   "micro-USB charging",
+   "4.5 cm thick",
+   "aluminium top"
+  ],
+  "soundNotes": "Far more bass than a usual DAB radio thanks to the passive radiator; solid kick drums and bass lines, pleasant tone, coherent midrange. The earlier Touring with two front drivers sounded light.",
+  "source": "https://www.whathifi.com/reviews/geneva-touring-s"
+ },
+ {
+  "type": "digital",
+  "brand": "Goodmans",
+  "model": "Heritage Portable",
+  "name": "Goodmans Heritage Portable",
+  "bands": [
+   "FM",
+   "DAB",
+   "Internet radio"
+  ],
+  "features": [
+   "home-network music streaming",
+   "Spotify Connect",
+   "Bluetooth with NFC pairing",
+   "app control",
+   "leather handle"
+  ],
+  "soundNotes": "Very listenable overall weight, clarity and rhythm for a radio, held back by poor treble refinement.",
+  "source": "https://www.whathifi.com/goodmans/heritage-portable/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Logitech",
+  "model": "Squeezebox Radio",
+  "name": "Squeezebox Radio",
+  "bands": [
+   "Internet radio"
+  ],
+  "stereo": false,
+  "features": [
+   "2.4-inch colour screen",
+   "rotary controls",
+   "Wi-Fi",
+   "Deezer, Last.fm and Napster",
+   "3.5mm line-in",
+   "plays MP3, WMA, WAV, AAC, FLAC and Apple Lossless"
+  ],
+  "soundNotes": "Mono; bass could be tauter but it is perfectly listenable, as enjoyable as a Pure Evoke Flow.",
+  "source": "https://www.whathifi.com/logitech/squeezebox-radio/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Magicbox",
+  "model": "Parabola",
+  "name": "Magicbox Parabola",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "power": "mains or battery",
+  "features": [
+   "headphone socket"
+  ],
+  "soundNotes": "Bright, thin sound.",
+  "source": "https://www.whathifi.com/magicbox/parabola/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Monitor Audio",
+  "model": "Airstream 10",
+  "name": "Airstream 10",
+  "bands": [
+   "FM",
+   "DAB"
+  ],
+  "features": [
+   "Wi-Fi",
+   "plays many music file types"
+  ],
+  "soundNotes": "Can be brittle at the top end and muddy lower down.",
+  "source": "https://www.whathifi.com/monitor-audio/airstream-10/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Philips",
+  "model": "AE8000",
+  "name": "Philips AE8000 DAB Radio",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "features": [
+   "20 presets (10 each FM and DAB)",
+   "aux input",
+   "3.5mm headphone port"
+  ],
+  "soundNotes": "Bass-light and treble-heavy, focused on the mids and highs; never boomy.",
+  "source": "https://www.whathifi.com/philips/ae8000/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Philips",
+  "model": "Original Radio Mini",
+  "name": "Original Radio Mini",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "features": [
+   "Bluetooth streaming",
+   "alarm"
+  ],
+  "soundNotes": "Clear, warm and comfortable, very good with voices; reasonably tight fast bass and clean treble; Bluetooth a little thinner than radio.",
+  "source": "https://www.whathifi.com/philips/original-radio-mini/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke D6",
+  "name": "Evoke D6 with Bluetooth",
+  "family": "Evoke",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "custom drive units, stereo",
+  "audioWatts": 20,
+  "circuit": "20 W digital amplifier",
+  "power": "mains; optional ChargePAK battery, up to 65 hours",
+  "features": [
+   "Bluetooth",
+   "15 presets each for DAB and FM",
+   "remote control",
+   "aux input and headphone output",
+   "auto-dimming screen"
+  ],
+  "soundNotes": "Balanced, neither bass- nor treble-heavy, fine detail for the money; stays composed and never brash when pushed hard; louder than mono Pures.",
+  "source": "https://www.whathifi.com/pure/evoke-d6-bluetooth/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke H2",
+  "name": "Evoke H2",
+  "family": "Evoke",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "speakers": "single 8 cm driver",
+  "features": [
+   "20 presets, three on direct buttons",
+   "3.5mm aux input",
+   "headphone output",
+   "telescopic aerial"
+  ],
+  "soundNotes": "Less bass bloom than the Evoke D2, so a clearer midrange and more defined bass; breathy vocals sound lighter and more open.",
+  "source": "https://www.whathifi.com/pure/evoke-h2-2017/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke H6",
+  "name": "Evoke H6",
+  "family": "Evoke",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "power": "mains; optional ChargePAK battery, claimed 18 hours",
+  "features": [
+   "Bluetooth",
+   "3.5mm input",
+   "headphone jack",
+   "EQ presets including Natural"
+  ],
+  "soundNotes": "Goes loud and fills a medium room; warm, pleasant talk; high notes without harsh edges even near full volume; same character on every source.",
+  "source": "https://www.whathifi.com/pure/evoke-h6/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Pop Maxi",
+  "name": "Pop Maxi",
+  "family": "Pop",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "two 3-inch drivers, 4.3 W each",
+  "audioWatts": 8.6,
+  "power": "mains, four AA cells or ChargePAK",
+  "features": [
+   "Bluetooth",
+   "3.5mm input",
+   "clock and alarm"
+  ],
+  "soundNotes": "Smooth from bottom to top but bass short of weight; cloudy, veiled treble; stereo is not a big win.",
+  "source": "https://www.whathifi.com/pure/pop-maxi/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Pop Midi",
+  "name": "Pop Midi with Bluetooth",
+  "family": "Pop",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "speakers": "single front-firing driver",
+  "power": "micro-USB, four AA cells or ChargePAK D1",
+  "features": [
+   "Bluetooth (an aux-input version also sold)",
+   "17 x 9 x 10 cm"
+  ],
+  "soundNotes": "Decent detail and weight, but small-sounding with a hard edge that gets tiring.",
+  "source": "https://www.whathifi.com/pure/pop-midi-bluetooth/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Move 2500",
+  "name": "Move 2500",
+  "family": "Move",
+  "bands": [
+   "DAB"
+  ],
+  "power": "rechargeable battery, about 14 hours",
+  "soundNotes": "On a good DAB signal: spacious, detailed and well balanced, with a benign crispness on top and good handling of dynamics.",
+  "source": "https://www.whathifi.com/pure-digital/move-2500/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Move T4",
+  "name": "Move T4",
+  "family": "Move",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "features": [
+   "Bluetooth",
+   "bass and treble controls",
+   "EQ presets including tabletop and outside",
+   "clock and alarm",
+   "headphone output"
+  ],
+  "soundNotes": "Clear, even tone through the headphone output.",
+  "source": "https://www.whathifi.com/pure/move-t4/review"
+ },
+ {
+  "type": "clock",
+  "brand": "Pure",
+  "model": "Siesta Flow",
+  "name": "Siesta Flow",
+  "family": "Siesta",
+  "bands": [
+   "Internet radio"
+  ],
+  "features": [
+   "adds internet radio to the Siesta clock radio",
+   "up to 365 alarm tones"
+  ],
+  "source": "https://www.whathifi.com/pure-digital/siesta-flow/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Sensia 200D Connect",
+  "name": "Sensia 200D Connect",
+  "family": "Sensia",
+  "bands": [
+   "FM",
+   "DAB",
+   "Internet radio"
+  ],
+  "audioWatts": 30,
+  "features": [
+   "5.7-inch touchscreen",
+   "UPnP streaming",
+   "remote control",
+   "Pure Lounge app",
+   "rugby-ball shaped cabinet"
+  ],
+  "soundNotes": "Fine balance, not tinny or bass-heavy; little bass but taut and agile; treble not reedy; clear speech.",
+  "source": "https://www.whathifi.com/pure-digital/sensia-200d-connect/review"
+ },
+ {
+  "type": "car",
+  "brand": "Pure",
+  "model": "Highway 300Di",
+  "name": "Highway 300Di In-Car DAB Adapter",
+  "bands": [
+   "DAB"
+  ],
+  "features": [
+   "green OLED display",
+   "scroll wheel",
+   "iPod/iPhone, USB and 3.5mm aux inputs"
+  ],
+  "soundNotes": "Very clear, crisp and neutrally balanced through the car's own speakers.",
+  "source": "https://www.whathifi.com/pure/highway-300di/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Q2",
+  "model": "Internet Radio",
+  "name": "Q2 Internet Radio",
+  "bands": [
+   "Internet radio"
+  ],
+  "features": [
+   "10 cm cube",
+   "Wi-Fi",
+   "four favourite stations",
+   "USB setup and charging"
+  ],
+  "soundNotes": "Surprisingly solid: clear, crisp speech; weighty, punchy music with good definition.",
+  "source": "https://www.whathifi.com/q2/internet-radio/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Majority",
+  "model": "Petersfield Go",
+  "name": "Petersfield Go Pocket Radio",
+  "bands": [
+   "FM",
+   "DAB"
+  ],
+  "power": "rechargeable battery, 10-12 hours",
+  "features": [
+   "pocket radio",
+   "small information-packed LCD",
+   "no Bluetooth",
+   "earphones supplied"
+  ],
+  "soundNotes": "Clear voices and enough solidity, detail and punch to enjoy music.",
+  "source": "https://www.whathifi.com/reviews/majority-petersfield-go"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Revival iStream 3",
+  "name": "Revival iStream 3",
+  "family": "Revival iStream",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM",
+   "Internet radio"
+  ],
+  "features": [
+   "Bluetooth",
+   "Spotify, Tidal, Amazon Music and Deezer",
+   "six-position EQ plus bass and treble",
+   "UNDOK app",
+   "USB input",
+   "aux in and headphone out",
+   "pull-out aerial"
+  ],
+  "soundNotes": "Warm and welcoming, a rich midrange that celebrates vocals, treble not rolled off, bass kept to what the cabinet can handle.",
+  "source": "https://www.whathifi.com/reviews/roberts-revival-istream-3"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Revival Uno BT",
+  "name": "Revival Uno BT",
+  "family": "Revival",
+  "features": [
+   "digital radio",
+   "Bluetooth",
+   "EQ",
+   "alarms",
+   "eight colours"
+  ],
+  "soundNotes": "Solid, cohesive sound that takes time to get going.",
+  "source": "https://www.whathifi.com/reviews/roberts-revival-uno-bt"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Stream 94L",
+  "name": "Stream 94L",
+  "family": "Stream",
+  "speakers": "rear 'subwoofer' plus two smaller front drivers",
+  "features": [
+   "Spotify Connect, Amazon Music, Deezer",
+   "aux input and line output",
+   "USB (MP3)",
+   "headphone jack"
+  ],
+  "soundNotes": "Punchy, detailed and dynamic with fine timing; clear, expressive midrange; gets a little messy when loud but keeps weight and clear voices.",
+  "source": "https://www.whathifi.com/reviews/roberts-stream-94l"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Stream 94i",
+  "name": "Stream 94i",
+  "family": "Stream",
+  "bands": [
+   "FM",
+   "DAB",
+   "Internet radio"
+  ],
+  "speakers": "rear 'subwoofer' plus two smaller front drivers",
+  "features": [
+   "Bluetooth",
+   "Spotify Connect",
+   "Wi-Fi or Ethernet",
+   "USB and 3.5mm inputs",
+   "plays MP3, WMA, FLAC, AAC, ALAC and WAV"
+  ],
+  "soundNotes": "Detailed midrange; high notes never stressed or harsh; handles dynamic classical well.",
+  "source": "https://www.whathifi.com/roberts/stream-94i/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Stream 93i",
+  "name": "Stream 93i",
+  "family": "Stream",
+  "speakers": "rear 'subwoofer' plus front drivers",
+  "features": [
+   "Wi-Fi",
+   "large clear screen"
+  ],
+  "soundNotes": "Bass impresses most: not flabby and deep for a small box.",
+  "source": "https://www.whathifi.com/roberts/stream-93i/review",
+  "moreSources": [
+   "https://www.whathifi.com/roberts/stream-94i/review"
+  ]
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Stream 65i",
+  "name": "Stream 65i",
+  "family": "Stream",
+  "bands": [
+   "FM",
+   "DAB",
+   "Internet radio"
+  ],
+  "features": [
+   "CD player",
+   "Bluetooth, DLNA and Spotify Connect",
+   "USB, SD card and aux",
+   "30 presets",
+   "wake to radio, CD, USB or SD"
+  ],
+  "soundNotes": "Bloated, overdone bass, congested on busy tracks, coarse with little detail or punch.",
+  "source": "https://www.whathifi.com/roberts/stream-65i/review"
+ },
+ {
+  "type": "clock",
+  "brand": "Roberts",
+  "model": "Streamtime",
+  "name": "Streamtime Internet Clock Radio",
+  "bands": [
+   "Internet radio"
+  ],
+  "features": [
+   "Wi-Fi",
+   "Humane Waking System alarms",
+   "nap timer"
+  ],
+  "soundNotes": "Thin and chesty, weedy bass, soft and uninvolving higher up.",
+  "source": "https://www.whathifi.com/roberts/streamtime/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Expression",
+  "name": "Expression",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "features": [
+   "wooden retro cabinet",
+   "integrated battery charger",
+   "line-level input and output",
+   "large display on top"
+  ],
+  "soundNotes": "Crisp, smooth-edged and agreeable.",
+  "source": "https://www.whathifi.com/roberts/expression/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Fusion",
+  "name": "Fusion",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "features": [
+   "flip-out iPod/iPhone dock",
+   "3.5mm input",
+   "EQ presets"
+  ],
+  "soundNotes": "Articulate, detailed and well separated, but bass a little boxy and treble a tad hard; slightly hesitant dynamics.",
+  "source": "https://www.whathifi.com/roberts/fusion/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "R100",
+  "name": "R100",
+  "bands": [
+   "Internet radio",
+   "FM",
+   "DAB"
+  ],
+  "features": [
+   "Spotify Connect",
+   "Bluetooth",
+   "Ethernet",
+   "dual-band Wi-Fi",
+   "3.5mm input",
+   "optional battery pack",
+   "carry handle"
+  ],
+  "soundNotes": "Puts across speech well without harshness; well defined and spacious.",
+  "source": "https://www.whathifi.com/roberts/r100/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Revival iStream",
+  "name": "Revival iStream",
+  "family": "Revival iStream",
+  "bands": [
+   "Internet radio"
+  ],
+  "speakers": "single port-tuned driver",
+  "power": "mains or four D cells",
+  "features": [
+   "Last.fm button",
+   "USB",
+   "headphone out, line in and line out",
+   "1950s-style cabinet with handle"
+  ],
+  "soundNotes": "Decent weight, detail and openness for music and speech.",
+  "source": "https://www.whathifi.com/roberts/revival-istream/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Revival iStream 2",
+  "name": "Revival iStream 2",
+  "family": "Revival iStream",
+  "bands": [
+   "Internet radio"
+  ],
+  "power": "mains or four D cells",
+  "features": [
+   "Spotify Connect",
+   "USB",
+   "3.5mm input",
+   "no Bluetooth",
+   "small monochrome LCD"
+  ],
+  "soundNotes": "Clear yet full-bodied and not tinny; well balanced; could use a little more bass weight.",
+  "source": "https://www.whathifi.com/roberts/revival-istream2/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "AXiS",
+  "name": "AXiS",
+  "family": "AXiS",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM",
+   "Internet radio"
+  ],
+  "stereo": false,
+  "speakers": "one NXT Balanced Mode Radiator driver with rear port",
+  "audioWatts": 8,
+  "circuit": "8 W digital amplifier",
+  "features": [
+   "touchscreen",
+   "network streaming",
+   "stereo headphone and line outputs",
+   "twin alarms"
+  ],
+  "soundNotes": "Expansive for a mono radio, with decent bass and good detail and flow.",
+  "source": "https://www.whathifi.com/revo/axis/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "AXiS XS",
+  "name": "AXiS XS",
+  "family": "AXiS",
+  "bands": [
+   "FM",
+   "DAB",
+   "DAB+",
+   "Internet radio"
+  ],
+  "stereo": false,
+  "features": [
+   "network streaming",
+   "Last.fm"
+  ],
+  "soundNotes": "Punchy for its size, firm midrange, treble never hard; mono, so no big soundstage.",
+  "source": "https://www.whathifi.com/revo/axis-xs/review",
+  "moreSources": [
+   "https://www.whathifi.com/revo/pixis/review"
+  ]
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "AXiS X3",
+  "name": "AXiS X3",
+  "family": "AXiS",
+  "bands": [
+   "FM",
+   "DAB",
+   "Internet radio"
+  ],
+  "features": [
+   "touchscreen",
+   "DLNA streaming",
+   "aptX Bluetooth",
+   "Apple Lightning dock",
+   "3.5mm input",
+   "remote control"
+  ],
+  "soundNotes": "Bass more substantial than the small box suggests; consistent on every source.",
+  "source": "https://www.whathifi.com/revo/axis-x3/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "Domino D3",
+  "name": "Domino D3",
+  "bands": [
+   "FM",
+   "DAB",
+   "Internet radio"
+  ],
+  "features": [
+   "iPod dock",
+   "Last.fm"
+  ],
+  "source": "https://www.whathifi.com/revo/domino-d3/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "Heritage",
+  "name": "Heritage",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM",
+   "Internet radio"
+  ],
+  "stereo": false,
+  "features": [
+   "UPnP streaming",
+   "USB",
+   "Last.fm",
+   "wired or wireless network"
+  ],
+  "soundNotes": "Mono and short of low end, but perky and up-front with fast attack.",
+  "source": "https://www.whathifi.com/revo/heritage/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "Pico RadioStation",
+  "name": "Pico RadioStation",
+  "bands": [
+   "DAB",
+   "FM",
+   "Internet radio"
+  ],
+  "speakers": "single speaker",
+  "power": "lithium-ion rechargeable battery",
+  "features": [
+   "splashproof rubber finish",
+   "headphone out and RCA output",
+   "3.5mm input",
+   "remote control"
+  ],
+  "soundNotes": "Weighty and detailed, very clear speech, loud enough to hear over a shower.",
+  "source": "https://www.whathifi.com/revo/pico-radiostation/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Revo",
+  "model": "Pixis",
+  "name": "Pixis",
+  "bands": [
+   "FM",
+   "DAB",
+   "DAB+"
+  ],
+  "features": [
+   "touchscreen with retro FM dial and drag tuning",
+   "EQ"
+  ],
+  "soundNotes": "Beefy bass for its size, some fizz up top and a hollow midrange; likeable after EQ tweaks.",
+  "source": "https://www.whathifi.com/revo/pixis/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roth",
+  "model": "DBT-001",
+  "name": "DBT-001 DAB Radio",
+  "bands": [
+   "FM",
+   "DAB+"
+  ],
+  "power": "mains only",
+  "features": [
+   "Bluetooth",
+   "aux input",
+   "headphone socket",
+   "alarm",
+   "telescopic aerial"
+  ],
+  "soundNotes": "Smooth and best with voices; instruments and low notes sound closed-in; thin over Bluetooth.",
+  "source": "https://www.whathifi.com/roth/dbt-001/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Roth",
+  "model": "DBT-003",
+  "name": "DBT-003 Desktop Digital Radio",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "speakers": "two front drivers",
+  "features": [
+   "Bluetooth",
+   "3.5mm aux",
+   "USB charging port",
+   "12 x 30 x 15 cm, 1.71 kg"
+  ],
+  "soundNotes": "Weighty and spacious but boomy, with thick bass that hogs attention and little refinement.",
+  "source": "https://www.whathifi.com/roth/dbt-003/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-V1BTD",
+  "name": "XDR-V1BTD Portable DAB Radio",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "speakers": "two 45 mm drivers",
+  "power": "rechargeable battery, up to 25 hours",
+  "features": [
+   "Bluetooth with NFC",
+   "aux input",
+   "headphone output",
+   "17 cm tall"
+  ],
+  "soundNotes": "Not very loud; treble rarely bright; little bass but tight; drums lack impact, so a slightly flat sound.",
+  "source": "https://www.whathifi.com/sony/xdr-v1btd/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Tangent",
+  "model": "Trio DAB",
+  "name": "Trio DAB",
+  "bands": [
+   "FM",
+   "DAB",
+   "DAB+",
+   "DMB"
+  ],
+  "features": [
+   "alarm, sleep and snooze",
+   "headphone, aux input and line out",
+   "five finishes"
+  ],
+  "soundNotes": "Smooth, refined, almost rich; warm vocals and full-bodied music; clear, open talk.",
+  "source": "https://www.whathifi.com/tangent/trio-dab/review"
+ },
+ {
+  "type": "home",
+  "brand": "TEAC",
+  "model": "T-R650DAB",
+  "name": "T-R650DAB Tuner",
+  "bands": [
+   "DAB",
+   "FM",
+   "AM"
+  ],
+  "features": [
+   "optical digital output",
+   "analogue outputs"
+  ],
+  "soundNotes": "FM fairly hiss-free with decent detail but lacking dynamics; mediocre on DAB.",
+  "source": "https://www.whathifi.com/teac/t-r650dab/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Technika",
+  "model": "DAB-108P",
+  "name": "DAB-108P Pocket DAB Radio",
+  "bands": [
+   "DAB"
+  ],
+  "features": [
+   "Tesco own brand",
+   "clear display",
+   "control ring",
+   "supplied headphones"
+  ],
+  "soundNotes": "Clear, fairly detailed, decent timing.",
+  "source": "https://www.whathifi.com/technika/dab-108p/review"
+ },
+ {
+  "type": "digital",
+  "brand": "The+Radio",
+  "model": "DAB+ Stereo",
+  "name": "The+Radio DAB+ Stereo",
+  "bands": [
+   "FM",
+   "DAB",
+   "DAB+"
+  ],
+  "features": [
+   "Bluetooth",
+   "optional passive second speaker for stereo",
+   "3.5mm input and headphone jacks",
+   "circular OLED display",
+   "ribbon antenna",
+   "two alarms",
+   "EQ modes"
+  ],
+  "soundNotes": "On the thin side, with slightly coarse treble on DAB+.",
+  "source": "https://www.whathifi.com/theradio/dab-stereo/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Tivoli Audio",
+  "model": "Music System Three+",
+  "name": "Music System Three+",
+  "family": "Music System",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "speakers": "two 3-inch drivers",
+  "power": "built-in battery, up to 20 hours",
+  "features": [
+   "Bluetooth",
+   "aux input",
+   "headphone output",
+   "credit-card remote",
+   "12 x 29 x 13 cm, 1.89 kg"
+  ],
+  "soundNotes": "Fairly spacious with decent power but boomy and unclear: thin fuzzy treble, hollow recessed mids, loose bass.",
+  "source": "https://www.whathifi.com/tivoli-audio/music-system-three/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Tivoli Audio",
+  "model": "M1D2",
+  "name": "Model One Digital (Generation 2)",
+  "family": "Model One Digital",
+  "bands": [
+   "DAB+",
+   "FM",
+   "Internet radio"
+  ],
+  "speakers": "single driver with slotted rear bass-reflex port",
+  "power": "mains (DC input), no battery",
+  "features": [
+   "Chromecast",
+   "AirPlay 2",
+   "Bluetooth",
+   "remote control",
+   "real wood cabinet"
+  ],
+  "soundNotes": "Clean, neutral and modern; crisp voices, grippy low end, snappy timing; articulate.",
+  "source": "https://www.whathifi.com/reviews/tivoli-model-one-digital-generation-2"
+ },
+ {
+  "type": "digital",
+  "brand": "View Quest",
+  "model": "Blighty",
+  "name": "VQ Blighty",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "power": "800 mAh battery, about 10 hours",
+  "features": [
+   "1.6-inch LCD",
+   "micro-USB charging",
+   "headphone port"
+  ],
+  "soundNotes": "Solid, detailed and lively, fairly loud with clear voices; a bit top-heavy, so some songs sound thin and bright.",
+  "source": "https://www.whathifi.com/view-quest/blighty/review"
+ },
+ {
+  "type": "digital",
+  "brand": "View Quest",
+  "model": "Christie",
+  "name": "VQ Christie",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "speakers": "single 3-inch driver",
+  "audioWatts": 10,
+  "features": [
+   "stands upright or on its side",
+   "2.4-inch LCD",
+   "Bluetooth with NFC",
+   "3.5mm input",
+   "30 presets",
+   "optional battery pack"
+  ],
+  "soundNotes": "Communicative midrange; grainy, spiky treble prone to sibilance on radio; tentative bass.",
+  "source": "https://www.whathifi.com/view-quest/christie/review"
+ },
+ {
+  "type": "digital",
+  "brand": "View Quest",
+  "model": "Hepburn",
+  "name": "VQ Hepburn",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "power": "mains adapter or four D cells",
+  "features": [
+   "Bluetooth",
+   "3.5mm aux input",
+   "USB charging port"
+  ],
+  "soundNotes": "Over-egged, muffled bass and a harsh, hard sound that distorts at modest volume.",
+  "source": "https://www.whathifi.com/view-quest/hepburn/review"
+ },
+ {
+  "type": "digital",
+  "brand": "View Quest",
+  "model": "Retro 1",
+  "name": "VQ Retro 1",
+  "power": "mains or four C cells",
+  "features": [
+   "integrated iPod dock"
+  ],
+  "soundNotes": "Briskly communicative midrange, a little short of fine detail, energetic.",
+  "source": "https://www.whathifi.com/view-quest/retro-1/review"
+ },
+ {
+  "type": "digital",
+  "brand": "View Quest",
+  "model": "Retro Mini",
+  "name": "VQ Retro Mini",
+  "bands": [
+   "DAB",
+   "DAB+",
+   "FM"
+  ],
+  "speakers": "single driver",
+  "audioWatts": 5,
+  "power": "mains or four AA cells",
+  "features": [
+   "30 presets per band",
+   "Bluetooth",
+   "3.5mm input",
+   "2.4-inch LCD",
+   "EQ presets",
+   "mini-USB charging port"
+  ],
+  "soundNotes": "Reasonably rich and weighty, goes fairly loud; voices a little muffled; best on the Classical EQ setting.",
+  "source": "https://www.whathifi.com/view-quest/retro-mini/review"
+ },
+ {
+  "type": "digital",
+  "brand": "View Quest",
+  "model": "Retro Mk II",
+  "name": "VQ Retro Mk II",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "features": [
+   "Bluetooth 2.1",
+   "iPod/iPhone input",
+   "3.5mm aux",
+   "USB charging",
+   "DAB dynamic range compression",
+   "forced-mono FM",
+   "30 presets",
+   "optional battery"
+  ],
+  "soundNotes": "Organised and loud for its size, satisfying bass, slightly foggy vocals.",
+  "source": "https://www.whathifi.com/view-quest/retro-mk-ii/review"
+ },
+ {
+  "type": "digital",
+  "brand": "Ruark",
+  "model": "R1S",
+  "name": "R1S",
+  "family": "R1",
+  "bands": [
+   "Internet radio"
+  ],
+  "speakers": "single full-range driver",
+  "circuit": "Class A/B amplification",
+  "features": [
+   "RotoDial controller",
+   "USB-C charging and MP3 playback",
+   "3.5mm aux input",
+   "headphone jack",
+   "eight presets per radio source",
+   "walnut grilles, damped cabinet"
+  ],
+  "soundNotes": "Articulate and authoritative, with Ruark's rich, full-bodied, lush midrange.",
+  "source": "https://www.whathifi.com/reviews/ruark-audio-r1s"
+ },
+ {
+  "type": "digital",
+  "brand": "Ruark",
+  "model": "R2 Mk4",
+  "name": "R2 Mk4",
+  "family": "R2",
+  "bands": [
+   "FM",
+   "DAB",
+   "DAB+"
+  ],
+  "stereo": true,
+  "speakers": "two 75 mm NS+ full-range drivers, two downward bass ports",
+  "audioWatts": 18,
+  "circuit": "Class A/B amplification",
+  "features": [
+   "colour TFT display",
+   "3.5mm aux input and headphone jack",
+   "USB-C playback",
+   "eight presets per tuner"
+  ],
+  "soundNotes": "Rich, weighty and expressive; clear, punchy radio; full-bodied even on low-bitrate digital stations.",
+  "source": "https://www.whathifi.com/reviews/ruark-audio-r2-mk4"
+ },
+ {
+  "type": "speaker",
+  "brand": "Amazon",
+  "model": "Echo (3rd generation)",
+  "name": "Echo (3rd Gen)",
+  "family": "Echo",
+  "speakers": "7.6 cm woofer and 20 mm tweeter",
+  "features": [
+   "Alexa",
+   "Dolby processing",
+   "Bluetooth",
+   "3.5mm aux in and out",
+   "360-degree sound"
+  ],
+  "soundNotes": "Balanced and fairly detailed, a clear step up from the 2nd gen; bass sometimes soft but with scale; busy soundstage, mediocre timing and dynamics.",
+  "source": "https://www.whathifi.com/reviews/amazon-echo-3rd-generation"
+ },
+ {
+  "type": "speaker",
+  "brand": "Amazon",
+  "model": "Echo (4th generation)",
+  "name": "Echo (4th Gen)",
+  "family": "Echo",
+  "speakers": "7.6 cm woofer and two 2 cm tweeters",
+  "features": [
+   "Alexa",
+   "Zigbee smart-home hub",
+   "Dolby stereo processing",
+   "adaptive room sound",
+   "3.5mm audio output",
+   "spherical shape, light ring at the base"
+  ],
+  "soundNotes": "Expansive, weighty bass for its size; slightly recessed treble that is more refined than older Echos but lacks bite; not fully omnidirectional.",
+  "source": "https://www.whathifi.com/reviews/amazon-echo-4th-generation"
+ },
+ {
+  "type": "speaker",
+  "brand": "Amazon",
+  "model": "Echo Dot (3rd generation)",
+  "name": "Echo Dot (3rd Gen)",
+  "family": "Echo Dot",
+  "power": "mains",
+  "features": [
+   "Alexa",
+   "Bluetooth",
+   "3.5mm output"
+  ],
+  "soundNotes": "Clear, solid sound.",
+  "source": "https://www.whathifi.com/reviews/amazon-echo-dot-3rd-generation"
+ },
+ {
+  "type": "speaker",
+  "brand": "Amazon",
+  "model": "Echo Dot (5th generation)",
+  "name": "Echo Dot (5th Gen)",
+  "family": "Echo Dot",
+  "speakers": "single 44 mm front-firing speaker",
+  "power": "mains",
+  "features": [
+   "Alexa",
+   "Bluetooth",
+   "tap-to-snooze alarm"
+  ],
+  "soundNotes": "Impressively expansive with good dynamics, range and balance for its size; distorts at the top of the volume range.",
+  "source": "https://www.whathifi.com/reviews/amazon-echo-dot-5th-generation"
+ },
+ {
+  "type": "speaker",
+  "brand": "Amazon",
+  "model": "Echo Dot Max",
+  "name": "Echo Dot Max",
+  "family": "Echo Dot",
+  "speakers": "two-way: 20 mm tweeter and 6 cm woofer",
+  "audioWatts": 22,
+  "power": "mains",
+  "features": [
+   "Alexa+",
+   "room adaptation",
+   "stereo pairing"
+  ],
+  "soundNotes": "Goes reasonably loud without distortion but sounds muffled, vague and muddled; less sharp than the Echo Dot (5th Gen).",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/amazon-echo-dot-max"
+ },
+ {
+  "type": "speaker",
+  "brand": "Amazon",
+  "model": "Echo Show 5",
+  "name": "Echo Show 5",
+  "features": [
+   "Alexa",
+   "5.5-inch screen",
+   "1 MP camera",
+   "3.5mm output"
+  ],
+  "soundNotes": "Limited scale but warm and comfortable, which helps voices on radio.",
+  "source": "https://www.whathifi.com/reviews/amazon-echo-show-5"
+ },
+ {
+  "type": "speaker",
+  "brand": "Amazon",
+  "model": "Echo Pop",
+  "name": "Echo Pop",
+  "year": "2023",
+  "features": [
+   "Alexa",
+   "flat-fronted half-sphere",
+   "light bar on top",
+   "slightly larger speaker than the Echo Dot",
+   "no temperature or motion sensors"
+  ],
+  "soundNotes": "Lively and peppy; bass not as booming as the full-size Echo.",
+  "source": "https://www.tomsguide.com/reviews/amazon-echo-pop"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bose",
+  "model": "Home Speaker 300",
+  "name": "Home Speaker 300",
+  "stereo": false,
+  "speakers": "single full-range driver firing down into a 360-degree deflector",
+  "features": [
+   "Google Assistant and Alexa",
+   "Wi-Fi, Bluetooth and AirPlay 2"
+  ],
+  "soundNotes": "Big, weighty and loud without hardening, but poor detail, timing and dynamics; cluttered yet lifeless.",
+  "source": "https://www.whathifi.com/reviews/bose-home-speaker-300"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bose",
+  "model": "SoundLink Flex",
+  "name": "SoundLink Flex",
+  "family": "SoundLink",
+  "speakers": "one custom driver plus front and rear passive radiators",
+  "power": "battery, 12 hours",
+  "features": [
+   "IP67",
+   "Bluetooth 4.2",
+   "USB-C charging"
+  ],
+  "soundNotes": "Big and loud for its size; voices clean, clear and detailed; rivals more balanced.",
+  "source": "https://www.whathifi.com/reviews/bose-soundlink-flex"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bose",
+  "model": "SoundLink Max",
+  "name": "SoundLink Max",
+  "family": "SoundLink",
+  "power": "battery, 20 hours",
+  "features": [
+   "IP67",
+   "Bluetooth 5.3 with aptX Adaptive",
+   "USB-C and 3.5mm inputs",
+   "app EQ"
+  ],
+  "soundNotes": "Very bassy out of the box; with bass turned down, lively and energetic with tight, powerful lows; not the most transparent.",
+  "source": "https://www.whathifi.com/reviews/bose-soundlink-max"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bose",
+  "model": "SoundLink Plus",
+  "name": "SoundLink Plus",
+  "family": "SoundLink",
+  "power": "battery, up to 20 hours",
+  "features": [
+   "IP67",
+   "Bluetooth 5.4 with aptX Adaptive",
+   "USB-C audio and charging",
+   "stereo pairing"
+  ],
+  "soundNotes": "Rich, full-bodied, powerful bass; rivals have tighter bass and clearer mids.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/bose-soundlink-plus"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bose",
+  "model": "Lifestyle Ultra Speaker",
+  "name": "Lifestyle Ultra Speaker",
+  "speakers": "25 mm tweeter, 7.6 cm mid/bass and 3.8 cm up-firing driver, rear bass port",
+  "circuit": "Class D amplification",
+  "power": "mains",
+  "features": [
+   "AirPlay 2, Spotify Connect, Google Cast",
+   "Alexa",
+   "3.5mm input",
+   "stereo pairing and multi-room"
+  ],
+  "soundNotes": "Composed, clear and competent with taut, defined bass, but not very engaging.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/bose-lifestyle-ultra-speaker"
+ },
+ {
+  "type": "speaker",
+  "brand": "Sonos",
+  "model": "Era 100",
+  "name": "Era 100",
+  "family": "Era",
+  "stereo": true,
+  "power": "mains",
+  "features": [
+   "AirPlay 2",
+   "Wi-Fi 6",
+   "Bluetooth 5.0",
+   "Alexa and Sonos Voice Control",
+   "Trueplay",
+   "USB-C line-in with adapter"
+  ],
+  "soundNotes": "Big, open, crisp and detailed; deep, textured bass; even tonal balance and good timing. Replaced the mono Sonos One.",
+  "source": "https://www.whathifi.com/reviews/sonos-era-100"
+ },
+ {
+  "type": "speaker",
+  "brand": "Sonos",
+  "model": "Move 2",
+  "name": "Move 2",
+  "family": "Move",
+  "power": "battery, 24 hours",
+  "features": [
+   "Wi-Fi and Bluetooth 5.0",
+   "Alexa and Sonos Voice Control",
+   "automatic Trueplay",
+   "USB-C charging and line-in",
+   "3 kg"
+  ],
+  "soundNotes": "Big and bold yet balanced, clean and detailed; far clearer and more agile than the first Move.",
+  "source": "https://www.whathifi.com/reviews/sonos-move-2"
+ },
+ {
+  "type": "speaker",
+  "brand": "Sonos",
+  "model": "Play",
+  "name": "Sonos Play",
+  "power": "battery, up to 24 hours",
+  "features": [
+   "IP67",
+   "AirPlay 2, Spotify Connect, Tidal Connect",
+   "Bluetooth 5.3",
+   "Trueplay",
+   "power bank",
+   "Alexa and Sonos voice control"
+  ],
+  "soundNotes": "Clear, powerful and detailed with well-judged bass; can lack drama.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/sonos-play"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bang & Olufsen",
+  "model": "Beosound A1 2nd Gen",
+  "name": "Beosound A1 (2nd Gen)",
+  "family": "Beosound A1",
+  "speakers": "9 cm woofer and 2 cm tweeter",
+  "power": "battery, 18 hours (up to 48 at low volume)",
+  "features": [
+   "Alexa",
+   "IP67",
+   "no 3.5mm jack"
+  ],
+  "soundNotes": "Expansive with weighty bass; clean trumpet that is never harsh; good timing and dynamics.",
+  "source": "https://www.whathifi.com/reviews/bang-and-olufsen-beosound-a1-2nd-gen"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bang & Olufsen",
+  "model": "Beosound A1 3rd Gen",
+  "name": "Beosound A1 (3rd Generation)",
+  "family": "Beosound A1",
+  "speakers": "82.5 mm woofer and 15 mm tweeter",
+  "audioWatts": 60,
+  "circuit": "two 30 W Class D amplifiers",
+  "power": "battery, 24 hours",
+  "features": [
+   "Bluetooth 5.1 with aptX Adaptive",
+   "IP67",
+   "USB-C wired audio",
+   "no Alexa"
+  ],
+  "soundNotes": "Composed, controlled and cohesive; clear, detailed midrange and sincere vocals; less dynamic contrast than rivals.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/bang-and-olufsen-beosound-a1-3rd-generation"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Authentics 300",
+  "name": "Authentics 300",
+  "power": "battery, up to 8 hours",
+  "features": [
+   "Alexa and Google Assistant",
+   "Wi-Fi and Bluetooth 5.3",
+   "3.5mm input",
+   "Ethernet dock",
+   "retro design"
+  ],
+  "soundNotes": "Bold, brash, forward and fun; can tip into brashness; Wi-Fi streaming clearer than Bluetooth.",
+  "source": "https://www.whathifi.com/reviews/jbl-authentics-300"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Xtreme 4",
+  "name": "Xtreme 4",
+  "family": "Xtreme",
+  "speakers": "two 70 mm woofers, two 20 mm tweeters, passive radiators at each end",
+  "power": "replaceable battery, 24 hours",
+  "features": [
+   "IP67",
+   "Bluetooth 5.3",
+   "Auracast",
+   "AI Sound Boost",
+   "Playtime Boost"
+  ],
+  "soundNotes": "Refined, clear and consistent; poised, punchy bass with weight; crisp highs that are not rolled off.",
+  "source": "https://www.whathifi.com/reviews/jbl-xtreme-4"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Xtreme 5",
+  "name": "Xtreme 5",
+  "family": "Xtreme",
+  "speakers": "twin tweeters plus a single woofer in place of the Xtreme 4's two woofers",
+  "power": "battery, 24 hours",
+  "features": [
+   "IP68",
+   "Bluetooth 6.0",
+   "Auracast",
+   "AI Sound Boost",
+   "Smart EQ",
+   "edge lighting",
+   "USB-C audio"
+  ],
+  "soundNotes": "Impressive scale, excellent clarity, punchy and expressive.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/jbl-xtreme-5"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Charge 6",
+  "name": "Charge 6",
+  "family": "Charge",
+  "speakers": "20 mm tweeter and a new woofer",
+  "audioWatts": 40,
+  "power": "battery, 24 hours (28 with Playtime Boost)",
+  "features": [
+   "IP68",
+   "power bank",
+   "Auracast",
+   "lossless USB-C audio",
+   "AI Sound Boost",
+   "carry strap"
+  ],
+  "soundNotes": "Powerful and punchy, clearer and more detailed than the Charge 5; loses some energy at low volume.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/jbl-charge-6"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Flip 7",
+  "name": "Flip 7",
+  "family": "Flip",
+  "speakers": "woofer on 25 W plus an updated tweeter",
+  "audioWatts": 35,
+  "power": "battery, 14 hours (16 with Playtime Boost)",
+  "features": [
+   "IP68",
+   "Auracast",
+   "lossless USB-C audio",
+   "AI Sound Boost",
+   "stereo pairing"
+  ],
+  "soundNotes": "Smoother, weightier and more robust than the Flip 6, with more bass and clarity; skilful with dynamics and rhythm.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/jbl-flip-7"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Go 5",
+  "name": "Go 5",
+  "family": "Go",
+  "audioWatts": 4.8,
+  "power": "battery, up to 8 hours (10 with Playtime Boost)",
+  "features": [
+   "IP68",
+   "Bluetooth 6.0",
+   "Auracast",
+   "lossless USB-C audio",
+   "7.7 x 10.1 x 4.3 cm, 230 g"
+  ],
+  "soundNotes": "Engaging and surprisingly musical, with impressive detail and clarity for its size.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/jbl-go-5"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Cove M1",
+  "name": "Cove M1",
+  "family": "Cove",
+  "speakers": "three 20 mm tweeters and one 10.5 cm woofer",
+  "audioWatts": 110,
+  "power": "mains",
+  "features": [
+   "multi-room",
+   "automatic room tuning",
+   "Bluetooth 5.3"
+  ],
+  "soundNotes": "Bold, punchy and large-scale but hard-sounding, with flat dynamics and imprecise bass.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/jbl-cove-m1"
+ },
+ {
+  "type": "speaker",
+  "brand": "JBL",
+  "model": "Cove X1",
+  "name": "Cove X1",
+  "family": "Cove",
+  "speakers": "four 30 mm tweeters (one up-firing) and two 9 x 12 cm woofers",
+  "audioWatts": 200,
+  "power": "mains",
+  "features": [
+   "multi-room",
+   "spatial audio",
+   "wraparound grille"
+  ],
+  "soundNotes": "Powerful with plenty of bass but lacking verve and finesse; hard-edged treble.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/jbl-cove-x1"
+ },
+ {
+  "type": "speaker",
+  "brand": "KEF",
+  "model": "Muo 2",
+  "name": "Muo 2",
+  "speakers": "19 mm tweeter and 5.8 x 11.7 cm mid-bass driver",
+  "audioWatts": 40,
+  "power": "battery, up to 24 hours",
+  "features": [
+   "IP67",
+   "Auracast",
+   "aptX Adaptive",
+   "USB-C audio",
+   "speakerphone"
+  ],
+  "soundNotes": "Clean, spacious and smooth with decent detail; lacks the scale, bass power and rhythm of the best.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/kef-muo-2"
+ },
+ {
+  "type": "speaker",
+  "brand": "Marshall",
+  "model": "Kilburn III",
+  "name": "Kilburn III",
+  "family": "Kilburn",
+  "power": "battery, 50+ hours",
+  "features": [
+   "IP54",
+   "bass and treble knobs",
+   "Auracast",
+   "3.5mm aux",
+   "guitar-style strap"
+  ],
+  "soundNotes": "Lively, room-filling and full-bodied; not neutral; rivals are clearer and crisper.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/marshall-kilburn-iii"
+ },
+ {
+  "type": "speaker",
+  "brand": "Philips",
+  "model": "MS60",
+  "name": "The Roller",
+  "audioWatts": 60,
+  "power": "battery, up to 24 hours",
+  "features": [
+   "IP67",
+   "Auracast",
+   "USB wired audio",
+   "power bank",
+   "dynamic lighting",
+   "styled on Philips' 1980s Moving Sound radio-cassettes"
+  ],
+  "soundNotes": "Powerful and punchy with plenty of bass; comfortable going loud.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/philips-the-roller"
+ },
+ {
+  "type": "speaker",
+  "brand": "Pure",
+  "model": "Classic Aura",
+  "name": "Classic Aura",
+  "audioWatts": 40,
+  "power": "battery, up to 30 hours",
+  "features": [
+   "ambient lighting",
+   "IPX2",
+   "three EQ modes",
+   "Bluetooth 5.3",
+   "3.5mm aux"
+  ],
+  "soundNotes": "Clear, spacious, room-filling and composed when loud; bass lacks integration and definition.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/pure-classic-aura"
+ },
+ {
+  "type": "speaker",
+  "brand": "Sony",
+  "model": "ULT Field 3",
+  "name": "ULT Field 3",
+  "year": "2025",
+  "power": "battery, 24 hours",
+  "features": [
+   "IP67",
+   "power bank",
+   "ULT bass mode",
+   "Party Connect",
+   "Bluetooth 5.2"
+  ],
+  "soundNotes": "Open and spacious with no top-end roughness but lightweight by default; ULT mode adds bass that lacks clarity and texture.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/sony-ult-field-3"
+ },
+ {
+  "type": "speaker",
+  "brand": "Tribit",
+  "model": "StormBox Micro 3",
+  "name": "StormBox Micro 3",
+  "speakers": "48 mm driver with dual coaxial passive radiators",
+  "audioWatts": 13,
+  "power": "battery, up to 24 hours",
+  "features": [
+   "IP68",
+   "XBass",
+   "magnetic base",
+   "power bank",
+   "Bluetooth 6.0"
+  ],
+  "soundNotes": "Punchy, clear and reasonably detailed with a pleasing midrange; occasional top-end hardness.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/tribit-stormbox-micro-3"
+ },
+ {
+  "type": "speaker",
+  "brand": "WiiM",
+  "model": "Sound",
+  "name": "WiiM Sound",
+  "speakers": "two silk-dome tweeters and a 10 cm paper-cone woofer, forward-facing",
+  "audioWatts": 100,
+  "power": "mains",
+  "features": [
+   "Wi-Fi and Ethernet",
+   "Bluetooth 5.3",
+   "3.5mm aux",
+   "no AirPlay"
+  ],
+  "soundNotes": "Smooth and easy-going with fluid, clear voices; lightweight bass and subdued treble.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/wiim-sound"
+ },
+ {
+  "type": "speaker",
+  "brand": "Harman Kardon",
+  "model": "Luna 2",
+  "name": "Luna 2",
+  "speakers": "62 x 82 mm woofer and passive radiator plus 20 mm tweeter",
+  "audioWatts": 40,
+  "power": "battery, up to 12 hours",
+  "features": [
+   "IP67",
+   "Auracast",
+   "ambient light ring",
+   "Bluetooth 5.4"
+  ],
+  "soundNotes": "Articulate, clear and spacious; excellent midrange; taut, prominent bass; slight treble edge.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/harman-kardon-luna-2"
+ },
+ {
+  "type": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "Zeppelin Pro Edition",
+  "name": "Zeppelin Pro Edition",
+  "family": "Zeppelin",
+  "speakers": "titanium-dome tweeters and 9 cm FST midrange drivers",
+  "audioWatts": 240,
+  "power": "mains",
+  "features": [
+   "AirPlay 2",
+   "Spotify Connect, Tidal, Deezer, Qobuz, Amazon Music",
+   "internet radio",
+   "Bluetooth aptX Adaptive",
+   "no physical inputs",
+   "no voice control"
+  ],
+  "soundNotes": "Muscular, full-bodied and detailed with a sense of scale; favours clarity over excitement.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/bowers-and-wilkins-zeppelin-pro-edition"
+ },
+ {
+  "type": "speaker",
+  "brand": "Naim",
+  "model": "Mu-so Qb 2nd Generation",
+  "name": "Mu-so Qb (2nd Generation)",
+  "family": "Mu-so",
+  "stereo": true,
+  "speakers": "three-way stereo: one forward bass driver plus outward-angled tweeters and midrange drivers",
+  "audioWatts": 300,
+  "features": [
+   "AirPlay 2, Chromecast, Spotify Connect, Tidal Connect, Roon Ready",
+   "3.5mm aux",
+   "hi-res to 24-bit/384 kHz",
+   "remote control"
+  ],
+  "soundNotes": "Open, detailed and expressive; lively treble that sparkles after run-in; muscular but lean with precise bass.",
+  "source": "https://www.whathifi.com/reviews/naim-mu-so-qb-2nd-generation"
+ },
+ {
+  "type": "speaker",
+  "brand": "Audio Pro",
+  "model": "Addon C10 MkII",
+  "name": "Addon C10 MkII",
+  "family": "Addon C10",
+  "speakers": "two 20 mm textile-dome tweeters and a 13 cm long-throw woofer",
+  "features": [
+   "AirPlay 2",
+   "Google Cast",
+   "Bluetooth",
+   "RCA input",
+   "sub output"
+  ],
+  "soundNotes": "Greater clarity and cleaner, tighter bass than the original C10, but less fun.",
+  "source": "https://www.whathifi.com/reviews/audio-pro-addon-c10-mkii"
+ },
+ {
+  "type": "speaker",
+  "brand": "Audio Pro",
+  "model": "C20",
+  "name": "C20",
+  "family": "C20",
+  "speakers": "16.5 cm woofer flanked by two 25 mm tweeters",
+  "audioWatts": 190,
+  "circuit": "one 130 W and two 30 W Class D amplifiers",
+  "power": "mains",
+  "features": [
+   "AirPlay 2, Google Cast, Spotify Connect, Tidal Connect",
+   "HDMI ARC",
+   "optical",
+   "RCA line in",
+   "MM phono stage",
+   "sub out"
+  ],
+  "soundNotes": "Big, refined and detailed with a wide, open soundstage; plenty of power and bass weight with focus and clarity.",
+  "source": "https://www.whathifi.com/reviews/audio-pro-c20"
+ },
+ {
+  "type": "speaker",
+  "brand": "Audio Pro",
+  "model": "C20 W",
+  "name": "C20 W",
+  "family": "C20",
+  "speakers": "16.5 cm woofer flanked by two 25 mm tweeters",
+  "audioWatts": 190,
+  "power": "mains",
+  "features": [
+   "HDMI ARC",
+   "optical",
+   "RCA inputs",
+   "MM phono stage",
+   "sub out"
+  ],
+  "soundNotes": "Broad, clear and detailed; tight, well-defined bass; airy and composed.",
+  "source": "https://www.whathifi.com/speakers/wireless-speakers/audio-pro-c20-w"
+ },
+ {
+  "type": "speaker",
+  "brand": "Dali",
+  "model": "Katch G2",
+  "name": "Katch G2",
+  "speakers": "two 21 mm soft-dome tweeters, two 3.5-inch aluminium-cone woofers, two passive bass radiators",
+  "audioWatts": 50,
+  "circuit": "two 25 W Class D amplifiers",
+  "power": "battery, 30 hours",
+  "features": [
+   "Bluetooth 5.0 with aptX HD",
+   "3.5mm input",
+   "USB charge-out",
+   "stereo pairing",
+   "aluminium body"
+  ],
+  "soundNotes": "Excellent clarity, impressive bass weight, three-dimensional vocals.",
+  "source": "https://www.whathifi.com/reviews/dali-katch-g2"
+ },
+ {
+  "type": "home",
+  "brand": "Accuphase",
+  "model": "T-100",
+  "name": "T-100 FM/AM Tuner",
+  "year": "1973",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "analog, 5-gang front end, linear-phase LC IF filters",
+  "features": [
+   "made by Kensonic Laboratory",
+   "excellent selectivity",
+   "above-average sensitivity",
+   "flat-topped AM IF filter"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Accuphase",
+  "model": "T-101",
+  "name": "T-101 FM Tuner",
+  "year": "1974",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "analog, 4-gang front end, wide and narrow IF paths with linear-phase LC filters",
+  "soundNotes": "Excellent-sounding; one owner found great dynamics and imaging but too bright.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Accuphase",
+  "model": "T-105",
+  "name": "T-105 FM Tuner",
+  "year": "1980",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "digital, varactor tuning (6-gang equivalent)",
+  "features": [
+   "optical Pulse Tuning knob in 200 kHz steps",
+   "signal, multipath and modulation meter",
+   "fixed and variable outputs"
+  ],
+  "soundNotes": "Very good, with excellent stereo separation and soundstage; mids and highs less detailed than the best tuners.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Accuphase",
+  "model": "T-106",
+  "name": "T-106 FM/AM Tuner",
+  "year": "1984",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "digital synthesizer, 6 gangs, 5 ceramic filters",
+  "features": [
+   "14 presets",
+   "multipath meter",
+   "high-frequency filter",
+   "wide/narrow IF",
+   "no stereo/mono switch"
+  ],
+  "soundNotes": "Sounds better than almost any other digital tuner on strong signals; less quiet on weak ones.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Accuphase",
+  "model": "T-107",
+  "name": "T-107 FM Tuner",
+  "year": "1985",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "digital, varactor-based",
+  "soundNotes": "Called the high-water mark for varactor tuners; can match a Kenwood KT-917 for sound.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Accuphase",
+  "model": "T-109V",
+  "name": "T-109V FM Tuner",
+  "family": "T-109",
+  "year": "1999",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "digital, pulse-count detector",
+  "soundNotes": "Opinions split, but several listeners rank it among the best-sounding digital tuners.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Accuphase",
+  "model": "T-1000",
+  "name": "T-1000 Tuner",
+  "year": "2006",
+  "features": [
+   "5/8-inch aluminium faceplate",
+   "26 lb"
+  ],
+  "soundNotes": "On strong signals: wide, deep soundstage, deep defined bass, effortless highs and textured voices.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Adcom",
+  "model": "GFT-1A",
+  "name": "GFT-1A Tuner",
+  "year": "1984",
+  "features": [
+   "three IF filters (most Adcoms have two)"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Adcom",
+  "model": "GTP-500",
+  "name": "GTP-500 Tuner/Preamp",
+  "year": "1987",
+  "features": [
+   "tuner/preamp",
+   "remote control"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Adcom",
+  "model": "GTP-400",
+  "name": "GTP-400 Tuner/Preamp",
+  "year": "1989",
+  "features": [
+   "tuner/preamp"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "ADS",
+  "model": "T2 Atelier",
+  "name": "T2 Atelier Tuner",
+  "year": "1984",
+  "features": [
+   "16 presets",
+   "seek",
+   "high blend",
+   "fine-tuning control",
+   "three AC outlets on the back"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Amber",
+  "model": "Model 7",
+  "name": "Model 7 FM/AM Tuner",
+  "year": "1985",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "digital; a repackaged Rotel RT-860",
+  "features": [
+   "6 FM and 6 AM presets",
+   "solid wood end caps"
+  ],
+  "soundNotes": "Excellent-sounding; extremely sensitive in mono.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "AMC",
+  "model": "T7",
+  "name": "T7 FM/AM Tuner",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "single IF path",
+  "features": [
+   "30 presets",
+   "remote capable",
+   "made in Taiwan"
+  ],
+  "soundNotes": "Pretty good-sounding; quieter and a bit more selective than a Denon TU-460.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Audiolab",
+  "model": "8000T",
+  "name": "8000T Tuner",
+  "year": "1990",
+  "circuit": "digital",
+  "features": [
+   "made by Cambridge Systems Technology",
+   "logic-board failures reported"
+  ],
+  "soundNotes": "A wonderful-sounding tuner.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Burmester",
+  "model": "915",
+  "name": "915 FM Tuner",
+  "year": "1991",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "7 mm polished stainless-steel front panel",
+   "heavy stainless flywheel tuning knob",
+   "five circuit boards"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Burmester",
+  "model": "978",
+  "name": "978 Tuner",
+  "features": [
+   "RDS",
+   "400 kHz wide and 110 kHz narrow IF",
+   "60 presets",
+   "dual antenna inputs",
+   "balanced and unbalanced outputs"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Cambridge Audio",
+  "model": "T500",
+  "name": "T500 Tuner",
+  "features": [
+   "silver face",
+   "blue back-lit LCD"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Carver",
+  "model": "TX-11",
+  "name": "TX-11 FM Tuner",
+  "family": "TX-11",
+  "year": "1983",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "6-gang",
+  "soundNotes": "Very quiet in mono on weak signals, but mediocre in stereo with poor separation; fair bass and a sizzly top end without extension.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Carver",
+  "model": "TX-11a",
+  "name": "TX-11a Tuner",
+  "family": "TX-11",
+  "year": "1986",
+  "features": [
+   "AM stereo",
+   "more elaborate audio stages than the TX-11"
+  ],
+  "soundNotes": "Improved FM sound over the TX-11.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Carver",
+  "model": "TX-11b",
+  "name": "TX-11b Tuner",
+  "family": "TX-11",
+  "year": "1989",
+  "features": [
+   "AM stereo",
+   "same inside as the Carver PSB-11"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Creek",
+  "model": "CAS3140",
+  "name": "Creek Audio Systems Model 3140",
+  "year": "1988",
+  "circuit": "analog with digital readout",
+  "features": [
+   "local/DX switch",
+   "wide/narrow band",
+   "AFC on/off",
+   "auto-blend"
+  ],
+  "soundNotes": "Really nice-sounding and quite sensitive.",
+  "source": "https://www.fmtunerinfo.com/reviewsA-C.html"
+ },
+ {
+  "type": "home",
+  "brand": "Eumig",
+  "model": "T-1000",
+  "name": "T-1000 Tuner",
+  "year": "1980",
+  "features": [
+   "narrow rack-mount style",
+   "black or silver",
+   "Austrian"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsD-G.html"
+ },
+ {
+  "type": "home",
+  "brand": "Fanfare",
+  "model": "FT-1",
+  "name": "FT-1 Tuner",
+  "family": "FT-1",
+  "year": "1993",
+  "features": [
+   "made for Fanfare by B&K, an upgraded TS-108"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsD-G.html"
+ },
+ {
+  "type": "home",
+  "brand": "Fanfare",
+  "model": "FT-1A",
+  "name": "FT-1A FM Tuner",
+  "family": "FT-1",
+  "year": "2000",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "surface-mount boards",
+   "three IF filters"
+  ],
+  "soundNotes": "Good quieting on a weak station, though one panelist was not a fan of its sound.",
+  "source": "https://www.fmtunerinfo.com/reviewsD-G.html"
+ },
+ {
+  "type": "home",
+  "brand": "Hafler",
+  "model": "DH-330",
+  "name": "DH-330 FM Tuner",
+  "year": "1982",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "computer-controlled varactor tuning",
+  "features": [
+   "also sold as the DH-330K kit"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsH-L.html"
+ },
+ {
+  "type": "home",
+  "brand": "Harvey Radio Labs",
+  "model": "193R Model 47",
+  "name": "193R Model 47 FM Receiver",
+  "year": "1947",
+  "bands": [
+   "FM 85-115 MHz"
+  ],
+  "circuit": "17-tube dual-conversion FM receiver",
+  "features": [
+   "rack mount",
+   "antenna tuning control",
+   "early FM broadcast monitor"
+  ],
+  "soundNotes": "Great-sounding.",
+  "source": "https://www.fmtunerinfo.com/reviewsH-L.html"
+ },
+ {
+  "type": "home",
+  "brand": "Kyocera",
+  "model": "T-910",
+  "name": "T-910 Tuner",
+  "year": "1984",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "digital",
+  "features": [
+   "8 FM and 8 AM presets",
+   "rear output-level knob"
+  ],
+  "soundNotes": "Good performer; one owner found it somewhat thin and closed-in.",
+  "source": "https://www.fmtunerinfo.com/reviewsH-L.html"
+ },
+ {
+  "type": "home",
+  "brand": "Linn",
+  "model": "Pekin",
+  "name": "Pekin Tuner",
+  "year": "2001",
+  "soundNotes": "Clear, detailed vocals but a slightly thin sound; insensitive.",
+  "source": "https://www.fmtunerinfo.com/reviewsH-L.html"
+ },
+ {
+  "type": "home",
+  "brand": "Linn",
+  "model": "Kudos",
+  "name": "Kudos Tuner",
+  "year": "1995",
+  "soundNotes": "One owner found it boring: constricted and not dynamic.",
+  "source": "https://www.fmtunerinfo.com/reviewsH-L.html"
+ },
+ {
+  "type": "home",
+  "brand": "Linn",
+  "model": "Kremlin",
+  "name": "Kremlin Tuner",
+  "year": "1994",
+  "features": [
+   "separate audio board above the tuner board"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsH-L.html"
+ },
+ {
+  "type": "home",
+  "brand": "Magnum Dynalab",
+  "model": "FT-101",
+  "name": "FT-101 FM Tuner",
+  "family": "FT-101",
+  "year": "1985",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "varactor tuning (4-gang equivalent), 3 ceramic filters",
+  "features": [
+   "analog-style tuning knob",
+   "digital frequency readout"
+  ],
+  "soundNotes": "Praised for its sound; terrific sensitivity.",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Magnum Dynalab",
+  "model": "FT-101A",
+  "name": "FT-101A FM Tuner",
+  "family": "FT-101",
+  "year": "1990",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "successor to the FT-101",
+   "Etude version with gold faceplate"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Magnum Dynalab",
+  "model": "FT-11",
+  "name": "FT-11 FM Tuner",
+  "year": "1988",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "varactor tuning (4-gang equivalent), single IF bandwidth, 2 ceramic filters",
+  "features": [
+   "analog-style tuning knob",
+   "large digital readout"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Magnum Dynalab",
+  "model": "MD-108",
+  "name": "MD-108 FM Tuner",
+  "year": "1996",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "MCS",
+  "model": "3050",
+  "name": "3050 AM Stereo Tuner",
+  "bands": [
+   "FM",
+   "AM stereo"
+  ],
+  "features": [
+   "AM stereo",
+   "10 kHz steps",
+   "mixed AM/FM presets",
+   "sold by J.C. Penney"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "MCS",
+  "model": "3700",
+  "name": "3700 Tuner",
+  "features": [
+   "twin of the NEC AUT-7000E",
+   "heavy aluminium faceplate",
+   "flywheel tuning",
+   "sold by J.C. Penney"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Meridian",
+  "model": "Model 104",
+  "name": "Model 104 Tuner",
+  "year": "1978",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Meridian",
+  "model": "Model 204",
+  "name": "Model 204 Tuner",
+  "year": "1987",
+  "circuit": "digital synthesizer",
+  "features": [
+   "ties into a Meridian multi-room system"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Meridian",
+  "model": "Model 504",
+  "name": "Model 504 Tuner",
+  "year": "1993",
+  "circuit": "digital synthesizer",
+  "features": [
+   "'Boothroyd Stuart Meridian 504' on the panel",
+   "heavy steel cage"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Mitsubishi",
+  "model": "DA-F10",
+  "name": "DA-F10 Tuner",
+  "year": "1977",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "4-gang FM front end with dual-gate FET RF amp",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Mitsubishi",
+  "model": "DA-F20",
+  "name": "DA-F20 FM Tuner",
+  "year": "1978",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "5-gang tuning capacitor, crystal-referenced tuning, two independent IF paths (LC wide, ceramic narrow)",
+  "features": [
+   "dashboard-like front panel",
+   "digital LED readout",
+   "discrete output stage"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Mitsubishi",
+  "model": "DA-F30",
+  "name": "DA-F30 FM Tuner",
+  "year": "1981",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "voltage-tuned front end, three 280 kHz ceramic filters",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Mitsubishi",
+  "model": "DA-C20",
+  "name": "DA-C20 Tuner/Preamp",
+  "year": "1979",
+  "circuit": "4 gangs, two IF bandwidths",
+  "features": [
+   "tuner/preamp"
+  ],
+  "soundNotes": "Decent but not exceptional sound.",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Myryad",
+  "model": "Z130",
+  "name": "Z130 Tuner",
+  "features": [
+   "black or silver",
+   "signal and scan indicators",
+   "menu control"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Naim",
+  "model": "NAT 01",
+  "name": "NAT 01 Tuner",
+  "year": "1985",
+  "features": [
+   "minimalist"
+  ],
+  "soundNotes": "Reputation for good sound.",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Naim",
+  "model": "NAT 05",
+  "name": "NAT 05 Tuner",
+  "soundNotes": "Light, clear sound with good articulated bass; dynamic and very quiet; one owner calls it the best tuner he has heard.",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "NEC",
+  "model": "T-710",
+  "name": "T-710 Tuner",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "4-gang dual-gate MOSFET front end, copper-foil capacitors",
+  "features": [
+   "wide/narrow bandwidth",
+   "fluorescent display",
+   "calibration tone",
+   "preset scan",
+   "2-gang AM section"
+  ],
+  "soundNotes": "Outstanding: notable bass, very good midrange, detailed treble; very quiet.",
+  "source": "https://www.fmtunerinfo.com/reviewsM-N.html"
+ },
+ {
+  "type": "home",
+  "brand": "Onix",
+  "model": "BWD-1",
+  "name": "BWD-1 FM Tuner",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "minimalist",
+   "separate SOAP power supply"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Optonica",
+  "model": "ST-3535",
+  "name": "ST-3535 Tuner",
+  "year": "1977",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "4 FM gangs with dual-gate FETs, one IF bandwidth, 3 AM gangs",
+  "features": [
+   "elaborate audio stages"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Optonica",
+  "model": "ST-3636",
+  "name": "ST-3636 Tuner",
+  "year": "1978",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "all-analog, 5 FM and 3 AM gangs",
+  "features": [
+   "wide/narrow FM bandwidth",
+   "fixed and variable outputs",
+   "400 Hz calibration tone",
+   "Opto-Lock"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Optonica",
+  "model": "ST-7405",
+  "name": "ST-7405 Tuner",
+  "year": "1981",
+  "circuit": "analog with digital readout, 5 FM gangs, 4 filters in narrow, discrete outputs",
+  "features": [
+   "bandwidth selection",
+   "over-active Opto-Lock"
+  ],
+  "soundNotes": "Gives a very good account of itself against well-known tuners.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Optonica",
+  "model": "ST-4405",
+  "name": "ST-4405 Tuner",
+  "year": "1981",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "4-gang",
+  "features": [
+   "5-LED signal and 3-LED tuning displays",
+   "air-check calibrator",
+   "high blend"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Optonica",
+  "model": "ST-4406",
+  "name": "ST-4406 Tuner",
+  "year": "1981",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "quartz PLL synthesizer with quadrature detector",
+  "features": [
+   "10-station two-band memory",
+   "auto tuning"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Parasound",
+  "model": "T/DQ-1600",
+  "name": "T/DQ-1600 Tuner",
+  "features": [
+   "recommended by Stereophile"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Perreaux",
+  "model": "TU3",
+  "name": "TU3 FM Tuner",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "19-inch rack face, 1.75 inches high",
+   "blue fluorescent display",
+   "red LED signal meter"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Phase Linear",
+  "model": "Model 5000",
+  "name": "Model 5000 FM Tuner",
+  "year": "1976",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "5-gang, two ceramic filters",
+  "features": [
+   "audio expansion circuit"
+  ],
+  "soundNotes": "One owner says it grossly overemphasizes the treble.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Phase Linear",
+  "model": "Model 5000 Series Two",
+  "name": "Model 5000 Series Two",
+  "year": "1978",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "5 gangs, two ceramic filters",
+  "features": [
+   "dynamic range expander",
+   "13 dial lamps with dimmer"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Phase Linear",
+  "model": "Model 5100 Series Two",
+  "name": "Model 5100 Series Two",
+  "year": "1979",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "digital synthesizer, 4-gang equivalent, 2 ceramic filters",
+  "features": [
+   "six presets",
+   "silver rack face with gold inlay",
+   "no IF bandwidth setting"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Phase Linear",
+  "model": "T 5200",
+  "name": "T 5200 Tuner",
+  "year": "1982",
+  "circuit": "digital synthesized",
+  "features": [
+   "wide/narrow IF on FM and AM",
+   "said to be identical inside to the Pioneer F-9"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Proton",
+  "model": "440",
+  "name": "440 Tuner",
+  "year": "1984",
+  "circuit": "digital, 3 IF filters",
+  "features": [
+   "Schotz noise reduction"
+  ],
+  "soundNotes": "Very sensitive and extremely quiet; sounds great; poor adjacent-channel selectivity.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Proton",
+  "model": "AT-670",
+  "name": "AT-670 Tuner",
+  "year": "1989",
+  "circuit": "5 FM gangs, two 230 kHz filters wide plus two 150 kHz narrow",
+  "features": [
+   "Schotz noise reduction",
+   "15 lb"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "PS Audio",
+  "model": "ST-1",
+  "name": "ST-1 FM Tuner",
+  "year": "1985",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "digital, 4 gangs, 3 ceramic filters",
+  "soundNotes": "Quick, punchy and acceptable, but below a modified Kenwood or Sansui.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "PSE",
+  "model": "Studio III",
+  "name": "Studio III Tuner",
+  "year": "1980s",
+  "circuit": "analog tuning with digital readout",
+  "features": [
+   "copper-shielded front end",
+   "toroidal transformer",
+   "LED tuning indicator"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Quad",
+  "model": "FM3",
+  "name": "FM3 Tuner",
+  "family": "FM",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "3-gang",
+  "soundNotes": "Nice sound, the reviewers' favourite Quad, but not the very best; poor sensitivity.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Quad",
+  "model": "FM4",
+  "name": "FM4 Tuner",
+  "family": "FM",
+  "bands": [
+   "FM"
+  ],
+  "soundNotes": "Nice sound though not the best; poor sensitivity, average selectivity.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "REL",
+  "model": "Precedent",
+  "name": "Precedent FM Tuner (646)",
+  "year": "1954",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "tube, permeability-tuned (no tuning capacitor), cascode front end, diode-type limiter tubes",
+  "features": [
+   "official model number 646 or 646C",
+   "redesign of a 1940s broadcast monitor",
+   "inspiration for the Marantz 10B"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Restek",
+  "model": "FM 3003",
+  "name": "FM 3003 Tuner",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "7-gang",
+  "soundNotes": "The most intriguing-sounding of the Restek tuners.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Restek",
+  "model": "Metric",
+  "name": "Metric Tuner",
+  "circuit": "continuously variable tuning with digital readout, Philips TDA1578A MPX, ALPS gang",
+  "features": [
+   "A/B antenna inputs"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Revox",
+  "model": "A76",
+  "name": "A76 FM Tuner",
+  "year": "1969",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "all-silicon, 4 gangs, coaxial-line discriminator, discrete MPX",
+  "features": [
+   "MKII (1970-74) and MKIII (1974-77) versions"
+  ],
+  "soundNotes": "Owners praise the sonics; reception decent to very good.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Revox",
+  "model": "A720",
+  "name": "A720 Tuner/Preamp",
+  "year": "1973",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "tuner/preamp",
+   "Nixie tube display"
+  ],
+  "soundNotes": "An owner calls it the best tuner he has by any measure.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Revox",
+  "model": "B260",
+  "name": "B260 Tuner",
+  "year": "1988",
+  "circuit": "digital",
+  "soundNotes": "Highly sensitive; some hear it as thin, too bright and lacking body.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Revox",
+  "model": "B260-S",
+  "name": "B260-S Tuner",
+  "year": "1989",
+  "features": [
+   "dual antenna inputs",
+   "60 presets"
+  ],
+  "soundNotes": "The quietest tuner one owner has used.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Revox",
+  "model": "B261",
+  "name": "B261 Tuner",
+  "year": "1982",
+  "features": [
+   "variable muting and stereo thresholds",
+   "50 or 12.5 kHz tuning steps",
+   "headphone jack with volume",
+   "back-lit LCD that can show call letters"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Revox",
+  "model": "B760",
+  "name": "B760 FM Tuner",
+  "year": "1978",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "24 lb",
+   "headphone jack with volume",
+   "two muting types with variable thresholds",
+   "50/75 us de-emphasis switch",
+   "Dolby switch"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Rolls",
+  "model": "RS79B",
+  "name": "RS79B Tuner",
+  "features": [
+   "XLR outputs",
+   "common in radio stations"
+  ],
+  "soundNotes": "A broadcast engineer rates them functional at best.",
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "Roksan",
+  "model": "Caspian",
+  "name": "Caspian Tuner",
+  "features": [
+   "two knobs and two buttons",
+   "50 presets",
+   "10 kHz tuning",
+   "optional remote"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsO-R.html"
+ },
+ {
+  "type": "home",
+  "brand": "SAE",
+  "model": "Mark Six",
+  "name": "Mark Six FM Tuner",
+  "year": "1971",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "analog knob, mechanical tuning capacitor",
+  "features": [
+   "built-in oscilloscope"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "SAE",
+  "model": "Mark VIB",
+  "name": "Mark VIB FM Tuner",
+  "year": "1974",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "analog knob, mechanical tuning capacitor",
+  "features": [
+   "built-in oscilloscope",
+   "plain, rack-mount and silver versions"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "SAE",
+  "model": "Mark VIII",
+  "name": "Mark VIII FM Tuner",
+  "year": "1976",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "analog knob, mechanical tuning capacitor, large red digital frequency display",
+  "features": [
+   "gold or black anodized faceplate",
+   "also sold as the SAE 8000"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "SAE",
+  "model": "Two T14",
+  "name": "Two T14 Tuner",
+  "year": "1979",
+  "circuit": "digital synthesizer",
+  "features": [
+   "5 FM and 5 AM presets",
+   "large blue fluorescent display",
+   "wood end caps",
+   "variable muting on the back"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "SAE",
+  "model": "Two T3U",
+  "name": "Two T3U Tuner",
+  "year": "1976",
+  "circuit": "analog varicap, 4 working gangs, 2 ceramic filters",
+  "features": [
+   "SAE's only analog tuner",
+   "made for SAE by Marubeni"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Sequerra",
+  "model": "Model 1",
+  "name": "Model No. 1 Broadcast Monitor",
+  "year": "1970s",
+  "bands": [
+   "FM"
+  ],
+  "features": [
+   "several versions sold 1972-1981"
+  ],
+  "soundNotes": "Deep, rich bass and rolled-off highs: soothing and easier to listen to than thin-sounding 1970s tuners.",
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Setton",
+  "model": "TUS600",
+  "name": "TUS600 Tuner",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "4 gangs",
+  "features": [
+   "MPX filter",
+   "variable output and muting",
+   "Dolby adaptor input",
+   "warm yellow-lit dial behind rose-tinted glass"
+  ],
+  "soundNotes": "Excellent reception.",
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Soundcraftsmen",
+  "model": "ST6001",
+  "name": "ST6001 Tuner",
+  "year": "1980",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "digital, 4-gang equivalent",
+  "features": [
+   "14 presets",
+   "multipath display",
+   "separate stereo/mono and muting",
+   "rear output level"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Soundstream",
+  "model": "T1",
+  "name": "T1 Tuner",
+  "circuit": "digital, 3 ceramic filters, Sanyo LA3401 MPX",
+  "features": [
+   "glass-epoxy boards"
+  ],
+  "soundNotes": "Very good sound and sensitivity.",
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Studer",
+  "model": "A176",
+  "name": "A176 Tuner",
+  "features": [
+   "professional version of the Revox B760",
+   "different output jacks"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Sumo",
+  "model": "Charlie",
+  "name": "Charlie FM Tuner (Model 700)",
+  "year": "1982",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "digital",
+  "features": [
+   "also called the Sumo Model 700",
+   "designed by James Bongiorno",
+   "black or gold"
+  ],
+  "soundNotes": "Praised by some audiophiles.",
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "TEAC",
+  "model": "TX-500",
+  "name": "TX-500 Tuner",
+  "year": "1979",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "circuit": "analog, 4 FM and 2 AM gangs, dual IF paths with ceramic filters",
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Trio",
+  "model": "KT-9700",
+  "name": "KT-9700 Tuner",
+  "bands": [
+   "FM 76-90 MHz (Japan)"
+  ],
+  "circuit": "9-gang tuning capacitor",
+  "features": [
+   "sold only in Japan"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Trio",
+  "model": "KT-9900",
+  "name": "KT-9900 Tuner",
+  "bands": [
+   "FM 76-90 MHz (Japan)"
+  ],
+  "circuit": "9 gangs",
+  "features": [
+   "looks like a Kenwood KT-917"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Trio",
+  "model": "KT-8000",
+  "name": "KT-8000 Tuner",
+  "bands": [
+   "FM 76-90 MHz (Japan)"
+  ],
+  "circuit": "7 or 8 gangs, pulse-count detector, phase-linear ceramic filters",
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "home",
+  "brand": "Wega",
+  "model": "Lab Zero",
+  "name": "Lab Zero Tuner",
+  "year": "1978",
+  "circuit": "ten gangs",
+  "features": [
+   "only 200 built",
+   "designed by Manfred Schwarz and Hideo Nakamura"
+  ],
+  "source": "https://www.fmtunerinfo.com/reviewsS-Z.html"
+ },
+ {
+  "type": "vintage",
+  "brand": "Volksempfänger",
+  "model": "VE301",
+  "name": "Volksempfänger VE301 People's Receiver",
+  "family": "VE301",
+  "year": "1933",
+  "bands": [
+   "LW 150-350 kHz",
+   "MW 550-1700 kHz"
+  ],
+  "speakers": "cheap metal-reed (magnetic) speaker",
+  "power": "separate versions for batteries, AC mains (110/130/220 V) or DC mains",
+  "circuit": "regenerative tube receiver: REN904/AF7 regenerative detector, RES 164 audio tube, RGN354 rectifier on AC sets",
+  "features": [
+   "no shortwave",
+   "three antenna jacks for different aerial lengths",
+   "Bakelite cabinet designed by Walter Maria Kersting",
+   "only German and Austrian stations marked on the dial"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Volksempf%C3%A4nger"
+ },
+ {
+  "type": "vintage",
+  "brand": "Volksempfänger",
+  "model": "VE301 Dyn",
+  "name": "Volksempfänger VE301 Dyn",
+  "family": "VE301",
+  "year": "1938",
+  "bands": [
+   "LW 150-350 kHz",
+   "MW 550-1700 kHz"
+  ],
+  "speakers": "electrodynamic loudspeaker with audio output transformer",
+  "circuit": "regenerative tube receiver",
+  "source": "https://en.wikipedia.org/wiki/Volksempf%C3%A4nger"
+ },
+ {
+  "type": "vintage",
+  "brand": "Volksempfänger",
+  "model": "DKE 38",
+  "name": "Deutscher Kleinempfänger DKE 38",
+  "year": "1938",
+  "circuit": "multisection vacuum tube",
+  "features": [
+   "cheaper 35-Reichsmark people's set",
+   "built 1938-1944",
+   "nicknamed 'Goebbels' snout'",
+   "shown on Kraftwerk's Radio-Activity cover"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Volksempf%C3%A4nger"
+ },
+ {
+  "type": "vintage",
+  "brand": "Majestic",
+  "model": "71",
+  "name": "Majestic Model 71",
+  "year": "1927",
+  "speakers": "9-inch dynamic (moving-coil) speaker",
+  "power": "AC house current",
+  "circuit": "tuned radio frequency (TRF)",
+  "features": [
+   "made by Grigsby-Grunow"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Grigsby-Grunow_Company"
+ },
+ {
+  "type": "portable",
+  "brand": "Brionvega",
+  "model": "TS 502",
+  "name": "TS 502 'Cubo' Radio",
+  "year": "1963",
+  "bands": [
+   "FM (scale to 108 MHz on the 1966 series)"
+  ],
+  "features": [
+   "folding cube designed by Marco Zanuso and Richard Sapper",
+   "second series 1966, updated 1978",
+   "export version added long wave",
+   "reissued in 2007 as the TS 522"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Brionvega"
+ },
+ {
+  "type": "home",
+  "brand": "Brionvega",
+  "model": "RR 126",
+  "name": "RR 126 Radiogram",
+  "year": "1966",
+  "features": [
+   "radiogram designed by Achille and Pier Giacomo Castiglioni"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Brionvega"
+ },
+ {
+  "type": "home",
+  "brand": "Clairtone",
+  "model": "100-S",
+  "name": "100-S Hi-Fi",
+  "year": "1959",
+  "circuit": "Granco tube chassis",
+  "features": [
+   "Dual 1004 turntable",
+   "long, low teak cabinet",
+   "speakers behind cream Knoll broadcloth",
+   "Canadian industrial design award"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Clairtone"
+ },
+ {
+  "type": "home",
+  "brand": "Clairtone",
+  "model": "Project G",
+  "name": "Project G Stereo",
+  "year": "1964",
+  "stereo": true,
+  "speakers": "two cantilevered black aluminium 'sound globes'",
+  "features": [
+   "rosewood cabinet on a metal base",
+   "nearly seven feet long",
+   "designed by Hugh Spencer",
+   "seen in The Graduate"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Clairtone"
+ },
+ {
+  "type": "transistor",
+  "brand": "Clairtone",
+  "model": "Mini Hi-Fi",
+  "name": "Mini Hi-Fi",
+  "year": "1970",
+  "circuit": "transistor",
+  "features": [
+   "sold as the world's smallest transistor radio",
+   "a copy of the Sinclair Micromatic"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Clairtone"
+ },
+ {
+  "type": "vintage",
+  "brand": "International Radio Corporation",
+  "model": "Kadette",
+  "name": "Kadette",
+  "year": "1930s",
+  "power": "AC/DC mains",
+  "circuit": "four-tube AC/DC",
+  "features": [
+   "first mass-produced AC/DC radio",
+   "6 lb, easily portable",
+   "early Bakelite plastic cabinet"
+  ],
+  "source": "https://en.wikipedia.org/wiki/International_Radio_Corporation"
+ },
+ {
+  "type": "vintage",
+  "brand": "International Radio Corporation",
+  "model": "Kadette Jr.",
+  "name": "Kadette Jr.",
+  "family": "Kadette",
+  "features": [
+   "billed as the world's first pocket radio"
+  ],
+  "source": "https://en.wikipedia.org/wiki/International_Radio_Corporation"
+ },
+ {
+  "type": "vintage",
+  "brand": "International Radio Corporation",
+  "model": "Kadette Jewel",
+  "name": "Kadette Jewel",
+  "family": "Kadette",
+  "features": [
+   "successor to the original Kadette",
+   "five colour combinations"
+  ],
+  "source": "https://en.wikipedia.org/wiki/International_Radio_Corporation"
+ },
+ {
+  "type": "vintage",
+  "brand": "International Radio Corporation",
+  "model": "Kadette Classic",
+  "name": "Kadette Classic",
+  "family": "Kadette",
+  "features": [
+   "cabinet made from three kinds of plastic"
+  ],
+  "source": "https://en.wikipedia.org/wiki/International_Radio_Corporation"
+ },
+ {
+  "type": "vintage",
+  "brand": "International Radio Corporation",
+  "model": "Kadette Clockette",
+  "name": "Kadette Clockette",
+  "family": "Kadette",
+  "features": [
+   "styled like a small mantel clock",
+   "four wooden case styles"
+  ],
+  "source": "https://en.wikipedia.org/wiki/International_Radio_Corporation"
+ },
+ {
+  "type": "vintage",
+  "brand": "International Radio Corporation",
+  "model": "Duo",
+  "name": "International Duo",
+  "year": "1931",
+  "bands": [
+   "local broadcast",
+   "shortwave (European stations)"
+  ],
+  "features": [
+   "compact 14 x 16 x 9 inch cabinet",
+   "IRC's first radio"
+  ],
+  "source": "https://en.wikipedia.org/wiki/International_Radio_Corporation"
+ },
+ {
+  "type": "vintage",
+  "brand": "Hoffman",
+  "model": "A203",
+  "name": "Hoffman Model A203",
+  "year": "1946",
+  "features": [
+   "first sold under the Mission Bell brand"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Hoffman_Electronics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Hoffman",
+  "model": "P-411",
+  "name": "Solaradio",
+  "year": "1956",
+  "power": "solar cells or batteries",
+  "circuit": "transistor",
+  "source": "https://en.wikipedia.org/wiki/Hoffman_Electronics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Hoffman",
+  "model": "P-706",
+  "name": "Trans Solar",
+  "family": "Trans Solar",
+  "year": "1959",
+  "power": "batteries or solar-cell array on the top",
+  "circuit": "transistor",
+  "features": [
+   "also seen as KP706"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Hoffman_Electronics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Hoffman",
+  "model": "P-709X",
+  "name": "P-709X Solar Transistor Radio",
+  "year": "1961",
+  "power": "solar cells or batteries",
+  "circuit": "transistor",
+  "source": "https://en.wikipedia.org/wiki/Hoffman_Electronics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Hoffman",
+  "model": "719",
+  "name": "719 Solar Transistor Radio",
+  "year": "1965",
+  "power": "solar cells or batteries",
+  "circuit": "transistor",
+  "source": "https://en.wikipedia.org/wiki/Hoffman_Electronics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sinclair",
+  "model": "Slimline",
+  "name": "Sinclair Slimline",
+  "year": "1963",
+  "circuit": "transistor",
+  "features": [
+   "sold as a kit",
+   "Sinclair Radionics' first radio"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sinclair_Radionics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sinclair",
+  "model": "Micro-6",
+  "name": "Sinclair Micro-6",
+  "year": "1964",
+  "circuit": "transistor",
+  "features": [
+   "matchbox-size",
+   "could be worn on the wrist with the Transrista strap"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sinclair_Radionics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sinclair",
+  "model": "Micro-FM",
+  "name": "Sinclair Micro-FM",
+  "year": "1965",
+  "bands": [
+   "FM"
+  ],
+  "circuit": "transistor",
+  "features": [
+   "billed as the first pocket-size FM tuner-receiver"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sinclair_Radionics"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sinclair",
+  "model": "Micromatic",
+  "name": "Sinclair Micromatic",
+  "year": "1967",
+  "circuit": "transistor",
+  "features": [
+   "billed as the world's smallest radio",
+   "kit, sold until 1971"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sinclair_Radionics"
+ },
+ {
+  "type": "transistor",
+  "brand": "VEF",
+  "model": "Spidola",
+  "name": "VEF Spidola",
+  "year": "1960s",
+  "circuit": "transistor",
+  "features": [
+   "first Soviet mass-produced transistor radio",
+   "made in Riga, Latvia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Spidola",
+  "moreSources": [
+   "https://en.wikipedia.org/wiki/VEF"
+  ]
+ },
+ {
+  "type": "boombox",
+  "brand": "Durabrand",
+  "model": "CD-1095",
+  "name": "Durabrand CD-1095",
+  "features": [
+   "basic CD boombox",
+   "display shows track number only, no time"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Boombox"
+ },
+ {
+  "type": "portable",
+  "brand": "Bosch",
+  "model": "GPB18V-5CN",
+  "name": "18V Jobsite Radio with Bluetooth 5.0 and Power Station",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "four-way speakers (four drivers firing up and outward) with an integrated 4-1/2 in. downward-firing subwoofer",
+  "audioWatts": "40 W",
+  "power": "Bosch 18V (AMPShare) battery",
+  "features": [
+   "360-degree sound with alternating left/right drivers",
+   "separate bass and treble plus five EQ presets",
+   "4 AM / 4 FM presets",
+   "Bluetooth 5.0 up to 100 ft",
+   "aux in",
+   "2.1 A USB charging",
+   "four 120V AC outlets",
+   "roll cage",
+   "does not charge tool batteries"
+  ],
+  "soundNotes": "Reviewer: plays loud and clean with more real bass than most jobsite radios and the widest coverage of those tested; the Rock EQ gave clear vocals.",
+  "source": "https://boschtools.com/us/en/products/gpb18v-5cn-06014A4012",
+  "moreSources": [
+   "https://protoolreviews.com/best-jobsite-radio-reviews/"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Milwaukee",
+  "model": "2950-20",
+  "name": "M18 Jobsite Radio + Charger w/ PACKOUT Compatibility",
+  "family": "M18",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "10 speakers: four tweeters, four full-range speakers, a subwoofer and a passive resonator",
+  "power": "M18 battery or built-in mains cord (charges M18 batteries)",
+  "features": [
+   "360-degree sound",
+   "built-in EQ with bass and treble",
+   "18 station presets",
+   "Bluetooth 4.2 over 100 ft",
+   "aux in",
+   "2.1 A USB",
+   "locks onto PACKOUT storage",
+   "no 120V outlets",
+   "about 23 lb"
+  ],
+  "soundNotes": "Reviewer: plenty of output with above-average bass and a wide sound image that covers a large area.",
+  "source": "https://www.milwaukeetool.com/products/2950-20",
+  "moreSources": [
+   "https://protoolreviews.com/best-jobsite-radio-reviews/"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Milwaukee",
+  "model": "2952-20",
+  "name": "M18 Bluetooth Jobsite Radio",
+  "family": "M18",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "two 3.5 in. woofers and two tweeters",
+  "power": "M18 battery or AC cord",
+  "features": [
+   "bass and treble EQ",
+   "18 presets",
+   "Bluetooth 5.0 up to 120 ft",
+   "USB-C 3.0 A charging",
+   "up to 13 h at max volume on an XC5.0 battery",
+   "water and dust resistant, metal grille"
+  ],
+  "soundNotes": "Reviewer: balanced, crisp sound; volume stops just before distortion would set in; clear in the room you're in but not across a whole jobsite.",
+  "source": "https://www.milwaukeetool.com/products/2952-20",
+  "moreSources": [
+   "https://www.protoolreviews.com/milwaukee-m18-bluetooth-jobsite-radio-review-2952/"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Milwaukee",
+  "model": "2951-20",
+  "name": "M12 Radio + Charger",
+  "family": "M12",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "M12 battery",
+  "features": [
+   "Bluetooth 4.2",
+   "10 presets",
+   "treble and bass adjustment",
+   "2.1 A USB output",
+   "IP54"
+  ],
+  "source": "https://www.milwaukeetool.com/products/2951-20"
+ },
+ {
+  "type": "portable",
+  "brand": "Milwaukee",
+  "model": "2792-20",
+  "name": "M18 Jobsite Radio/Charger",
+  "family": "M18",
+  "audioWatts": "40 W",
+  "power": "M18 battery (built-in charger)",
+  "features": [
+   "Bluetooth over 100 ft",
+   "customizable equalizer",
+   "10 station presets",
+   "USB power port"
+  ],
+  "soundNotes": "Milwaukee says its premium speakers and 40-watt amplifier give a rich, full sound.",
+  "source": "https://www.milwaukeetool.com/products/2792-20"
+ },
+ {
+  "type": "portable",
+  "brand": "Makita",
+  "model": "XRM10",
+  "name": "18V LXT / 12V max CXT Bluetooth Job Site Charger / Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "two 3.5 in. side-firing speakers",
+  "power": "Makita 18V LXT or 12V max CXT battery, or AC adapter",
+  "features": [
+   "charges 18V LXT and 12V max CXT batteries",
+   "FM mono/stereo setting",
+   "aux in",
+   "two USB ports",
+   "IP64",
+   "protective bumpers",
+   "built-in bottle opener"
+  ],
+  "soundNotes": "Makita promises rich stereo sound from the two side-firing speakers.",
+  "source": "https://www.makitatools.com/products/details/XRM10",
+  "moreSources": [
+   "https://www.protoolreviews.com/makita-xrm10-18v-charging-radio"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Makita",
+  "model": "XRM06B",
+  "name": "18V LXT Bluetooth Job Site Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "two 3.5 in. side-firing speakers",
+  "power": "Makita 12V max CXT, 14.4V or 18V LXT battery, or AC adapter",
+  "features": [
+   "FM mono/stereo setting",
+   "aux in",
+   "USB charging port",
+   "water and dust resistant",
+   "illuminated controls",
+   "up to 35 h on an 18V 5.0Ah battery"
+  ],
+  "soundNotes": "Makita promises rich stereo sound in a compact body.",
+  "source": "https://www.makitatools.com/products/details/XRM06B"
+ },
+ {
+  "type": "portable",
+  "brand": "Makita",
+  "model": "XRM09B",
+  "name": "18V LXT / 12V max CXT Bluetooth Job Site Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "two 3.5 in. side-firing speakers and a 4 in. downward-firing subwoofer",
+  "power": "Makita 18V LXT or 12V max CXT battery, or AC",
+  "features": [
+   "IP65",
+   "5 AM and 5 FM presets",
+   "aux in",
+   "USB charging",
+   "no built-in battery charger"
+  ],
+  "soundNotes": "Reviewer: full sound across lows, mids and highs; not the loudest but does not distort at top volume; snare hits and crisp speech come out a little muddy; sound differs between front and sides.",
+  "source": "https://www.protoolreviews.com/makita-xrm09b-cordless-bluetooth-job-site-radio/",
+  "moreSources": [
+   "https://www.makitatools.com/products/details/XRM09B"
+  ]
+ },
+ {
+  "type": "speaker",
+  "brand": "Makita",
+  "model": "XRM11",
+  "name": "18V LXT / 12V max CXT Bluetooth Job Site Speaker",
+  "speakers": "one 4 in. woofer with passive radiator and one 1.4 in. tweeter",
+  "power": "Makita 12V max CXT or 18V LXT battery, or AC adapter",
+  "features": [
+   "up to 10 speakers can be linked",
+   "two can pair for true stereo",
+   "aux in",
+   "USB port",
+   "IP65"
+  ],
+  "soundNotes": "Makita promises rich, full sound.",
+  "source": "https://www.makitatools.com/products/details/XRM11"
+ },
+ {
+  "type": "portable",
+  "brand": "Ryobi",
+  "model": "PCL601",
+  "name": "18V ONE+ Hybrid VERSE LINK Bluetooth Stereo",
+  "family": "VERSE",
+  "bands": [
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "50 W subwoofer and two 15 W midrange speakers",
+  "power": "Ryobi 18V ONE+ battery or AC (hybrid)",
+  "features": [
+   "10 FM presets",
+   "Bluetooth over 250 ft",
+   "links to 100+ VERSE speakers",
+   "EQ modes Hi-Fi, Bass+, Treble+, Voice",
+   "2.0 A USB",
+   "sold tool-only as PCL601B"
+  ],
+  "soundNotes": "Reviewer: very loud with little distortion; punchy highs and bass with clear but somewhat boxy mids, most audible on male voices; widest stereo soundstage of the radios tested; treble and bass sound boosted.",
+  "source": "https://www.ryobitools.com/products/33287199990",
+  "moreSources": [
+   "https://www.protoolreviews.com/ryobi-18v-verse-link-stereo/",
+   "https://protoolreviews.com/best-jobsite-radio-reviews/"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Ryobi",
+  "model": "PCL600",
+  "name": "18V ONE+ Compact Bluetooth Radio/Speaker",
+  "bands": [
+   "FM"
+  ],
+  "speakers": "one 15 W speaker",
+  "audioWatts": "15 W",
+  "power": "Ryobi 18V ONE+ battery",
+  "features": [
+   "10 FM presets",
+   "Bluetooth over 175 ft",
+   "2 A USB charging",
+   "no aux input",
+   "over 32 h runtime (maker claim)"
+  ],
+  "source": "https://www.ryobitools.com/products/33287198474",
+  "moreSources": [
+   "https://www.protoolreviews.com/ryobi-18v-bluetooth-radio-pcl600/"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Metabo HPT",
+  "model": "UR18DAQ4",
+  "name": "18V MultiVolt Cordless Bluetooth Radio",
+  "bands": [
+   "AM 530-1710 kHz",
+   "FM 87.5-107.9 MHz"
+  ],
+  "speakers": "one 3-1/2 in. speaker",
+  "audioWatts": "7 W",
+  "power": "Metabo HPT 18V or MultiVolt battery, or AC adapter",
+  "features": [
+   "15-level bass and treble adjustment",
+   "up to 9 AM/FM presets",
+   "built-in ferrite bar AM antenna, rubber FM antenna",
+   "Bluetooth",
+   "up to 18 h on a 3.0Ah battery"
+  ],
+  "source": "https://www.protoolreviews.com/metabo-hpt-18v-bluetooth-radio"
+ },
+ {
+  "type": "portable",
+  "brand": "Ridgid",
+  "model": "R84089B",
+  "name": "18V Hybrid Jobsite Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "two 3 in. speakers",
+  "audioWatts": "15 W",
+  "power": "Ridgid 18V battery or included AC adapter",
+  "features": [
+   "20 presets",
+   "Bluetooth up to 140 ft",
+   "no bass or treble controls",
+   "2.1 A USB",
+   "up to 30 h on a 6.0Ah battery"
+  ],
+  "soundNotes": "Reviewer: surprisingly loud for its size, punchy bass and very little distortion at high volume; busy rock tracks stay clear; narrow stereo spread.",
+  "source": "https://www.protoolreviews.com/ridgid-jobsite-radio-review/",
+  "moreSources": [
+   "https://protoolreviews.com/best-jobsite-radio-reviews/"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Porter-Cable",
+  "model": "PC18JR",
+  "name": "18V Cordless Jobsite Radio",
+  "stereo": true,
+  "speakers": "two coaxial drivers with dual bass ports",
+  "power": "Porter-Cable 18V Li-ion or NiCd battery, or 120V AC",
+  "features": [
+   "gasketed battery compartment",
+   "coated poly speakers",
+   "front aux input",
+   "twin 120V outlets",
+   "does not charge batteries"
+  ],
+  "soundNotes": "Reviewer: rarely distorts even at full volume; the coaxial drivers give full-range sound with some real stereo separation and a punchy kick drum.",
+  "source": "https://www.protoolreviews.com/porter-cable-pc18jr-jobsite-radio-review/"
+ },
+ {
+  "type": "portable",
+  "brand": "Hilti",
+  "model": "R 6-22",
+  "name": "R 6-22 Jobsite Radio",
+  "bands": [
+   "AM",
+   "FM",
+   "DAB+"
+  ],
+  "power": "Hilti Nuron battery only",
+  "features": [
+   "Bluetooth",
+   "NFC",
+   "aux in",
+   "DAB+ shows artist and song info",
+   "bass and treble EQ",
+   "does not charge batteries"
+  ],
+  "soundNotes": "Reviewer: loudest indoors but badly distorted at full volume and tinny unless bass is added; very narrow stereo image because the left and right speakers sit close together.",
+  "source": "https://protoolreviews.com/best-jobsite-radio-reviews/"
+ },
+ {
+  "type": "portable",
+  "brand": "Flex",
+  "model": "FX5351-Z",
+  "name": "Jobsite Radio",
+  "power": "battery or 120V AC (hybrid)",
+  "features": [
+   "IP64",
+   "sealed battery compartment",
+   "full roll cage",
+   "Bass mode",
+   "wall-mount slots"
+  ],
+  "soundNotes": "Reviewer: snappy rather than punchy bass, so bass-heavy songs sound higher in tone; quieter than most rivals; deep bass filtered to avoid distortion; pleasant midrange but a flat wall of sound with little soundstage; Bass mode adds low end but dulls the treble.",
+  "source": "https://protoolreviews.com/best-jobsite-radio-reviews/"
+ },
+ {
+  "type": "portable",
+  "brand": "DeWalt",
+  "model": "DCR028B",
+  "name": "12V/20V MAX Bluetooth Cordless Jobsite Radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "stereo": true,
+  "speakers": "two 3.5 in. woofers and two 1 in. tweeters with a bass reflex port",
+  "power": "DeWalt 12V MAX, 20V MAX or FLEXVOLT battery, or AC cord",
+  "features": [
+   "6 presets",
+   "Bluetooth up to 100 ft",
+   "aux in",
+   "USB charging",
+   "roll cage; handle stores the antenna"
+  ],
+  "soundNotes": "Reviewer: the bass reflex port gives a beefier low end.",
+  "source": "https://www.dewalt.com/product/dcr028b/12v20v-max-bluetooth-cordless-jobsite-radio-tool-only",
+  "moreSources": [
+   "https://www.protoolreviews.com/?p=60024"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "DeWalt",
+  "model": "DWST08810",
+  "name": "ToughSystem Music + Charger",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "speakers": "four corner full-range drivers (tweeters) and two central subwoofers",
+  "power": "DeWalt 12V MAX or 20V MAX battery, or AC (charges the battery when plugged in)",
+  "features": [
+   "IP54",
+   "locks onto ToughSystem storage",
+   "bass, mid and treble adjustment",
+   "12 FM and 6 AM presets",
+   "Bluetooth",
+   "aux in",
+   "1.0 A USB"
+  ],
+  "soundNotes": "Reviewer: the best-sounding jobsite unit they had heard at the time; sound spreads in all directions; vocals stay clear at full volume with some loss of crispness but no harsh distortion.",
+  "source": "https://protoolreviews.com/?p=21766"
+ }
+]

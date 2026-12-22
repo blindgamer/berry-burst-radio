@@ -1,0 +1,6805 @@
+[
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "XDR-C705DAB",
+  "name": "Dream Machine XDR-C705DAB",
+  "family": "Dream Machine",
+  "bands": [
+   "DAB"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "XDR-C706DBP",
+  "name": "Dream Machine XDR-C706DBP",
+  "family": "Dream Machine",
+  "bands": [
+   "DAB"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "XDR-CD70DAB",
+  "name": "Dream Machine XDR-CD70DAB",
+  "family": "Dream Machine",
+  "bands": [
+   "DAB"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C470MK2",
+  "name": "Am/fm Clock Radio",
+  "family": "Dream Machine",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-1000W",
+  "name": "FM/AM table radio",
+  "family": "TFM",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-9450W",
+  "name": "FM/AM table radio",
+  "family": "TFM",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-19",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-24",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-303",
+  "name": "FM/AM/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-304",
+  "name": "FM/AM/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-306",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-34",
+  "name": "TV/Weather/FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "TV",
+   "Weather",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-40",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-403S",
+  "name": "FM/MW/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-506",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-5900W",
+  "name": "FM/AM multi-band radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-703",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-704",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-780",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-790",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-8650",
+  "name": "FM/MW/AIR radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "AIR"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-904L",
+  "name": "FM/SW/MW/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "SW",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-9740W",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-990L",
+  "name": "FM/SW/MW/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "SW",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-B05W",
+  "name": "AM/FM/Weather radio",
+  "family": "ICF",
+  "bands": [
+   "AM",
+   "FM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-B200",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-B88",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M1000",
+  "name": "FM/AM PLL radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M260",
+  "name": "AM/FM & AM/LW radio",
+  "family": "ICF",
+  "bands": [
+   "AM",
+   "FM",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M33RDS",
+  "name": "FM/AM/LW RDS radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M350L",
+  "name": "FM/MW/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M410L",
+  "name": "FM/MW/LW/SW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "LW",
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M410V",
+  "name": "TV/Weather/FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "TV",
+   "Weather",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M50RDS",
+  "name": "FM/MW/LW RDS radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M55",
+  "name": "FM/AM PLL radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M600",
+  "name": "FM PLL radio",
+  "family": "ICF",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M750S",
+  "name": "FM/MW/SW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M760L",
+  "name": "FM/MW/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M770L",
+  "name": "FM/MW/LW/SW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW",
+   "LW",
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M780SL",
+  "name": "FM/SW/MW/LW radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "SW",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M88B",
+  "name": "FM/AM PLL radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-P36",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-R40",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-R45",
+  "name": "TV/FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "TV",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-T30",
+  "name": "TV/FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "TV",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-TR40",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S22",
+  "name": "FM/AM radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S79W",
+  "name": "Shower Mate FM/AM/Weather",
+  "family": "Shower Mate",
+  "bands": [
+   "FM",
+   "AM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S80",
+  "name": "Shower Radio FM/AM",
+  "family": "Shower Mate",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S70",
+  "name": "Shower Mate FM/AM",
+  "family": "Shower Mate",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S79",
+  "name": "Shower Mate FM/AM",
+  "family": "Shower Mate",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S79V",
+  "name": "Shower Mate AM/FM/Weather",
+  "family": "Shower Mate",
+  "bands": [
+   "AM",
+   "FM",
+   "Weather"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M260L",
+  "name": "AM/FM & AM/LW radio",
+  "family": "ICF",
+  "bands": [
+   "AM",
+   "FM",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-S10",
+  "name": "FM/AM pocket radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-F1",
+  "name": "Radio Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-F11S",
+  "name": "FM/SW/MW radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "SW",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-F12S",
+  "name": "FM/SW/MW radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "SW",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-J1",
+  "name": "FM/SW/MW radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "SW",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-EX5MK2",
+  "name": "FM/NIKKEI/MW 3-band radio",
+  "family": "ICF",
+  "bands": [
+   "FM",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-18",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-39FP",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-42",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-46",
+  "name": "FM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-49",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-56",
+  "name": "FM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-A100",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-H5",
+  "name": "FM/AM headphone radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-HM10",
+  "name": "FM headphone radio",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-HM22",
+  "name": "FM/AM headphone radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-HM55",
+  "name": "Walkman FM/AM headphone radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-HM03V",
+  "name": "TV/Weather/FM/AM radio",
+  "family": "Walkman",
+  "bands": [
+   "TV",
+   "Weather",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M32",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M37V",
+  "name": "TV/Weather/FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "TV",
+   "Weather",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M37W",
+  "name": "Weather/FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "Weather",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M55",
+  "name": "FM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M606",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M73",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M78",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M806",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M80V",
+  "name": "TV/Weather/FM/AM Sports Walkman",
+  "family": "Walkman",
+  "bands": [
+   "TV",
+   "Weather",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M85W",
+  "name": "Weather/FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "Weather",
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M90",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M95",
+  "name": "FM/AM Walkman",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-MQ11",
+  "name": "FM ear clip radio",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-PSY03",
+  "name": "FM/AM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-PSY04",
+  "name": "FM/AM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-QT1",
+  "name": "FM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-R405",
+  "name": "FM/AM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-S50",
+  "name": "FM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-S53",
+  "name": "FM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-S80",
+  "name": "FM/AM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-S83",
+  "name": "FM/AM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-S84",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-SX906",
+  "name": "FM/AM radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-T615",
+  "name": "FM/AM tourist radio",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-X90",
+  "name": "AM/FM monocular radio",
+  "family": "Walkman",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-H11",
+  "name": "S2 Sports Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-H3",
+  "name": "Walkman FM/AM headphone",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-H4",
+  "name": "Walkman FM/AM headphone",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M10",
+  "name": "Walkman FM",
+  "family": "Walkman",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M35",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M37",
+  "name": "Walkman FM/AM/MW/LW",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M48RDS",
+  "name": "Walkman FM/AM RDS",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M607",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M807",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M85",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M97",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-86",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-33W",
+  "name": "Walkman FM/AM",
+  "family": "Walkman",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-HM01V",
+  "name": "S2 Sports Walkman TV/Weather/AM/FM",
+  "family": "Walkman",
+  "bands": [
+   "TV",
+   "Weather",
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M75PM",
+  "name": "AM/FM",
+  "family": "Walkman",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW1",
+  "name": "FM/LW/MW/SW",
+  "bands": [
+   "FM",
+   "LW",
+   "MW",
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW10",
+  "name": "12-band",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW12",
+  "name": "11-band",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW15",
+  "name": "9-band",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW20",
+  "name": "9-band",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW33",
+  "name": "MW/SW/FM",
+  "bands": [
+   "MW",
+   "SW",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW55",
+  "name": "LW/MW/SW/FM",
+  "bands": [
+   "LW",
+   "MW",
+   "SW",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW600",
+  "name": "12-band",
+  "bands": [
+   "SW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW7600G",
+  "name": "FM/SW/MW/LW",
+  "bands": [
+   "FM",
+   "SW",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-703S",
+  "name": "FM/SW/MW",
+  "bands": [
+   "FM",
+   "SW",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-704S",
+  "name": "FM/SW/MW",
+  "bands": [
+   "FM",
+   "SW",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-790S",
+  "name": "FM/SW/MW",
+  "bands": [
+   "FM",
+   "SW",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-M760S",
+  "name": "FM/SW/MW",
+  "bands": [
+   "FM",
+   "SW",
+   "MW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-P1DBP",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S1",
+  "name": "DAB/FM/MW/LW",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S10DAB",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S16DBP",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S20",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S40DBP",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S41D",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S50",
+  "name": "DAB",
+  "family": "XDR",
+  "bands": [
+   "DAB"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S55DAB",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S56DBP",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S60DBP",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S61D",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S61DB",
+  "name": "DAB/FM/DAB+",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S7",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-V20D",
+  "name": "DAB/FM",
+  "family": "XDR",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-S10HDIP",
+  "name": "FM/AM HD Radio",
+  "family": "XDR",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-DC1",
+  "name": "Clock Radio with iPod Dock",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-Q500",
+  "name": "FM-LW Digital Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "LW"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-CD300",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6299",
+  "name": "FM-AM Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-700",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6003",
+  "name": "FM/AM Digital Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-CD350",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6035B",
+  "name": "National FM/AM Digital Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-X230",
+  "name": "Stereo Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6288",
+  "name": "FM-AM Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-X210",
+  "name": "FM-AM-FM Stereo Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-CD500",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6266",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6015",
+  "name": "FM/AM Digital Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6066W",
+  "name": "AM/FM Digital Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6099W",
+  "name": "FM-AM Digital Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-7150",
+  "name": "FM-AM Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-7200",
+  "name": "FM-AM Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html",
+  "bands": [
+   "FM",
+   "AM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-7290",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-CD600",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-CF30",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-X160",
+  "name": "Clock Radio Cassette Player",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-X260",
+  "name": "Stereo Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-CD450",
+  "name": "Clock Radio with CD",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-SW09V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-SW20",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-SW33V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-SX50V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-V185",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-V186",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-V54",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-V60",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-V75",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-XV30",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-E30V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-NX60V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-A170",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-A171",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQ-XF50",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQE20V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQCR15V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQC10V",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RQV202",
+  "name": "Stereo radio cassette player",
+  "family": "RQ series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "DMP P1",
+  "name": "Clock Radio with iPod Dock",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "DMP-P3",
+  "name": "Clock Radio for iPod",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "DMP-P6",
+  "name": "Media System with dual alarm clock, Digital Tuning Radio and iPod/Shuffle Docking",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "DMP-P7",
+  "name": "Clock Radio with dock for iPod",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "DMP-P8",
+  "name": "Clock Radio with iPod Dock",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM 5900",
+  "name": "Digital Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-5750",
+  "name": "AM/FM Digital Alarm Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-6090",
+  "name": "AM/FM Digital Alarm Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-630",
+  "name": "AM/FM Clock Radio With Night Light",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-6860",
+  "name": "AM/FM Digital Alarm Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-7970",
+  "name": "AM/FM Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-D500",
+  "name": "Compact Disc Dual Alarm Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-DB5",
+  "name": "DAB+/FM Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "DAB+",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-X106W",
+  "name": "AM/FM Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-X500",
+  "name": "am/fm",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html",
+  "bands": [
+   "AM",
+   "FM"
+  ]
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM5008",
+  "name": "DIGITAL CLOCK RADIO",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sanyo",
+  "model": "MCD-ZX200F",
+  "name": "CD Portable Radio Cassette Recorder",
+  "source": "https://www.manualslib.com/brand/sanyo/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sanyo",
+  "model": "MCD-ZX201F",
+  "name": "CD Portable Radio Cassette Recorder",
+  "source": "https://www.manualslib.com/brand/sanyo/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sanyo",
+  "model": "MCD-ZX250F",
+  "name": "CD Portable Radio Cassette Recorder",
+  "source": "https://www.manualslib.com/brand/sanyo/"
+ },
+ {
+  "type": "clock",
+  "brand": "Toshiba",
+  "model": "QR-2000",
+  "name": "LCD Quartz Clock Radio",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Toshiba",
+  "model": "BomBest X-01",
+  "name": "Stereo radio cassette recorder",
+  "family": "BomBeat",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Toshiba",
+  "model": "KT-4036",
+  "name": "Stereo radio cassette player",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Toshiba",
+  "model": "KT-4038",
+  "name": "Stereo radio cassette player",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Toshiba",
+  "model": "KT-4056",
+  "name": "Stereo radio cassette player",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Toshiba",
+  "model": "KT-4066",
+  "name": "Stereo radio cassette player",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Toshiba",
+  "model": "KT-4087",
+  "name": "Stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Toshiba",
+  "model": "CD328BT",
+  "name": "Portable stereo radio CD/MP3/USB/SD/Bluetooth player",
+  "source": "https://www.manualslib.com/brand/toshiba/"
+ },
+ {
+  "type": "clock",
+  "brand": "Hitachi",
+  "model": "KC 1105D",
+  "name": "DAB/FM/CD Alarm Clock Radio",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "clock",
+  "brand": "Hitachi",
+  "model": "KC120E",
+  "name": "DAB+/DAB/FM Clock Radio",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "clock",
+  "brand": "Hitachi",
+  "model": "KC229UK",
+  "name": "FM Radio Clock for iPod/iPhone",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "clock",
+  "brand": "Hitachi",
+  "model": "KC320",
+  "name": "DAB & FM RDS Clock Radio with iPod Docking",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "clock",
+  "brand": "Hitachi",
+  "model": "KC95E",
+  "name": "Projection Alarm Clock Radio",
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Hitachi",
+  "model": "CS71",
+  "name": "CD Radio Cassette Recorder",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Hitachi",
+  "model": "CX-35E",
+  "name": "CD Radio Cassette Recorder",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Hitachi",
+  "model": "CX-36E",
+  "name": "CD Radio Cassette Recorder",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Hitachi",
+  "model": "CX-38E",
+  "name": "CD Radio Cassette Recorder",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Hitachi",
+  "model": "CX-40E",
+  "name": "CD Radio Cassette Recorder",
+  "bands": [
+   "FM",
+   "MW",
+   "LW"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Hitachi",
+  "model": "AX-M82D",
+  "name": "Stereo CD DAB/FM Radio Cassette Recorder",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sharp",
+  "model": "GF-8181H",
+  "name": "Stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/sharp/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sharp",
+  "model": "GF-1704E",
+  "name": "Cassette recorder with built-in radio",
+  "source": "https://www.manualslib.com/brand/sharp/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sharp",
+  "model": "GF-1704H",
+  "name": "Cassette recorder with built-in radio",
+  "source": "https://www.manualslib.com/brand/sharp/"
+ },
+ {
+  "type": "clock",
+  "brand": "Sharp",
+  "model": "SPC729",
+  "name": "Bluetooth Alarm Clock Radio with USB Port",
+  "source": "https://www.manualslib.com/brand/sharp/"
+ },
+ {
+  "type": "portable",
+  "brand": "Sharp",
+  "model": "10P-28G",
+  "name": "Portable TV, radio and cassette recorder",
+  "source": "https://www.manualslib.com/brand/sharp/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-D38B",
+  "name": "DAB",
+  "bands": [
+   "DAB"
+  ],
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-D38H",
+  "name": "DAB",
+  "bands": [
+   "DAB"
+  ],
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-E211B",
+  "name": "Projection alarm clock radio",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-F221Z",
+  "name": "Clock radio with projection",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-F230W",
+  "name": "Projection alarm clock radio FM/AM",
+  "bands": [
+   "FM",
+   "AM"
+  ],
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-F320B",
+  "name": "Alarm clock radio",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-F324B",
+  "name": "Clock radio with colour LED screen",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-P50W",
+  "name": "Battery backup",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-E314B",
+  "name": "Projection alarm clock radio",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "transistor",
+  "brand": "JVC",
+  "model": "RA-E411B",
+  "name": "Pocket radio",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "boombox",
+  "brand": "JVC",
+  "model": "RC-838W",
+  "name": "Stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "boombox",
+  "brand": "JVC",
+  "model": "RC-838WH",
+  "name": "Stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "boombox",
+  "brand": "JVC",
+  "model": "RC-E444B",
+  "name": "Portable CD player with cassette/MP3/USB/FM/Bluetooth",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "BBTC-550MG",
+  "name": "Boombox",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "BBTC-550RD",
+  "name": "Boombox",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "BBTC-550",
+  "name": "Portable CD/MP3/USB/tape/BT player with PLL FM radio",
+  "bands": [
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "BBTC-660DAB",
+  "name": "Boombox with DAB+/FM-RDS radio",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "BBTU-300",
+  "name": "Portable CD/MP3/USB player with AM/FM radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "BB-X50",
+  "name": "Portable boombox",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "HS-TX506",
+  "name": "Stereo radio cassette player",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "HS-TX646",
+  "name": "Radio cassette player",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "HS-TX647",
+  "name": "Radio cassette player",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-A510",
+  "name": "Radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-FD91",
+  "name": "CD stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-FD81",
+  "name": "CD stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-FD83",
+  "name": "CD stereo cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-FD82",
+  "name": "Radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-A310 HA",
+  "name": "CD stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-ED27",
+  "name": "CD stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-A110",
+  "name": "CD radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-A170 LH",
+  "name": "CD radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CSD-A190 LHL",
+  "name": "CD stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "boombox",
+  "brand": "Aiwa",
+  "model": "CS-P500W",
+  "name": "Stereo radio cassette recorder",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "portable",
+  "brand": "Aiwa",
+  "model": "CR-AX101W",
+  "name": "Radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "portable",
+  "brand": "Aiwa",
+  "model": "CR-DS85",
+  "name": "Radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "portable",
+  "brand": "Aiwa",
+  "model": "CR-AS65",
+  "name": "Radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "portable",
+  "brand": "Aiwa",
+  "model": "RBTU-600",
+  "name": "Portable radio and speaker",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "digital",
+  "brand": "Aiwa",
+  "model": "RD-40DAB",
+  "name": "Portable clock radio DAB+",
+  "bands": [
+   "DAB"
+  ],
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Aiwa",
+  "model": "RS-33",
+  "name": "Pocket AM/FM radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Aiwa",
+  "model": "ANX-AF92D",
+  "name": "Portable AM/FM radio",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Aiwa",
+  "model": "AR-122",
+  "name": "12 transistor radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Aiwa",
+  "model": "AR-125",
+  "name": "10 transistor radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "transistor",
+  "brand": "Aiwa",
+  "model": "AR-132",
+  "name": "10 transistor radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "clock",
+  "brand": "Aiwa",
+  "model": "AQ-17-BTFM",
+  "name": "Alarm clock radio with USB charger",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "clock",
+  "brand": "Aiwa",
+  "model": "CR-15",
+  "name": "Clock radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "clock",
+  "brand": "Aiwa",
+  "model": "CR-30BK",
+  "name": "Clock radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "clock",
+  "brand": "Aiwa",
+  "model": "CR-90BT",
+  "name": "Clock radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "clock",
+  "brand": "Aiwa",
+  "model": "CRU-19",
+  "name": "Clock radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "clock",
+  "brand": "Aiwa",
+  "model": "FR-A350 EZ",
+  "name": "Clock radio",
+  "source": "https://www.manualslib.com/brand/aiwa/"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3140",
+  "name": "Dual Alarm Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJB3552/12",
+  "name": "DAB+ Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ7260D",
+  "name": "Dual Dock Triple Charging Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3925",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AE2330",
+  "name": "Bathroom Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AE3300/00",
+  "name": "Bathroom Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AE4230",
+  "name": "Portable Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3510",
+  "name": "Analogue Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3650",
+  "name": "Digital Tuning Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3740",
+  "name": "Dual Alarm Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3800",
+  "name": "Clock Radio and Cassette Recorder",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3802",
+  "name": "Clock Radio and Cassette Recorder",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Bush",
+  "model": "TR82",
+  "name": "Bush TR82 Vintage Portable Transistor Radio",
+  "family": "TR82",
+  "bands": [
+   "LW",
+   "MW"
+  ],
+  "year": "1959",
+  "power": "PP9 battery",
+  "circuit": "transistor, 7 transistors + 1 diode, superheterodyne, push-pull audio output",
+  "speakers": "5 inch (12.7 cm)",
+  "features": [
+   "ferrite rod antenna",
+   "external antenna socket"
+  ],
+  "soundNotes": "Push-pull audio output stage with output transformer; L variants (1964) added a Radio Luxembourg button.",
+  "source": "http://www.electronics-notes.com/articles/history/radio-receivers/bush-tr82-vintage-portable-transistor-radio.php"
+ },
+ {
+  "type": "vintage",
+  "brand": "Bush",
+  "model": "DAC90A",
+  "name": "Bush DAC90A Vintage Broadcast Radio",
+  "family": "DAC90",
+  "bands": [
+   "LW",
+   "MW"
+  ],
+  "year": "1950",
+  "power": "AC/DC mains 200-250 V, transformerless",
+  "circuit": "tube, 5 valves (UCH42, UF41, UBC41, UL41, UY41), 465 kHz IF",
+  "speakers": "round speaker, size not stated",
+  "soundNotes": "Page describes performance as quite reasonable for its date; UL41 output pentode drives the internal loudspeaker.",
+  "source": "http://www.electronics-notes.com/articles/history/radio-receivers/bush-dac90a-vintage-radio-valve-tube.php"
+ },
+ {
+  "type": "portable",
+  "brand": "Bush",
+  "model": "VTR103",
+  "name": "Bush VTR103",
+  "bands": [
+   "LW",
+   "MW",
+   "FM"
+  ],
+  "year": "1961-1965",
+  "circuit": "transistor, 9 PNP transistors and 3 diodes; case based on TR82C",
+  "source": "https://www.siliconchip.com.au/Issue/2021/August/Bush+VTR103+AM-FM+radio",
+  "evidence": "search-result snippet only"
+ },
+ {
+  "type": "home",
+  "brand": "Braun",
+  "model": "SK 1",
+  "name": "SK 1",
+  "year": "1955",
+  "soundNotes": "Radio receiver",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "home",
+  "brand": "Braun",
+  "model": "SK 4",
+  "name": "SK 4 \"Snow White's coffin\"",
+  "year": "1956",
+  "soundNotes": "Radiogram (radio plus record player), Dieter Rams and Hans Gugelot",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "portable",
+  "brand": "Braun",
+  "model": "Transistor 1",
+  "name": "Transistor 1",
+  "year": "1957",
+  "soundNotes": "Transistor radio, Dieter Rams and Hans Gugelot",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "portable",
+  "brand": "Braun",
+  "model": "SK 2",
+  "name": "SK 2",
+  "year": "1960",
+  "soundNotes": "Table radio, designed by Fritz Eichler",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "portable",
+  "brand": "Braun",
+  "model": "TP 1",
+  "name": "TP 1",
+  "year": "1959",
+  "soundNotes": "Portable transistor radio and phonograph, Dieter Rams",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "portable",
+  "brand": "Braun",
+  "model": "T 580",
+  "name": "T 580",
+  "year": "1963",
+  "soundNotes": "Portable radio, Dieter Rams",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Braun",
+  "model": "T 1000 CD",
+  "name": "T 1000 CD",
+  "soundNotes": "Multiband radio receiver",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "transistor",
+  "brand": "Braun",
+  "model": "T3",
+  "name": "T3 pocket radio",
+  "soundNotes": "Pocket radio designed by Dieter Rams",
+  "source": "https://en.wikipedia.org/wiki/Braun_(company)"
+ },
+ {
+  "type": "vintage",
+  "brand": "Roberts",
+  "model": "R66",
+  "name": "R66",
+  "year": "1956",
+  "soundNotes": "Portable valve radio",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "transistor",
+  "brand": "Roberts",
+  "model": "RT1",
+  "name": "RT1",
+  "year": "1959",
+  "soundNotes": "First Roberts portable transistor radio; box-shaped with carry handle",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "portable",
+  "brand": "Roberts",
+  "model": "R500",
+  "name": "R500",
+  "year": "c. 1963",
+  "soundNotes": "LW/MW/SW multi-band, 7 transistors",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio",
+  "bands": [
+   "LW",
+   "MW",
+   "SW"
+  ]
+ },
+ {
+  "type": "portable",
+  "brand": "Roberts",
+  "model": "R862",
+  "name": "R862",
+  "soundNotes": "Portable radio",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Stream 202",
+  "name": "Stream 202",
+  "year": "c. 2008",
+  "soundNotes": "Follow-up to WM-201 internet radio",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "solarDAB",
+  "name": "solarDAB",
+  "year": "2008",
+  "soundNotes": "First solar-powered DAB radio",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Play 10",
+  "name": "Play 10",
+  "soundNotes": "Portable DAB radio",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Elise DAB",
+  "name": "Elise DAB",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Roberts",
+  "model": "Revival Petite 2",
+  "name": "Revival Petite 2",
+  "year": "2024",
+  "soundNotes": "Second generation Petite",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "transistor",
+  "brand": "Roberts",
+  "model": "Rambler",
+  "name": "Roberts Rambler",
+  "year": "1960s",
+  "source": "https://en.wikipedia.org/wiki/Roberts_Radio"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke-1XT",
+  "name": "Evoke-1XT",
+  "year": "2004",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "Kitchen timer, countdown, USB firmware updates",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke-1XT Marshall Edition",
+  "name": "Evoke-1XT Marshall Edition",
+  "year": "2006",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "Marshall amp styling; volume knob goes to 11",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke-3",
+  "name": "Evoke-3",
+  "year": "2005",
+  "soundNotes": "Pause and rewind; plays SD card files",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke-2S",
+  "name": "Evoke-2S",
+  "year": "2008",
+  "soundNotes": "Flagship model",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke Mio",
+  "name": "Evoke Mio",
+  "year": "2008",
+  "soundNotes": "Updated Evoke-1S in six colours",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke F4",
+  "name": "Evoke F4",
+  "year": "2013",
+  "bands": [
+   "DAB+"
+  ],
+  "soundNotes": "High-end; Internet radio and wireless streaming",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke D2",
+  "name": "Evoke D2",
+  "year": "2013",
+  "soundNotes": "Compact; Bluetooth in Nov 2013 version",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke D4",
+  "name": "Evoke D4",
+  "year": "2013",
+  "soundNotes": "Bluetooth streaming",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke F3",
+  "name": "Evoke F3",
+  "year": "2015",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "Tabletop-style DAB radio",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke Home",
+  "name": "Evoke Home",
+  "year": "2022",
+  "bands": [
+   "DAB+"
+  ],
+  "soundNotes": "Tabletop, large grille, CD player, Internet radio, AUX",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Evoke Play",
+  "name": "Evoke Play",
+  "year": "2022",
+  "bands": [
+   "DAB+"
+  ],
+  "soundNotes": "Smaller than Home, no CD player",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Elan E3",
+  "name": "Elan E3",
+  "year": "2016",
+  "bands": [
+   "DAB+"
+  ],
+  "soundNotes": "Colour screen",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "One Classic",
+  "name": "One Classic",
+  "year": "2008",
+  "bands": [
+   "DAB+"
+  ],
+  "soundNotes": "Pause/rewind; DAB+ chip",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "One Flow",
+  "name": "One Flow",
+  "year": "2010",
+  "bands": [
+   "DAB+",
+   "DAB",
+   "FM"
+  ],
+  "soundNotes": "Wi-Fi Internet radio",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "One Mini",
+  "name": "One Mini",
+  "year": "2008",
+  "soundNotes": "Compact",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "One Elite",
+  "name": "One Elite",
+  "year": "2008",
+  "soundNotes": "Stereo speakers",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Bug",
+  "name": "Bug",
+  "year": "2004",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "EPG, pause, rewind, record",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "clock",
+  "brand": "Pure",
+  "model": "Tempus-1",
+  "name": "Tempus-1",
+  "year": "2004",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "Snooze from handle",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "clock",
+  "brand": "Pure",
+  "model": "Chronos",
+  "name": "Chronos",
+  "year": "2005",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "DAB alarm clock",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "clock",
+  "brand": "Pure",
+  "model": "Chronos II",
+  "name": "Chronos II",
+  "year": "2007",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "soundNotes": "EcoPlus",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "clock",
+  "brand": "Pure",
+  "model": "Siesta",
+  "name": "Siesta",
+  "year": "2007",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "soundNotes": "First EcoPlus product",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "clock",
+  "brand": "Pure",
+  "model": "Twilight",
+  "name": "Twilight",
+  "year": "2010",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "soundNotes": "Dawn simulator lighting",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "PocketDAB 1500",
+  "name": "PocketDAB 1500",
+  "year": "2006",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "soundNotes": "FM with RDS, rechargeable pack",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Move",
+  "name": "Move",
+  "year": "2007",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "Palm-sized",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Move 400D",
+  "name": "Move 400D",
+  "year": "2012",
+  "soundNotes": "Rugged",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "home",
+  "brand": "Pure",
+  "model": "Legato",
+  "name": "Legato",
+  "year": "2004",
+  "bands": [
+   "DAB",
+   "FM"
+  ],
+  "soundNotes": "Micro system with CD",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "home",
+  "brand": "Pure",
+  "model": "Avanti Flow",
+  "name": "Avanti Flow",
+  "year": "2008",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "Tabletop hub; Internet radio, iPod dock",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "home",
+  "brand": "Pure",
+  "model": "Contour",
+  "name": "Contour",
+  "year": "2011",
+  "bands": [
+   "DAB"
+  ],
+  "soundNotes": "Curved, iPod dock, Internet radio",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Sonus-1XT",
+  "name": "Sonus-1XT",
+  "year": "2005",
+  "soundNotes": "Designed for blind and visually impaired users",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "StreamR",
+  "name": "StreamR",
+  "year": "2019",
+  "bands": [
+   "DAB+"
+  ],
+  "soundNotes": "Bluetooth; Alexa; speaker included",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "digital",
+  "brand": "Pure",
+  "model": "Classic H4",
+  "name": "Classic H4",
+  "year": "2024",
+  "bands": [
+   "DAB+",
+   "FM"
+  ],
+  "soundNotes": "Kitchen style; Bluetooth",
+  "source": "https://en.wikipedia.org/wiki/Pure_(company)"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Music Transistor Boy 59",
+  "year": "1958",
+  "bands": [
+   "MW",
+   "LW"
+  ],
+  "power": "six 1.5V cells or 9V",
+  "circuit": "transistor, 6 early Toshiba transistors",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Music Transistor Boy 100",
+  "year": "1959",
+  "circuit": "transistor, 6 early Philips/Valvo transistors",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Music-Boy Transistor 200",
+  "circuit": "transistor, 6 early Philips/Valvo transistors",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Music-Boy 400",
+  "year": "c. 1965",
+  "bands": [
+   "LW",
+   "MW",
+   "FM"
+  ],
+  "power": "AC/DC",
+  "circuit": "transistor",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Music Boy Universal",
+  "year": "1961",
+  "bands": [
+   "LW",
+   "MW",
+   "FM"
+  ],
+  "power": "DC",
+  "circuit": "transistor",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Top Boy 500",
+  "year": "c. 1968",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "AC/DC",
+  "circuit": "transistor",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Micro Boy 300",
+  "year": "1970s",
+  "bands": [
+   "AM"
+  ],
+  "circuit": "transistor, 6 silicon transistors",
+  "soundNotes": "Made in Japan for Grundig; page says it lacks the traditional Grundig sound and construction quality.",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Micro Boy 20",
+  "year": "1984",
+  "bands": [
+   "LW",
+   "MW"
+  ],
+  "circuit": "1 IC (TDA 1083)",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Transistor Boy 35",
+  "year": "1985",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "3 transistors + 1 IC",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Music Boy 60",
+  "year": "c. 1985",
+  "circuit": "2 ICs + 2 transistors",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht Boy 210",
+  "year": "1988",
+  "bands": [
+   "FM",
+   "LW",
+   "MW",
+   "SW"
+  ],
+  "circuit": "3 ICs plus transistors; extended SW",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Mini Boy 300",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "soundNotes": "Small AM/FM radio, described as well built and playing well.",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Prima Boy",
+  "year": "1960",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "circuit": "transistor, AF114/115 FM front end",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "Grundig",
+  "model": "Transonette 89",
+  "year": "c. 1959",
+  "bands": [
+   "AM",
+   "FM"
+  ],
+  "power": "AC/DC",
+  "circuit": "all-transistor (early Valvo and Telefunken transistors)",
+  "source": "https://hilberink.nl/tgrundig.htm"
+ },
+ {
+  "type": "portable",
+  "brand": "Nordmende",
+  "model": "Transita de Luxe 9072",
+  "year": "1963",
+  "bands": [
+   "LW",
+   "MW",
+   "FM"
+  ],
+  "power": "2 x 4.5V flat batteries (9V)",
+  "circuit": "transistor, 9 transistors",
+  "soundNotes": "Two-position tone control.",
+  "source": "https://antiqueradio.org/nord01.htm"
+ },
+ {
+  "type": "transistor",
+  "brand": "Nordmende",
+  "model": "Mambo",
+  "year": "1958",
+  "bands": [
+   "MW",
+   "LW"
+  ],
+  "power": "2 x 4.5V",
+  "circuit": "transistor, 7 transistors",
+  "source": "https://hilberink.nl/tnordmende.htm",
+  "evidence": "search-result snippet only"
+ },
+ {
+  "type": "portable",
+  "brand": "Telefunken",
+  "model": "Bajazzo 55",
+  "year": "1955/56",
+  "source": "https://www.radiomuseum.org/m/telefunken_d_en_20~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Telefunken",
+  "model": "Bajazzo Junior 105",
+  "year": "1966",
+  "source": "https://www.radiomuseum.org/m/telefunken_d_en_20~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Telefunken",
+  "model": "Bajazzo TS201",
+  "year": "1967-70",
+  "source": "https://www.radiomuseum.org/m/telefunken_d_en_20~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Telefunken",
+  "model": "Gavotte 1153",
+  "year": "1960/61",
+  "source": "https://www.radiomuseum.org/m/telefunken_d_en_20~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Telefunken",
+  "model": "Jubilate 4161W",
+  "year": "1961",
+  "source": "https://www.radiomuseum.org/m/telefunken_d_en_20~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Telefunken",
+  "model": "Opus 2114",
+  "year": "1960/61",
+  "source": "https://www.radiomuseum.org/m/telefunken_d_en_20~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Telefunken",
+  "model": "Partner III 3071",
+  "year": "1960/61",
+  "source": "https://www.radiomuseum.org/m/telefunken_d_en_20~year.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Blaupunkt",
+  "model": "Lido 22500",
+  "year": "1962/63",
+  "circuit": "transistor, 9 OC615",
+  "source": "https://www.radiomuseum.org/m/blaupunkt_d_en_15~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Blaupunkt",
+  "model": "Lido 95.300",
+  "year": "1965/66",
+  "circuit": "transistor, 9 AF134",
+  "source": "https://www.radiomuseum.org/m/blaupunkt_d_en_15~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Saba",
+  "model": "Freiburg-Automatic 10",
+  "year": "1954/55",
+  "circuit": "tube, 12 ECC81",
+  "source": "https://www.radiomuseum.org/m/saba_d_en_9~typ.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "vintage",
+  "brand": "Saba",
+  "model": "Meersburg W5",
+  "year": "1954/55",
+  "circuit": "tube, 7 ECC85",
+  "source": "https://www.radiomuseum.org/m/saba_d_en_9~typ.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta 19RB281/00",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta B2D93U",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta B1F07U",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta modern B3D33A",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philitina/1 L1W22T",
+  "year": "1963",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta Transistor 19RB293",
+  "year": "1970",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta Alltransistor 12B310/22",
+  "year": "c. 1975",
+  "circuit": "transistor",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta 292 22RB292",
+  "year": "1970/71",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta 11RL260",
+  "year": "1966-68",
+  "circuit": "transistor, AF127",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Philips",
+  "model": "Philetta L2F40T",
+  "year": "1966",
+  "source": "https://www.radiomuseum.org/m/philips_a_en_6~model.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht-Boy 100",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht-Boy 200",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht-Boy 204",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht-Boy 207",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht-Boy 500",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Grundig",
+  "model": "Yacht-Boy 1100",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Grundig",
+  "model": "Concert Boy",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "transistor",
+  "brand": "Grundig",
+  "model": "Prima-Boy 500",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Grundig",
+  "model": "Heim-Boy 1",
+  "source": "https://www.radiomuseum.org/r/grundig_yacht_boy_500.html",
+  "evidence": "search-result title only"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-2800",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-2900",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-3100",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-3700",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-423",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-433",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B20L",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B40DL",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B45",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B50L",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B55",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B65",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B300",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-B88JB",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-2400",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-2600",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-42",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-444",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-4800",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-2200BS",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D1",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D10",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D100BT",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D20BT",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D20U",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D30BT",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D40",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-D3EB",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-NA10R",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-NA20R",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-ND100R",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-ND200R",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-SW200",
+  "family": "RF-SW",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-SW150",
+  "family": "RF-SW",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Panasonic",
+  "model": "RF-SW70",
+  "family": "RF-SW",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-1230S",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-5090",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FS21",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FS22",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FS25",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FS435",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FS70",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-M40",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FS430",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FS470A",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FT530",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-5085",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-5110",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-1810",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-C36L",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-F20L",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FM27L",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-FW20",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Panasonic",
+  "model": "RX-SR39",
+  "family": "RX series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C707",
+  "name": "Dream Machine ICF-C707",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C492",
+  "name": "Dream Machine ICF-C492",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C273",
+  "name": "Dream Machine ICF-C273",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C253",
+  "name": "Dream Machine ICF-C253",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C390",
+  "name": "Dream Machine ICF-C390",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C430",
+  "name": "Dream Machine ICF-C430",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C793",
+  "name": "Dream Machine ICF-C793",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C215",
+  "name": "Dream Machine ICF-C215",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1PJ",
+  "name": "Dream Machine ICF-C1PJ",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C2W",
+  "name": "Dream Machine ICF-C2W",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C212",
+  "name": "Dream Machine ICF-C212",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C717PJ",
+  "name": "Dream Machine ICF-C717PJ",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C120",
+  "name": "Dream Machine ICF-C120",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C233",
+  "name": "Dream Machine ICF-C233",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C113",
+  "name": "Dream Machine ICF-C113",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C370",
+  "name": "Dream Machine ICF-C370",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C900HS",
+  "name": "Dream Machine ICF-C900HS",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C203",
+  "name": "Dream Machine ICF-C203",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C303",
+  "name": "Dream Machine ICF-C303",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C103L",
+  "name": "Dream Machine ICF-C103L",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C770",
+  "name": "Dream Machine ICF-C770",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C05iP",
+  "name": "Dream Machine ICF-C05iP",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C111",
+  "name": "Dream Machine ICF-C111",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C112",
+  "name": "Dream Machine ICF-C112",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C115",
+  "name": "Dream Machine ICF-C115",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C121",
+  "name": "Dream Machine ICF-C121",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C122",
+  "name": "Dream Machine ICF-C122",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C135",
+  "name": "Dream Machine ICF-C135",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C143",
+  "name": "Dream Machine ICF-C143",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C153",
+  "name": "Dream Machine ICF-C153",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C160",
+  "name": "Dream Machine ICF-C160",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1iP",
+  "name": "Dream Machine ICF-C1iP",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C201",
+  "name": "Dream Machine ICF-C201",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C205",
+  "name": "Dream Machine ICF-C205",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C211",
+  "name": "Dream Machine ICF-C211",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C217",
+  "name": "Dream Machine ICF-C217",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C242",
+  "name": "Dream Machine ICF-C242",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C243",
+  "name": "Dream Machine ICF-C243",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C255RC",
+  "name": "Dream Machine ICF-C255RC",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C263",
+  "name": "Dream Machine ICF-C263",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C275RC",
+  "name": "Dream Machine ICF-C275RC",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C290",
+  "name": "Dream Machine ICF-C290",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C295",
+  "name": "Dream Machine ICF-C295",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C411",
+  "name": "Dream Machine ICF-C411",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C490",
+  "name": "Dream Machine ICF-C490",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C50",
+  "name": "Dream Machine ICF-C50",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C600",
+  "name": "Dream Machine ICF-C600",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C610",
+  "name": "Dream Machine ICF-C610",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C620",
+  "name": "Dream Machine ICF-C620",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C630",
+  "name": "Dream Machine ICF-C630",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C705",
+  "name": "Dream Machine ICF-C705",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C723",
+  "name": "Dream Machine ICF-C723",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C743",
+  "name": "Dream Machine ICF-C743",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C763",
+  "name": "Dream Machine ICF-C763",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C773",
+  "name": "Dream Machine ICF-C773",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C777",
+  "name": "Dream Machine ICF-C777",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C780",
+  "name": "Dream Machine ICF-C780",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C900",
+  "name": "Dream Machine ICF-C900",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C7iP",
+  "name": "Dream Machine ICF-C7iP",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C8WM",
+  "name": "Dream Machine ICF-C8WM",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C11iP",
+  "name": "Dream Machine ICF-C11iP",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1000",
+  "name": "Dream Machine ICF-C1000",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1100",
+  "name": "Dream Machine ICF-C1100",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1200",
+  "name": "Dream Machine ICF-C1200",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C240",
+  "name": "Dream Machine ICF-C240",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C2500",
+  "name": "Dream Machine ICF-C2500",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C320",
+  "name": "Dream Machine ICF-C320",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C322",
+  "name": "Dream Machine ICF-C322",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C340",
+  "name": "Dream Machine ICF-C340",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C350",
+  "name": "Dream Machine ICF-C350",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C360",
+  "name": "Dream Machine ICF-C360",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C3W",
+  "name": "Dream Machine ICF-C3W",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C400",
+  "name": "Dream Machine ICF-C400",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C420L",
+  "name": "Dream Machine ICF-C420L",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C450",
+  "name": "Dream Machine ICF-C450",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C10W",
+  "name": "Dream Machine ICF-C10W",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C102",
+  "name": "Dream Machine ICF-C102",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C103",
+  "name": "Dream Machine ICF-C103",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C101W",
+  "name": "Dream Machine ICF-C101W",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C21",
+  "name": "Dream Machine ICF-C21",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C20RDS",
+  "name": "Dream Machine ICF-C20RDS",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1T",
+  "name": "Dream Machine ICF-C1T",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C150",
+  "name": "Dream Machine ICF-C150",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C503",
+  "name": "Dream Machine ICF-C503",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C560",
+  "name": "Dream Machine ICF-C560",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C733",
+  "name": "Dream Machine ICF-C733",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C60RC",
+  "name": "Dream Machine ICF-C60RC",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD815",
+  "name": "ICF-CD815",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD543RM",
+  "name": "ICF-CD543RM",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD3iP",
+  "name": "ICF-CD3iP",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD855",
+  "name": "ICF-CD855",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD855V",
+  "name": "ICF-CD855V",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD837",
+  "name": "ICF-CD837",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD833",
+  "name": "ICF-CD833",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD803",
+  "name": "ICF-CD803",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD800",
+  "name": "ICF-CD800",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD513",
+  "name": "ICF-CD513",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD555TV",
+  "name": "ICF-CD555TV",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD7000",
+  "name": "ICF-CD7000",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD73V",
+  "name": "ICF-CD73V",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD814",
+  "name": "ICF-CD814",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD821",
+  "name": "ICF-CD821",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD823",
+  "name": "ICF-CD823",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD830",
+  "name": "ICF-CD830",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD831",
+  "name": "ICF-CD831",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD832",
+  "name": "ICF-CD832",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD843V",
+  "name": "ICF-CD843V",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD853V",
+  "name": "ICF-CD853V",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD873",
+  "name": "ICF-CD873",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD863V",
+  "name": "ICF-CD863V",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD553RM",
+  "name": "ICF-CD553RM",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD820",
+  "name": "ICF-CD820",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD825RM",
+  "name": "ICF-CD825RM",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CD2000",
+  "name": "ICF-CD2000",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CL70",
+  "name": "ICF-CL70",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CL75iP",
+  "name": "ICF-CL75iP",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CS10iP",
+  "name": "ICF-CS10iP",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CS650",
+  "name": "ICF-CS650",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-CS660",
+  "name": "ICF-CS660",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ICF-C1iPMK2",
+  "name": "Dream Machine ICF-C1iPMK2",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "CF-CD855L",
+  "name": "CF-CD855L",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sony",
+  "model": "ISF-C180",
+  "name": "ISF-C180",
+  "family": "Dream Machine",
+  "source": "https://www.manualslib.com/brand/sony/clock-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-608",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-620",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-710A",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-711",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-712",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-714",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-812",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-824",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-835",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-1000",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-1300",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-1817",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-1819",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-6080",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-6081",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-830",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-84",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "TR-8460",
+  "family": "Transistor",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-110W",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-116A",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-117WB",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-122",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-1600B",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-8100W",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-850W",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-8600W",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-95",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-951B",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-96",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "TFM-1000L",
+  "family": "TFM",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-B01",
+  "name": "emergency radio",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-111B",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-18",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-28",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-38",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-380",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-390",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-5450L",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-5500M",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S14",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S76L",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-S77L",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-SC1",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICR-100",
+  "family": "ICR",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICR-120",
+  "family": "ICR",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICR-200",
+  "family": "ICR",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICR-4800",
+  "family": "ICR",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICR-520",
+  "family": "ICR",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Sony",
+  "model": "ICF-M60LRDS",
+  "family": "ICF",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "ICF-F10",
+  "name": "2-band radio",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-88",
+  "name": "Sports Walkman",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-220",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-29",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-A200",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M43",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Sony",
+  "model": "SRF-M33",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-F75",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-FX38",
+  "name": "Walkman radio cassette",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-FS395",
+  "name": "Walkman radio cassette",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-GX670",
+  "name": "Walkman radio cassette",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-GX680",
+  "name": "Walkman radio cassette",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-GX688",
+  "name": "Walkman radio cassette",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-F707",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-FX113",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-FX909",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "WM-FX290",
+  "name": "Radio cassette player",
+  "family": "Walkman",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-570",
+  "name": "MEGA BASS CD radio cassette",
+  "family": "Mega Bass",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-720",
+  "name": "MEGA BASS radio cassette",
+  "family": "Mega Bass",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-730",
+  "name": "MEGA BASS",
+  "family": "Mega Bass",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-S23",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-S33",
+  "name": "Cd Boombox",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-S47",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-1000L",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-501",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-515",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFD-G555CP",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-2000L",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-200L",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-208S",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-55L",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-904L",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-E50",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-715S",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CFS-W404",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CF-CD73",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "boombox",
+  "brand": "Sony",
+  "model": "CF-CD73V",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW11",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW07",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW1000TS",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW15L",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW1E",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW35",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW40",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW7600GE",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-SW7600GS",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "shortwave",
+  "brand": "Sony",
+  "model": "ICF-7600AW",
+  "source": "https://www.manualslib.com/brand/sony/radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Sony",
+  "model": "XDR-M1",
+  "family": "XDR",
+  "source": "https://www.manualslib.com/brand/sony/portable-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6090",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-6800",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-800",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-D8",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-X250",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RC-X80L",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RE-6280",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Panasonic",
+  "model": "RE-7392",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/panasonic/clock-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-100",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-1037",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-207R",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-441B",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-5410B",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-397",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-1105",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "transistor",
+  "brand": "Panasonic",
+  "model": "R-140",
+  "family": "R series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-016",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-085",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1105LBS",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1115",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1130",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1150",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1170/C",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1405LBS",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1410LBS",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1680L",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-516",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-521",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-542",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-544",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-545L",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-568BS",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-7100",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-788L",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-800UEE",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-877",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RFB11",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-1600",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-6300LBS",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-7D",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "digital",
+  "brand": "Panasonic",
+  "model": "RF-P150D",
+  "family": "RF-D/ND",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-P50",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-U300",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-U350",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-562DGC",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "portable",
+  "brand": "Panasonic",
+  "model": "RF-562DGU",
+  "family": "RF series",
+  "source": "https://www.manualslib.com/brand/panasonic/portable-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-5090",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-X100",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Sanyo",
+  "model": "RM-X105",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/sanyo/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Hitachi",
+  "model": "KC93E",
+  "source": "https://www.manualslib.com/brand/hitachi/"
+ },
+ {
+  "type": "clock",
+  "brand": "JVC",
+  "model": "RA-E111B",
+  "source": "https://www.manualslib.com/brand/jvc/"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ4200/05",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3116M/37",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3400",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3115",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3040",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ6000/05",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "HF3520",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3965/00",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3080",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3230",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3231/12",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3123/12",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3380",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ4300W/12",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ2000/79",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3150",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3280",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3015",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ3900",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AE 4200",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AH6000/37",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3010",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3012",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3081",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3120",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3125",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3131",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3132",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3133",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3180",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3182",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3190",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3195",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3220",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3225",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3240",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3250",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3282",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3290",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3390",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3392",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3430",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3470",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3475",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3600",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3602",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3630",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3710",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3712",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3720",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3920",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3930",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3935",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3936",
+  "name": "CD Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3940",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "AJ 3951",
+  "name": "CD Stereo Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "R3205",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "R3305",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "R3306",
+  "name": "3000 Series",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ },
+ {
+  "type": "clock",
+  "brand": "Philips",
+  "model": "TAR3306/79",
+  "name": "Clock Radio",
+  "family": "Clock radio",
+  "source": "https://www.manualslib.com/brand/philips/clock-radio.html"
+ }
+]
