@@ -93,6 +93,23 @@ def walk(obj, depth=0, out=None):
     return out
 
 
+def every_object(obj, depth=0, out=None):
+    """Everything under obj, on screen or scrolled out of view (screen readers get events from both)."""
+    if out is None:
+        out = []
+    if obj is None or depth > 40:
+        return out
+    try:
+        out.append(obj)
+        if obj.get_role() in (Atspi.Role.TABLE, Atspi.Role.TREE_TABLE, Atspi.Role.TREE, Atspi.Role.MENU_BAR):
+            return out
+        for i in range(obj.get_child_count()):
+            every_object(obj.get_child_at_index(i), depth + 1, out)
+    except Exception:  # noqa: BLE001
+        pass
+    return out
+
+
 def focusable_controls(root):
     res = []
     for o in walk(root):
@@ -142,6 +159,10 @@ def main():
             print(f"    {c.get_role_name()}: {c.get_name()!r}", flush=True)
         if unnamed:
             fail(f"{title}: controls without a name: {unnamed}")
+        # Nothing a screen reader takes for a progress bar: Linda beeps at every change of one.
+        bars = [o.get_role_name() for o in every_object(win) if o.get_role() in (Atspi.Role.PROGRESS_BAR, Atspi.Role.LEVEL_BAR)]
+        if bars:
+            fail(f"{title}: has {len(bars)} progress or level bars, which make Linda beep")
         # Tab through the page: record what gets the focus.
         focus_log.clear()
         for _ in range(min(40, len(ctrls) + 3)):

@@ -73,15 +73,61 @@ GtkWidget* card(GtkWidget** inner) {
   return f;
 }
 
-GtkWidget* meterBar(const std::string& name, double max, bool discrete, int width) {
-  GtkWidget* l = gtk_level_bar_new_for_interval(0, max);
-  gtk_level_bar_set_mode(GTK_LEVEL_BAR(l), discrete ? GTK_LEVEL_BAR_MODE_DISCRETE : GTK_LEVEL_BAR_MODE_CONTINUOUS);
-  gtk_widget_set_can_focus(l, FALSE);
-  gtk_widget_set_size_request(l, width, discrete ? 14 : 6);
-  gtk_widget_set_valign(l, GTK_ALIGN_CENTER);
-  setAccName(l, name);
-  gtk_widget_show(l);
-  return l;
+// A meter drawn as a picture (as on Windows), never a GtkLevelBar: screen readers take a level bar for a progress
+// bar, and Linda (like NVDA) beeps at every change of one, which a level meter makes ten times a second. The
+// signal is given in words by the "Signal: N of 5 bars" line instead. Colours come from the desktop theme.
+struct Meter {
+  double value = 0, max = 1;
+  bool discrete = false;
+};
+
+gboolean drawMeter(GtkWidget* w, cairo_t* cr, gpointer) {
+  auto* m = static_cast<Meter*>(g_object_get_data(G_OBJECT(w), "wd-meter"));
+  if (!m) return FALSE;
+  int width = gtk_widget_get_allocated_width(w), height = gtk_widget_get_allocated_height(w);
+  GtkStyleContext* sc = gtk_widget_get_style_context(w);
+  GdkRGBA fg;
+  gtk_style_context_get_color(sc, gtk_style_context_get_state(sc), &fg);
+  double frac = m->max > 0 ? std::max(0.0, std::min(1.0, m->value / m->max)) : 0;
+  if (m->discrete) {
+    int n = (int)m->max;
+    double gap = 3, bw = (width - gap * (n - 1)) / n;
+    for (int i = 0; i < n; ++i) {
+      bool on = i < (int)std::lround(m->value);
+      cairo_set_source_rgba(cr, fg.red, fg.green, fg.blue, on ? 0.9 : 0.2);
+      cairo_rectangle(cr, i * (bw + gap), 0, bw, height);
+      cairo_fill(cr);
+    }
+  } else {
+    cairo_set_source_rgba(cr, fg.red, fg.green, fg.blue, 0.2);
+    cairo_rectangle(cr, 0, 0, width, height);
+    cairo_fill(cr);
+    cairo_set_source_rgba(cr, fg.red, fg.green, fg.blue, 0.9);
+    cairo_rectangle(cr, 0, 0, width * frac, height);
+    cairo_fill(cr);
+  }
+  return TRUE;
+}
+
+GtkWidget* meterBar(const std::string&, double max, bool discrete, int width) {
+  GtkWidget* d = gtk_drawing_area_new();
+  auto* m = new Meter{0, max, discrete};
+  g_object_set_data_full(G_OBJECT(d), "wd-meter", m, [](gpointer p) { delete static_cast<Meter*>(p); });
+  g_signal_connect(d, "draw", G_CALLBACK(drawMeter), nullptr);
+  gtk_widget_set_can_focus(d, FALSE);
+  gtk_widget_set_size_request(d, width, discrete ? 14 : 6);
+  gtk_widget_set_valign(d, GTK_ALIGN_CENTER);
+  // A picture with nothing to read: screen readers pass over it.
+  if (AtkObject* a = gtk_widget_get_accessible(d)) atk_object_set_role(a, ATK_ROLE_REDUNDANT_OBJECT);
+  gtk_widget_show(d);
+  return d;
+}
+
+void setMeter(GtkWidget* w, double value) {
+  auto* m = static_cast<Meter*>(g_object_get_data(G_OBJECT(w), "wd-meter"));
+  if (!m || m->value == value) return;
+  m->value = value;
+  gtk_widget_queue_draw(w);
 }
 
 const char* kRecordHint = "Records the station you are listening to. Settings, Recording, says how.";
@@ -454,15 +500,15 @@ class NowPlayingPage : public Page {
       bars_ = bars;
       signalShown_ = true;
       setLabelText(signal_, playing ? "Signal: " + std::to_string(bars) + " of 5 bars" : "Signal: none");
-      gtk_level_bar_set_value(GTK_LEVEL_BAR(signalBar_), bars);
+      setMeter(signalBar_, bars);
     }
     float l = playing ? st.levelL : 0, r = playing ? st.levelR : 0;
     float nl = std::max(l, lvL_ * 0.8f), nr = std::max(r, lvR_ * 0.8f);
     if (std::fabs(nl - lvL_) > 0.004f || std::fabs(nr - lvR_) > 0.004f) {
       lvL_ = nl < 0.004f ? 0 : std::min(1.0f, nl);
       lvR_ = nr < 0.004f ? 0 : std::min(1.0f, nr);
-      gtk_level_bar_set_value(GTK_LEVEL_BAR(levelL_), lvL_);
-      gtk_level_bar_set_value(GTK_LEVEL_BAR(levelR_), lvR_);
+      setMeter(levelL_, lvL_);
+      setMeter(levelR_, lvR_);
     }
   }
 
